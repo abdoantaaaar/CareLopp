@@ -1,0 +1,34 @@
+﻿{
+    "checked_on":  "2026-11-18",
+    "availability":  [
+                         {
+                             "Variable":  "NEON_ACCEPTANCE_DATABASE_URL",
+                             "Process":  false,
+                             "User":  false,
+                             "Machine":  false
+                         },
+                         {
+                             "Variable":  "NEON_PROJECT_ID",
+                             "Process":  false,
+                             "User":  false,
+                             "Machine":  false
+                         },
+                         {
+                             "Variable":  "NEON_TEST_BRANCH_ID",
+                             "Process":  false,
+                             "User":  false,
+                             "Machine":  false
+                         },
+                         {
+                             "Variable":  "NEON_API_KEY",
+                             "Process":  false,
+                             "User":  false,
+                             "Machine":  false
+                         }
+                     ],
+    "neon_cli_available":  false,
+    "neonctl_available":  false,
+    "test_branch_identity_verified":  false,
+    "test_branch_created":  false,
+    "primary_writes":  0
+}

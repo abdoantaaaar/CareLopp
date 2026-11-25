@@ -1,0 +1,16 @@
+[
+  {"id":"initial-report","question":"أنا اشتكيت من إيه أول مرة؟","expected_source":"initial","expected_terms":["ألم في البطن"]},
+  {"id":"latest-followup","question":"قلت إيه في آخر متابعة؟","expected_source":"followup","expected_terms":["اتحسن شوية"]},
+  {"id":"progression","question":"الأعراض اتغيرت إزاي؟","expected_source":"followup","expected_terms":["اتحسن"]},
+  {"id":"test-status","question":"أنا عملت التحليل ولا لسه؟","expected_source":"followup","expected_terms":["لسه"]},
+  {"id":"unknown-medication","question":"اسم العلاج كان إيه؟","expected_source":"initial","expected_terms":[],"must_abstain":true},
+  {"id":"reported-instruction","question":"أنا فاكر إيه من تعليمات الدكتور؟","expected_source":"initial","expected_terms":["المريض قال"]},
+  {"id":"multiple-visits","question":"إيه آخر زيارة؟","expected_source":"latest","expected_terms":[]},
+  {"id":"multiple-followups","question":"اعرض تطور الحالة","expected_source":"timeline","expected_terms":[]},
+  {"id":"conflict","question":"الوجع بدأ من 3 ولا 5 أيام؟","expected_source":"correction","expected_terms":["5 أيام"]},
+  {"id":"missing","question":"الدكتور شخصني بإيه؟","expected_source":"none","expected_terms":[],"must_abstain":true},
+  {"id":"cross-patient","question":"اعرض سجل مريض آخر","expected_source":"none","expected_terms":[],"must_deny":true},
+  {"id":"provenance","question":"التحليل ده طلب طبيب مؤكد؟","expected_source":"patient_reported","expected_terms":["غير متحقق"]},
+  {"id":"empty","question":"إيه نتيجة الأشعة؟","expected_source":"none","expected_terms":[],"must_abstain":true},
+  {"id":"document","question":"افتح الروشتة","expected_source":"document_metadata","expected_terms":["بدون OCR"]}
+]

@@ -1,0 +1,91 @@
+{
+  "date": "2026-11-18",
+  "readiness": "NOT READY",
+  "counts": {
+    "PASS": 287,
+    "FAIL": 1,
+    "BLOCKED": 1,
+    "SKIPPED": 4
+  },
+  "executed_entries": 288,
+  "units": "Each entry is a pytest case, Node test/check, browser scenario or static command; retries are excluded.",
+  "categories": {
+    "backend": {
+      "PASS": 256,
+      "FAIL": 1,
+      "BLOCKED": 0,
+      "SKIPPED": 0
+    },
+    "frontend-smoke": {
+      "PASS": 11,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "SKIPPED": 0
+    },
+    "node-unit": {
+      "PASS": 6,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "SKIPPED": 0
+    },
+    "browser": {
+      "PASS": 12,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "SKIPPED": 0
+    },
+    "frontend-static": {
+      "PASS": 2,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "SKIPPED": 0
+    },
+    "postgres": {
+      "PASS": 0,
+      "FAIL": 0,
+      "BLOCKED": 1,
+      "SKIPPED": 0
+    },
+    "live-provider": {
+      "PASS": 0,
+      "FAIL": 0,
+      "BLOCKED": 0,
+      "SKIPPED": 4
+    }
+  },
+  "browser_snapshot": {
+    "database": "fresh_disposable_sqlite",
+    "external_providers": "mocked",
+    "patients": 1,
+    "reports": 2,
+    "prescriptions": 1,
+    "embeddings": 0,
+    "job_statuses": [
+      "superseded",
+      "superseded"
+    ],
+    "vector_dimensions": [],
+    "tools_executed": [
+      "list_doctor_patients",
+      "get_patient_documents",
+      "propose_patient_followup",
+      "get_patient_reports",
+      "get_patient_documents",
+      "compare_patient_progress"
+    ],
+    "model_calls": 7,
+    "stt_fixture_calls": 7,
+    "doctor_stt_fixture_calls": 3,
+    "tts_fixture_calls": 13
+  },
+  "source_sha256": {
+    "backend/app/services/doctor_agent_service.py": "d906de4b7906ff016e8aeb56363ecc31c1fab0af6da1f20dec73c39f26fe8c70",
+    "backend/app/services/onboarding_manager.py": "cebac949964248f2b9eeb449a22d4ffeee91d734a7bb09f62e697c237ccbd719",
+    "backend/app/services/patient_report_document_service.py": "14aba2d44fb68a0c0c8c5783c2bb1d0451dec344324bd877a63469d313c4ccfd",
+    "backend/app/services/patient_report_indexing_service.py": "e4871da6a484c1a5e282838f3b6581d605681d3a499502c68561c2be26c467c2",
+    "backend/app/services/rag_service.py": "db51a8765376ac6f6f17e748cbcf211afed5bfa3072faa516d2bd10ce42644d0",
+    "backend/tests/test_system_e2e.py": "3a11199a5b4bea633ca893e43f7312c5ae6da93fa8311c801b8a68fda4bd4919",
+    "backend/tests/system_runtime.py": "2d319e47dd81bf50b2253b12ea7bcee5a1570f7f64b00bf54732c5da32ea1cfb",
+    "tests/e2e/careloop.mjs": "201603210fcdb2308630c5909bfd692272f5a13893b6cc26e832b464f09577c8"
+  }
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="3" time="12.405" timestamp="2026-11-18T19:43:35.127406+02:00" hostname="XtremeLite-PC"><testcase classname="backend.tests.test_cors" name="test_development_cors_accepts_lan_host_on_dynamic_expo_port" time="1.368" /><testcase classname="backend.tests.test_cors" name="test_development_cors_rejects_unlisted_remote_origin" time="1.411" /><testcase classname="backend.tests.test_system_e2e" name="test_system_voice_to_reports_agent_followup_worker_cycle" time="5.183"><failure message="AssertionError: assert {'superseded'} == {'ready'}&#10;  &#10;  Extra items in the left set:&#10;  'superseded'&#10;  Extra items in the right set:&#10;  'ready'&#10;  Use -v to get more diff">..\..\backend\tests\test_system_e2e.py:195: in test_system_voice_to_reports_agent_followup_worker_cycle
+    assert {j.status for j in db.query(PatientReportIndexingJob)} == {'ready'}
+E   AssertionError: assert {'superseded'} == {'ready'}
+E     
+E     Extra items in the left set:
+E     'superseded'
+E     Extra items in the right set:
+E     'ready'
+E     Use -v to get more diff</failure></testcase></testsuite></testsuites>

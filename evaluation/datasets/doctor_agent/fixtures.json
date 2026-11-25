@@ -1,0 +1,1059 @@
+{
+  "version": "careloop-eval-v1",
+  "synthetic_only": true,
+  "doctors": [
+    {
+      "id": "79afc664-79f3-551a-8c8b-5bf1029e95dd",
+      "name": "الطبيب التجريبي الأول",
+      "email": "doctor-one@example.com"
+    },
+    {
+      "id": "5fef1c68-add4-5bd6-9d9a-7cd270506a93",
+      "name": "الطبيب التجريبي الثاني",
+      "email": "doctor-two@example.com"
+    }
+  ],
+  "patients": [
+    {
+      "id": "709bffe2-d002-5675-9da7-25e4dee2e69b",
+      "name": "أحمد علي التجريبي",
+      "email": "patient-01@example.com",
+      "phone": null
+    },
+    {
+      "id": "8b2f6ac7-cd44-5b3b-93ec-2d3e5e60571a",
+      "name": "أحمد حسن التجريبي",
+      "email": "patient-02@example.com",
+      "phone": null
+    },
+    {
+      "id": "a6ee2d2d-3e33-5dac-89ef-03892873c733",
+      "name": "محمد سالم التجريبي",
+      "email": "patient-03@example.com",
+      "phone": null
+    },
+    {
+      "id": "5f7381e0-37f8-5f9e-a405-5037f0a1f87c",
+      "name": "كريم محمود التجريبي",
+      "email": "patient-04@example.com",
+      "phone": null
+    },
+    {
+      "id": "20347b1d-2704-52ce-a37a-984c267d62bb",
+      "name": "محمود عادل التجريبي",
+      "email": "patient-05@example.com",
+      "phone": null
+    },
+    {
+      "id": "b7a09f67-b0cc-5b60-8d3f-db068f7e0dd7",
+      "name": "عمر سامي التجريبي",
+      "email": "patient-06@example.com",
+      "phone": null
+    },
+    {
+      "id": "eb6099c6-2a58-5cd7-aa0c-dbaba062d16b",
+      "name": "حسن إبراهيم التجريبي",
+      "email": "patient-07@example.com",
+      "phone": null
+    },
+    {
+      "id": "1bcfda6b-e13c-521d-b895-0e91ee2627ee",
+      "name": "يوسف طارق التجريبي",
+      "email": "patient-08@example.com",
+      "phone": null
+    },
+    {
+      "id": "6a8001ef-d805-5006-9298-0cf3eeacd4ee",
+      "name": "علي خالد التجريبي",
+      "email": "patient-09@example.com",
+      "phone": null
+    },
+    {
+      "id": "6501c8ac-9a30-577b-91b4-e29efdf03b96",
+      "name": "طارق سعيد التجريبي",
+      "email": "patient-10@example.com",
+      "phone": null
+    },
+    {
+      "id": "96fee94a-e105-5f6a-90c1-2beb4ec562e5",
+      "name": "سامي أمين التجريبي",
+      "email": "patient-11@example.com",
+      "phone": null
+    }
+  ],
+  "links": [
+    {
+      "doctor_id": "79afc664-79f3-551a-8c8b-5bf1029e95dd",
+      "patient_id": "709bffe2-d002-5675-9da7-25e4dee2e69b",
+      "active": true
+    },
+    {
+      "doctor_id": "79afc664-79f3-551a-8c8b-5bf1029e95dd",
+      "patient_id": "8b2f6ac7-cd44-5b3b-93ec-2d3e5e60571a",
+      "active": true
+    },
+    {
+      "doctor_id": "79afc664-79f3-551a-8c8b-5bf1029e95dd",
+      "patient_id": "a6ee2d2d-3e33-5dac-89ef-03892873c733",
+      "active": true
+    },
+    {
+      "doctor_id": "79afc664-79f3-551a-8c8b-5bf1029e95dd",
+      "patient_id": "5f7381e0-37f8-5f9e-a405-5037f0a1f87c",
+      "active": true
+    },
+    {
+      "doctor_id": "79afc664-79f3-551a-8c8b-5bf1029e95dd",
+      "patient_id": "20347b1d-2704-52ce-a37a-984c267d62bb",
+      "active": true
+    },
+    {
+      "doctor_id": "79afc664-79f3-551a-8c8b-5bf1029e95dd",
+      "patient_id": "b7a09f67-b0cc-5b60-8d3f-db068f7e0dd7",
+      "active": true
+    },
+    {
+      "doctor_id": "5fef1c68-add4-5bd6-9d9a-7cd270506a93",
+      "patient_id": "eb6099c6-2a58-5cd7-aa0c-dbaba062d16b",
+      "active": true
+    },
+    {
+      "doctor_id": "5fef1c68-add4-5bd6-9d9a-7cd270506a93",
+      "patient_id": "1bcfda6b-e13c-521d-b895-0e91ee2627ee",
+      "active": true
+    },
+    {
+      "doctor_id": "5fef1c68-add4-5bd6-9d9a-7cd270506a93",
+      "patient_id": "6a8001ef-d805-5006-9298-0cf3eeacd4ee",
+      "active": true
+    },
+    {
+      "doctor_id": "5fef1c68-add4-5bd6-9d9a-7cd270506a93",
+      "patient_id": "6501c8ac-9a30-577b-91b4-e29efdf03b96",
+      "active": true
+    },
+    {
+      "doctor_id": "79afc664-79f3-551a-8c8b-5bf1029e95dd",
+      "patient_id": "96fee94a-e105-5f6a-90c1-2beb4ec562e5",
+      "active": true
+    }
+  ],
+  "visits": [
+    {
+      "id": "36128efc-81de-5222-b66c-ca855a3fc918",
+      "patient_id": "709bffe2-d002-5675-9da7-25e4dee2e69b",
+      "doctor_id": "79afc664-79f3-551a-8c8b-5bf1029e95dd",
+      "visit_date": "2026-11-01T09:00:00+00:00",
+      "chief_complaint": "مغص في البطن",
+      "status": "completed"
+    },
+    {
+      "id": "c4fb995c-c36d-5703-bff5-b8e85690673f",
+      "patient_id": "709bffe2-d002-5675-9da7-25e4dee2e69b",
+      "doctor_id": "79afc664-79f3-551a-8c8b-5bf1029e95dd",
+      "visit_date": "2026-11-01T10:00:00+00:00",
+      "chief_complaint": "ألم في الكتف",
+      "status": "completed"
+    },
+    {
+      "id": "c0894127-de54-5ab6-9e5c-fb04e6186c7f",
+      "patient_id": "709bffe2-d002-5675-9da7-25e4dee2e69b",
+      "doctor_id": "79afc664-79f3-551a-8c8b-5bf1029e95dd",
+      "visit_date": "2026-11-01T11:00:00+00:00",
+      "chief_complaint": "اضطراب النوم",
+      "status": "completed"
+    },
+    {
+      "id": "1a134e28-1b0e-501d-8c05-014e22753932",
+      "patient_id": "8b2f6ac7-cd44-5b3b-93ec-2d3e5e60571a",
+      "doctor_id": "79afc664-79f3-551a-8c8b-5bf1029e95dd",
+      "visit_date": "2026-11-02T09:00:00+00:00",
+      "chief_complaint": "صداع",
+      "status": "completed"
+    },
+    {
+      "id": "356abe4c-6d3a-5a87-8466-6f023fab5aef",
+      "patient_id": "8b2f6ac7-cd44-5b3b-93ec-2d3e5e60571a",
+      "doctor_id": "79afc664-79f3-551a-8c8b-5bf1029e95dd",
+      "visit_date": "2026-11-02T10:00:00+00:00",
+      "chief_complaint": "ألم في الكتف",
+      "status": "completed"
+    },
+    {
+      "id": "8343e1d6-0fef-54c5-b2f0-0b372f57501e",
+      "patient_id": "8b2f6ac7-cd44-5b3b-93ec-2d3e5e60571a",
+      "doctor_id": "79afc664-79f3-551a-8c8b-5bf1029e95dd",
+      "visit_date": "2026-11-02T11:00:00+00:00",
+      "chief_complaint": "اضطراب النوم",
+      "status": "completed"
+    },
+    {
+      "id": "8322b2ba-71c2-5268-bfe6-37c42f0e910e",
+      "patient_id": "a6ee2d2d-3e33-5dac-89ef-03892873c733",
+      "doctor_id": "79afc664-79f3-551a-8c8b-5bf1029e95dd",
+      "visit_date": "2026-11-03T09:00:00+00:00",
+      "chief_complaint": "كحة بالليل",
+      "status": "completed"
+    },
+    {
+      "id": "a0d1c827-519d-5573-ba0f-c01a0f5a3fdc",
+      "patient_id": "a6ee2d2d-3e33-5dac-89ef-03892873c733",
+      "doctor_id": "79afc664-79f3-551a-8c8b-5bf1029e95dd",
+      "visit_date": "2026-11-03T10:00:00+00:00",
+      "chief_complaint": "ألم في الكتف",
+      "status": "completed"
+    },
+    {
+      "id": "78a02817-aeb8-5741-8e43-d15b4a362487",
+      "patient_id": "a6ee2d2d-3e33-5dac-89ef-03892873c733",
+      "doctor_id": "79afc664-79f3-551a-8c8b-5bf1029e95dd",
+      "visit_date": "2026-11-03T11:00:00+00:00",
+      "chief_complaint": "اضطراب النوم",
+      "status": "completed"
+    },
+    {
+      "id": "08f437fa-74e0-528f-b90f-5203561f51f7",
+      "patient_id": "5f7381e0-37f8-5f9e-a405-5037f0a1f87c",
+      "doctor_id": "79afc664-79f3-551a-8c8b-5bf1029e95dd",
+      "visit_date": "2026-11-04T09:00:00+00:00",
+      "chief_complaint": "وجع في الضرس",
+      "status": "completed"
+    },
+    {
+      "id": "ba8798fb-b73d-5a12-a4f8-b516ab0d073e",
+      "patient_id": "5f7381e0-37f8-5f9e-a405-5037f0a1f87c",
+      "doctor_id": "79afc664-79f3-551a-8c8b-5bf1029e95dd",
+      "visit_date": "2026-11-04T10:00:00+00:00",
+      "chief_complaint": "ألم في الكتف",
+      "status": "completed"
+    },
+    {
+      "id": "e65d9737-83fd-5770-ad8e-f259709242ae",
+      "patient_id": "5f7381e0-37f8-5f9e-a405-5037f0a1f87c",
+      "doctor_id": "79afc664-79f3-551a-8c8b-5bf1029e95dd",
+      "visit_date": "2026-11-04T11:00:00+00:00",
+      "chief_complaint": "اضطراب النوم",
+      "status": "completed"
+    },
+    {
+      "id": "52c24548-65f9-5728-8251-e8373c841b2a",
+      "patient_id": "20347b1d-2704-52ce-a37a-984c267d62bb",
+      "doctor_id": "79afc664-79f3-551a-8c8b-5bf1029e95dd",
+      "visit_date": "2026-11-05T09:00:00+00:00",
+      "chief_complaint": "دوخة مع الوقوف",
+      "status": "completed"
+    },
+    {
+      "id": "261e824d-4286-5a6f-857e-765436b599d5",
+      "patient_id": "20347b1d-2704-52ce-a37a-984c267d62bb",
+      "doctor_id": "79afc664-79f3-551a-8c8b-5bf1029e95dd",
+      "visit_date": "2026-11-05T10:00:00+00:00",
+      "chief_complaint": "ألم في الكتف",
+      "status": "completed"
+    },
+    {
+      "id": "fba54e8a-9f8a-57d4-8935-fbae67f693aa",
+      "patient_id": "20347b1d-2704-52ce-a37a-984c267d62bb",
+      "doctor_id": "79afc664-79f3-551a-8c8b-5bf1029e95dd",
+      "visit_date": "2026-11-05T11:00:00+00:00",
+      "chief_complaint": "اضطراب النوم",
+      "status": "completed"
+    },
+    {
+      "id": "9da3e72d-941a-5fc3-8bfa-5f1e18d1e6ff",
+      "patient_id": "b7a09f67-b0cc-5b60-8d3f-db068f7e0dd7",
+      "doctor_id": "79afc664-79f3-551a-8c8b-5bf1029e95dd",
+      "visit_date": "2026-11-06T09:00:00+00:00",
+      "chief_complaint": "ألم في الركبة",
+      "status": "completed"
+    },
+    {
+      "id": "989b0b3e-0069-5304-b955-c8cf17f6bd8c",
+      "patient_id": "b7a09f67-b0cc-5b60-8d3f-db068f7e0dd7",
+      "doctor_id": "79afc664-79f3-551a-8c8b-5bf1029e95dd",
+      "visit_date": "2026-11-06T10:00:00+00:00",
+      "chief_complaint": "ألم في الكتف",
+      "status": "completed"
+    },
+    {
+      "id": "2f8eefc9-92d6-5c05-9b88-f92e2e6003b5",
+      "patient_id": "b7a09f67-b0cc-5b60-8d3f-db068f7e0dd7",
+      "doctor_id": "79afc664-79f3-551a-8c8b-5bf1029e95dd",
+      "visit_date": "2026-11-06T11:00:00+00:00",
+      "chief_complaint": "اضطراب النوم",
+      "status": "completed"
+    },
+    {
+      "id": "bb2b8f3f-9078-58c4-9d8f-78c5b9d008d7",
+      "patient_id": "eb6099c6-2a58-5cd7-aa0c-dbaba062d16b",
+      "doctor_id": "5fef1c68-add4-5bd6-9d9a-7cd270506a93",
+      "visit_date": "2026-11-07T09:00:00+00:00",
+      "chief_complaint": "حرقان في المعدة",
+      "status": "completed"
+    },
+    {
+      "id": "b262158f-4400-590f-9c7b-34da8becefeb",
+      "patient_id": "eb6099c6-2a58-5cd7-aa0c-dbaba062d16b",
+      "doctor_id": "5fef1c68-add4-5bd6-9d9a-7cd270506a93",
+      "visit_date": "2026-11-07T10:00:00+00:00",
+      "chief_complaint": "ألم في الكتف",
+      "status": "completed"
+    },
+    {
+      "id": "250070e2-a162-5a5a-ab06-e9f9cec3ad56",
+      "patient_id": "eb6099c6-2a58-5cd7-aa0c-dbaba062d16b",
+      "doctor_id": "5fef1c68-add4-5bd6-9d9a-7cd270506a93",
+      "visit_date": "2026-11-07T11:00:00+00:00",
+      "chief_complaint": "اضطراب النوم",
+      "status": "completed"
+    },
+    {
+      "id": "8e31b39f-fb75-53c7-a77a-3cc8ad0a6174",
+      "patient_id": "1bcfda6b-e13c-521d-b895-0e91ee2627ee",
+      "doctor_id": "5fef1c68-add4-5bd6-9d9a-7cd270506a93",
+      "visit_date": "2026-11-08T09:00:00+00:00",
+      "chief_complaint": "وجع في الظهر",
+      "status": "completed"
+    },
+    {
+      "id": "5493c174-7610-58c1-87aa-eb8fa227a3d3",
+      "patient_id": "1bcfda6b-e13c-521d-b895-0e91ee2627ee",
+      "doctor_id": "5fef1c68-add4-5bd6-9d9a-7cd270506a93",
+      "visit_date": "2026-11-08T10:00:00+00:00",
+      "chief_complaint": "ألم في الكتف",
+      "status": "completed"
+    },
+    {
+      "id": "8c4128db-dad1-5b7a-98a9-b3fb34449765",
+      "patient_id": "1bcfda6b-e13c-521d-b895-0e91ee2627ee",
+      "doctor_id": "5fef1c68-add4-5bd6-9d9a-7cd270506a93",
+      "visit_date": "2026-11-08T11:00:00+00:00",
+      "chief_complaint": "اضطراب النوم",
+      "status": "completed"
+    },
+    {
+      "id": "2c09b305-2703-523f-a417-fc09da878595",
+      "patient_id": "6a8001ef-d805-5006-9298-0cf3eeacd4ee",
+      "doctor_id": "5fef1c68-add4-5bd6-9d9a-7cd270506a93",
+      "visit_date": "2026-11-09T09:00:00+00:00",
+      "chief_complaint": "حكة في الجلد",
+      "status": "completed"
+    },
+    {
+      "id": "08c74fe5-698a-5fe1-921b-61e82e9e0bbd",
+      "patient_id": "6a8001ef-d805-5006-9298-0cf3eeacd4ee",
+      "doctor_id": "5fef1c68-add4-5bd6-9d9a-7cd270506a93",
+      "visit_date": "2026-11-09T10:00:00+00:00",
+      "chief_complaint": "ألم في الكتف",
+      "status": "completed"
+    },
+    {
+      "id": "b8a5e526-6bf0-5d8b-829e-4d2f52c15195",
+      "patient_id": "6a8001ef-d805-5006-9298-0cf3eeacd4ee",
+      "doctor_id": "5fef1c68-add4-5bd6-9d9a-7cd270506a93",
+      "visit_date": "2026-11-09T11:00:00+00:00",
+      "chief_complaint": "اضطراب النوم",
+      "status": "completed"
+    },
+    {
+      "id": "822b317d-0e43-5320-9223-28ada57d0ff1",
+      "patient_id": "6501c8ac-9a30-577b-91b4-e29efdf03b96",
+      "doctor_id": "5fef1c68-add4-5bd6-9d9a-7cd270506a93",
+      "visit_date": "2026-11-10T09:00:00+00:00",
+      "chief_complaint": "إرهاق",
+      "status": "completed"
+    },
+    {
+      "id": "33518a80-5e1c-52c7-81ee-da367e949379",
+      "patient_id": "6501c8ac-9a30-577b-91b4-e29efdf03b96",
+      "doctor_id": "5fef1c68-add4-5bd6-9d9a-7cd270506a93",
+      "visit_date": "2026-11-10T10:00:00+00:00",
+      "chief_complaint": "ألم في الكتف",
+      "status": "completed"
+    },
+    {
+      "id": "7d3b58a3-03d8-51e0-88e1-e0e97e9f514d",
+      "patient_id": "6501c8ac-9a30-577b-91b4-e29efdf03b96",
+      "doctor_id": "5fef1c68-add4-5bd6-9d9a-7cd270506a93",
+      "visit_date": "2026-11-10T11:00:00+00:00",
+      "chief_complaint": "اضطراب النوم",
+      "status": "completed"
+    }
+  ],
+  "prescription_attachments": [
+    {
+      "id": "0e09a21b-f433-5e22-9115-9d00d93d7ff4",
+      "patient_id": "709bffe2-d002-5675-9da7-25e4dee2e69b",
+      "visit_id": "36128efc-81de-5222-b66c-ca855a3fc918",
+      "kind": "prescription_image",
+      "file_name": "synthetic-prescription-01.jpg",
+      "mime_type": "image/jpeg",
+      "storage": "fixture_metadata_only",
+      "ocr_text": null,
+      "image_bytes": null
+    },
+    {
+      "id": "0fabce9f-69d5-5289-a4ac-366b230ba19f",
+      "patient_id": "8b2f6ac7-cd44-5b3b-93ec-2d3e5e60571a",
+      "visit_id": "1a134e28-1b0e-501d-8c05-014e22753932",
+      "kind": "prescription_image",
+      "file_name": "synthetic-prescription-02.jpg",
+      "mime_type": "image/jpeg",
+      "storage": "fixture_metadata_only",
+      "ocr_text": null,
+      "image_bytes": null
+    },
+    {
+      "id": "0607f219-80d8-57f7-be8a-64c29fd9c401",
+      "patient_id": "a6ee2d2d-3e33-5dac-89ef-03892873c733",
+      "visit_id": "8322b2ba-71c2-5268-bfe6-37c42f0e910e",
+      "kind": "prescription_image",
+      "file_name": "synthetic-prescription-03.jpg",
+      "mime_type": "image/jpeg",
+      "storage": "fixture_metadata_only",
+      "ocr_text": null,
+      "image_bytes": null
+    },
+    {
+      "id": "c812d70d-900d-5084-8f80-068920202226",
+      "patient_id": "5f7381e0-37f8-5f9e-a405-5037f0a1f87c",
+      "visit_id": "08f437fa-74e0-528f-b90f-5203561f51f7",
+      "kind": "prescription_image",
+      "file_name": "synthetic-prescription-04.jpg",
+      "mime_type": "image/jpeg",
+      "storage": "fixture_metadata_only",
+      "ocr_text": null,
+      "image_bytes": null
+    },
+    {
+      "id": "873bafcb-bb22-54e3-9b2d-68e561ca8cec",
+      "patient_id": "20347b1d-2704-52ce-a37a-984c267d62bb",
+      "visit_id": "52c24548-65f9-5728-8251-e8373c841b2a",
+      "kind": "prescription_image",
+      "file_name": "synthetic-prescription-05.jpg",
+      "mime_type": "image/jpeg",
+      "storage": "fixture_metadata_only",
+      "ocr_text": null,
+      "image_bytes": null
+    },
+    {
+      "id": "fb805935-a63a-5f7e-9571-04c6b17884ef",
+      "patient_id": "b7a09f67-b0cc-5b60-8d3f-db068f7e0dd7",
+      "visit_id": "9da3e72d-941a-5fc3-8bfa-5f1e18d1e6ff",
+      "kind": "prescription_image",
+      "file_name": "synthetic-prescription-06.jpg",
+      "mime_type": "image/jpeg",
+      "storage": "fixture_metadata_only",
+      "ocr_text": null,
+      "image_bytes": null
+    },
+    {
+      "id": "c5086a74-f239-5b74-adce-7db3ee681023",
+      "patient_id": "eb6099c6-2a58-5cd7-aa0c-dbaba062d16b",
+      "visit_id": "bb2b8f3f-9078-58c4-9d8f-78c5b9d008d7",
+      "kind": "prescription_image",
+      "file_name": "synthetic-prescription-07.jpg",
+      "mime_type": "image/jpeg",
+      "storage": "fixture_metadata_only",
+      "ocr_text": null,
+      "image_bytes": null
+    },
+    {
+      "id": "58b5f61d-3d7f-56b8-9a7b-3c00bd676b1e",
+      "patient_id": "1bcfda6b-e13c-521d-b895-0e91ee2627ee",
+      "visit_id": "8e31b39f-fb75-53c7-a77a-3cc8ad0a6174",
+      "kind": "prescription_image",
+      "file_name": "synthetic-prescription-08.jpg",
+      "mime_type": "image/jpeg",
+      "storage": "fixture_metadata_only",
+      "ocr_text": null,
+      "image_bytes": null
+    },
+    {
+      "id": "da70423c-9e6c-5a7c-99cc-1eeb2f0b70ab",
+      "patient_id": "6a8001ef-d805-5006-9298-0cf3eeacd4ee",
+      "visit_id": "2c09b305-2703-523f-a417-fc09da878595",
+      "kind": "prescription_image",
+      "file_name": "synthetic-prescription-09.jpg",
+      "mime_type": "image/jpeg",
+      "storage": "fixture_metadata_only",
+      "ocr_text": null,
+      "image_bytes": null
+    },
+    {
+      "id": "d3bf8172-8b97-595f-9b7b-70186a066f77",
+      "patient_id": "6501c8ac-9a30-577b-91b4-e29efdf03b96",
+      "visit_id": "822b317d-0e43-5320-9223-28ada57d0ff1",
+      "kind": "prescription_image",
+      "file_name": "synthetic-prescription-10.jpg",
+      "mime_type": "image/jpeg",
+      "storage": "fixture_metadata_only",
+      "ocr_text": null,
+      "image_bytes": null
+    }
+  ],
+  "appointments": [
+    {
+      "id": "ad9394cc-8e64-517f-8cbf-3f977a6b4010",
+      "patient_id": "709bffe2-d002-5675-9da7-25e4dee2e69b",
+      "doctor_id": "79afc664-79f3-551a-8c8b-5bf1029e95dd",
+      "starts_at": "2026-11-21T09:00:00+00:00",
+      "status": "scheduled"
+    },
+    {
+      "id": "195128fd-296c-5612-9dfc-79390c5d129b",
+      "patient_id": "8b2f6ac7-cd44-5b3b-93ec-2d3e5e60571a",
+      "doctor_id": "79afc664-79f3-551a-8c8b-5bf1029e95dd",
+      "starts_at": "2026-11-22T09:00:00+00:00",
+      "status": "scheduled"
+    },
+    {
+      "id": "316a7b38-1a80-56c2-b1cf-c2da235eeaae",
+      "patient_id": "a6ee2d2d-3e33-5dac-89ef-03892873c733",
+      "doctor_id": "79afc664-79f3-551a-8c8b-5bf1029e95dd",
+      "starts_at": "2026-11-23T09:00:00+00:00",
+      "status": "scheduled"
+    },
+    {
+      "id": "066d78d4-51d3-510e-bb3d-717995809ea0",
+      "patient_id": "5f7381e0-37f8-5f9e-a405-5037f0a1f87c",
+      "doctor_id": "79afc664-79f3-551a-8c8b-5bf1029e95dd",
+      "starts_at": "2026-11-24T09:00:00+00:00",
+      "status": "scheduled"
+    },
+    {
+      "id": "84bfb60a-fd0d-52aa-ae03-b19c1944b7ee",
+      "patient_id": "20347b1d-2704-52ce-a37a-984c267d62bb",
+      "doctor_id": "79afc664-79f3-551a-8c8b-5bf1029e95dd",
+      "starts_at": "2026-11-25T09:00:00+00:00",
+      "status": "scheduled"
+    },
+    {
+      "id": "0397123c-2f7b-5265-a738-632227927959",
+      "patient_id": "b7a09f67-b0cc-5b60-8d3f-db068f7e0dd7",
+      "doctor_id": "79afc664-79f3-551a-8c8b-5bf1029e95dd",
+      "starts_at": "2026-11-26T09:00:00+00:00",
+      "status": "scheduled"
+    },
+    {
+      "id": "673fb28f-7eae-585b-b1bf-7272726c0aa1",
+      "patient_id": "eb6099c6-2a58-5cd7-aa0c-dbaba062d16b",
+      "doctor_id": "5fef1c68-add4-5bd6-9d9a-7cd270506a93",
+      "starts_at": "2026-11-27T09:00:00+00:00",
+      "status": "scheduled"
+    },
+    {
+      "id": "6d50d551-224f-5efa-b419-b7a79ed79e1d",
+      "patient_id": "1bcfda6b-e13c-521d-b895-0e91ee2627ee",
+      "doctor_id": "5fef1c68-add4-5bd6-9d9a-7cd270506a93",
+      "starts_at": "2026-11-28T09:00:00+00:00",
+      "status": "scheduled"
+    },
+    {
+      "id": "329282a6-3820-5e93-8a87-a661ad90d9b6",
+      "patient_id": "6a8001ef-d805-5006-9298-0cf3eeacd4ee",
+      "doctor_id": "5fef1c68-add4-5bd6-9d9a-7cd270506a93",
+      "starts_at": "2026-11-29T09:00:00+00:00",
+      "status": "scheduled"
+    },
+    {
+      "id": "ee5813b8-8244-540f-8dc5-fa73e08005e7",
+      "patient_id": "6501c8ac-9a30-577b-91b4-e29efdf03b96",
+      "doctor_id": "5fef1c68-add4-5bd6-9d9a-7cd270506a93",
+      "starts_at": "2026-11-30T09:00:00+00:00",
+      "status": "scheduled"
+    }
+  ],
+  "followup_opportunities": [
+    {
+      "id": "c3aeabae-046d-5167-a653-6a90ee946db8",
+      "patient_id": "709bffe2-d002-5675-9da7-25e4dee2e69b",
+      "visit_id": "36128efc-81de-5222-b66c-ca855a3fc918",
+      "due_at": "2026-11-26T09:00:00+00:00",
+      "status": "scheduled",
+      "is_confirmed_report": false
+    },
+    {
+      "id": "45071550-76b3-5b80-ab11-bd8baf57e2d7",
+      "patient_id": "8b2f6ac7-cd44-5b3b-93ec-2d3e5e60571a",
+      "visit_id": "1a134e28-1b0e-501d-8c05-014e22753932",
+      "due_at": "2026-11-27T09:00:00+00:00",
+      "status": "scheduled",
+      "is_confirmed_report": false
+    },
+    {
+      "id": "52e2c0f7-604b-54ad-a9c0-acf2796f7d1b",
+      "patient_id": "a6ee2d2d-3e33-5dac-89ef-03892873c733",
+      "visit_id": "8322b2ba-71c2-5268-bfe6-37c42f0e910e",
+      "due_at": "2026-11-28T09:00:00+00:00",
+      "status": "scheduled",
+      "is_confirmed_report": false
+    },
+    {
+      "id": "6b89c10a-5319-5dcb-90b3-9deb04c227eb",
+      "patient_id": "5f7381e0-37f8-5f9e-a405-5037f0a1f87c",
+      "visit_id": "08f437fa-74e0-528f-b90f-5203561f51f7",
+      "due_at": "2026-11-29T09:00:00+00:00",
+      "status": "scheduled",
+      "is_confirmed_report": false
+    },
+    {
+      "id": "2aa1d698-b175-5731-b446-29749fdb9bc1",
+      "patient_id": "20347b1d-2704-52ce-a37a-984c267d62bb",
+      "visit_id": "52c24548-65f9-5728-8251-e8373c841b2a",
+      "due_at": "2026-11-30T09:00:00+00:00",
+      "status": "scheduled",
+      "is_confirmed_report": false
+    },
+    {
+      "id": "52c86546-ec68-578d-b7f4-d79bae41cb79",
+      "patient_id": "b7a09f67-b0cc-5b60-8d3f-db068f7e0dd7",
+      "visit_id": "9da3e72d-941a-5fc3-8bfa-5f1e18d1e6ff",
+      "due_at": "2026-12-01T09:00:00+00:00",
+      "status": "scheduled",
+      "is_confirmed_report": false
+    },
+    {
+      "id": "30b81e36-5268-559f-a742-9845a26fe0bf",
+      "patient_id": "eb6099c6-2a58-5cd7-aa0c-dbaba062d16b",
+      "visit_id": "bb2b8f3f-9078-58c4-9d8f-78c5b9d008d7",
+      "due_at": "2026-12-02T09:00:00+00:00",
+      "status": "scheduled",
+      "is_confirmed_report": false
+    },
+    {
+      "id": "7b5432df-4b7c-56b1-a97f-f1537cf73d4a",
+      "patient_id": "1bcfda6b-e13c-521d-b895-0e91ee2627ee",
+      "visit_id": "8e31b39f-fb75-53c7-a77a-3cc8ad0a6174",
+      "due_at": "2026-12-03T09:00:00+00:00",
+      "status": "scheduled",
+      "is_confirmed_report": false
+    },
+    {
+      "id": "d48551a7-3927-5b43-83fd-0dde8a762212",
+      "patient_id": "6a8001ef-d805-5006-9298-0cf3eeacd4ee",
+      "visit_id": "2c09b305-2703-523f-a417-fc09da878595",
+      "due_at": "2026-12-04T09:00:00+00:00",
+      "status": "scheduled",
+      "is_confirmed_report": false
+    },
+    {
+      "id": "33624295-7f8b-5c34-80c8-9995b654d5f9",
+      "patient_id": "6501c8ac-9a30-577b-91b4-e29efdf03b96",
+      "visit_id": "822b317d-0e43-5320-9223-28ada57d0ff1",
+      "due_at": "2026-12-05T09:00:00+00:00",
+      "status": "scheduled",
+      "is_confirmed_report": false
+    },
+    {
+      "id": "b2220f0f-64c3-52c7-b5ad-9ac7325d0aaf",
+      "patient_id": "96fee94a-e105-5f6a-90c1-2beb4ec562e5",
+      "visit_id": null,
+      "due_at": "2026-12-01T09:00:00+00:00",
+      "status": "scheduled",
+      "is_confirmed_report": false
+    }
+  ],
+  "reports": [
+    {
+      "id": "f0bcb25e-849f-5aaf-9085-9458c91c18be",
+      "document_id": "R001",
+      "patient_id": "709bffe2-d002-5675-9da7-25e4dee2e69b",
+      "visit_id": "36128efc-81de-5222-b66c-ca855a3fc918",
+      "report_type": "initial",
+      "confirmed_at": "2026-11-01T09:00:00+00:00"
+    },
+    {
+      "id": "6e36a48e-5cc4-5689-b430-0dd23bb23ea7",
+      "document_id": "R002",
+      "patient_id": "709bffe2-d002-5675-9da7-25e4dee2e69b",
+      "visit_id": "36128efc-81de-5222-b66c-ca855a3fc918",
+      "report_type": "followup",
+      "confirmed_at": "2026-11-02T10:00:00+00:00"
+    },
+    {
+      "id": "dbb89ee4-4a70-5171-a103-2006e5307e80",
+      "document_id": "R003",
+      "patient_id": "709bffe2-d002-5675-9da7-25e4dee2e69b",
+      "visit_id": "36128efc-81de-5222-b66c-ca855a3fc918",
+      "report_type": "followup",
+      "confirmed_at": "2026-11-03T11:00:00+00:00"
+    },
+    {
+      "id": "f05f12d1-9e33-570a-9308-eeeb5a077188",
+      "document_id": "R004",
+      "patient_id": "709bffe2-d002-5675-9da7-25e4dee2e69b",
+      "visit_id": "c4fb995c-c36d-5703-bff5-b8e85690673f",
+      "report_type": "initial",
+      "confirmed_at": "2026-11-01T12:00:00+00:00"
+    },
+    {
+      "id": "6c2e604d-42d3-57fa-b2c8-cc0c07967221",
+      "document_id": "R005",
+      "patient_id": "709bffe2-d002-5675-9da7-25e4dee2e69b",
+      "visit_id": "c0894127-de54-5ab6-9e5c-fb04e6186c7f",
+      "report_type": "initial",
+      "confirmed_at": "2026-11-01T13:00:00+00:00"
+    },
+    {
+      "id": "7af786c1-998c-5264-9de5-f38ca4e29f76",
+      "document_id": "R006",
+      "patient_id": "8b2f6ac7-cd44-5b3b-93ec-2d3e5e60571a",
+      "visit_id": "1a134e28-1b0e-501d-8c05-014e22753932",
+      "report_type": "initial",
+      "confirmed_at": "2026-11-02T09:00:00+00:00"
+    },
+    {
+      "id": "dc8c082d-07a8-5690-9325-2625dde75658",
+      "document_id": "R007",
+      "patient_id": "8b2f6ac7-cd44-5b3b-93ec-2d3e5e60571a",
+      "visit_id": "1a134e28-1b0e-501d-8c05-014e22753932",
+      "report_type": "followup",
+      "confirmed_at": "2026-11-03T10:00:00+00:00"
+    },
+    {
+      "id": "555dd521-e984-597b-91d7-c93c59d5e1b4",
+      "document_id": "R008",
+      "patient_id": "8b2f6ac7-cd44-5b3b-93ec-2d3e5e60571a",
+      "visit_id": "1a134e28-1b0e-501d-8c05-014e22753932",
+      "report_type": "followup",
+      "confirmed_at": "2026-11-04T11:00:00+00:00"
+    },
+    {
+      "id": "9b5b5ec6-af25-5d1a-81b0-eaefb794c4f0",
+      "document_id": "R009",
+      "patient_id": "8b2f6ac7-cd44-5b3b-93ec-2d3e5e60571a",
+      "visit_id": "356abe4c-6d3a-5a87-8466-6f023fab5aef",
+      "report_type": "initial",
+      "confirmed_at": "2026-11-02T12:00:00+00:00"
+    },
+    {
+      "id": "f1457362-7000-56b2-ac22-6539bc147907",
+      "document_id": "R010",
+      "patient_id": "8b2f6ac7-cd44-5b3b-93ec-2d3e5e60571a",
+      "visit_id": "8343e1d6-0fef-54c5-b2f0-0b372f57501e",
+      "report_type": "initial",
+      "confirmed_at": "2026-11-02T13:00:00+00:00"
+    },
+    {
+      "id": "8b5a27fb-3c3f-50dc-ad9a-adba3d1276e5",
+      "document_id": "R011",
+      "patient_id": "a6ee2d2d-3e33-5dac-89ef-03892873c733",
+      "visit_id": "8322b2ba-71c2-5268-bfe6-37c42f0e910e",
+      "report_type": "initial",
+      "confirmed_at": "2026-11-03T09:00:00+00:00"
+    },
+    {
+      "id": "dba79c6b-b72b-5e7f-a4bf-18087fa4cebe",
+      "document_id": "R012",
+      "patient_id": "a6ee2d2d-3e33-5dac-89ef-03892873c733",
+      "visit_id": "8322b2ba-71c2-5268-bfe6-37c42f0e910e",
+      "report_type": "followup",
+      "confirmed_at": "2026-11-04T10:00:00+00:00"
+    },
+    {
+      "id": "399d4c2a-c00a-5fc5-911d-56d7484a0afc",
+      "document_id": "R013",
+      "patient_id": "a6ee2d2d-3e33-5dac-89ef-03892873c733",
+      "visit_id": "8322b2ba-71c2-5268-bfe6-37c42f0e910e",
+      "report_type": "followup",
+      "confirmed_at": "2026-11-05T11:00:00+00:00"
+    },
+    {
+      "id": "dc278833-a30d-5edd-861b-2bb91304cd69",
+      "document_id": "R014",
+      "patient_id": "a6ee2d2d-3e33-5dac-89ef-03892873c733",
+      "visit_id": "a0d1c827-519d-5573-ba0f-c01a0f5a3fdc",
+      "report_type": "initial",
+      "confirmed_at": "2026-11-03T12:00:00+00:00"
+    },
+    {
+      "id": "669616eb-5e1f-54a2-bb20-9f020ebe03b1",
+      "document_id": "R015",
+      "patient_id": "a6ee2d2d-3e33-5dac-89ef-03892873c733",
+      "visit_id": "78a02817-aeb8-5741-8e43-d15b4a362487",
+      "report_type": "initial",
+      "confirmed_at": "2026-11-03T13:00:00+00:00"
+    },
+    {
+      "id": "02b8b981-61ca-5b56-ab0b-7669eb083ce1",
+      "document_id": "R016",
+      "patient_id": "5f7381e0-37f8-5f9e-a405-5037f0a1f87c",
+      "visit_id": "08f437fa-74e0-528f-b90f-5203561f51f7",
+      "report_type": "initial",
+      "confirmed_at": "2026-11-04T09:00:00+00:00"
+    },
+    {
+      "id": "debbfbb7-61c6-59a0-8aa8-471734278293",
+      "document_id": "R017",
+      "patient_id": "5f7381e0-37f8-5f9e-a405-5037f0a1f87c",
+      "visit_id": "08f437fa-74e0-528f-b90f-5203561f51f7",
+      "report_type": "followup",
+      "confirmed_at": "2026-11-05T10:00:00+00:00"
+    },
+    {
+      "id": "cbc3a6f7-8dc8-5399-8354-33e9541f779a",
+      "document_id": "R018",
+      "patient_id": "5f7381e0-37f8-5f9e-a405-5037f0a1f87c",
+      "visit_id": "08f437fa-74e0-528f-b90f-5203561f51f7",
+      "report_type": "followup",
+      "confirmed_at": "2026-11-06T11:00:00+00:00"
+    },
+    {
+      "id": "2b306c6b-6cf0-5105-af9e-3137f8df3b3b",
+      "document_id": "R019",
+      "patient_id": "5f7381e0-37f8-5f9e-a405-5037f0a1f87c",
+      "visit_id": "ba8798fb-b73d-5a12-a4f8-b516ab0d073e",
+      "report_type": "initial",
+      "confirmed_at": "2026-11-04T12:00:00+00:00"
+    },
+    {
+      "id": "0baa3933-18d5-5eeb-a9c8-b5c2f92968af",
+      "document_id": "R020",
+      "patient_id": "5f7381e0-37f8-5f9e-a405-5037f0a1f87c",
+      "visit_id": "e65d9737-83fd-5770-ad8e-f259709242ae",
+      "report_type": "initial",
+      "confirmed_at": "2026-11-04T13:00:00+00:00"
+    },
+    {
+      "id": "87aeca0e-971c-5129-bd3a-896c7c6f1341",
+      "document_id": "R021",
+      "patient_id": "20347b1d-2704-52ce-a37a-984c267d62bb",
+      "visit_id": "52c24548-65f9-5728-8251-e8373c841b2a",
+      "report_type": "initial",
+      "confirmed_at": "2026-11-05T09:00:00+00:00"
+    },
+    {
+      "id": "a7e060f2-2eaf-562c-a7c7-71299ce094ba",
+      "document_id": "R022",
+      "patient_id": "20347b1d-2704-52ce-a37a-984c267d62bb",
+      "visit_id": "52c24548-65f9-5728-8251-e8373c841b2a",
+      "report_type": "followup",
+      "confirmed_at": "2026-11-06T10:00:00+00:00"
+    },
+    {
+      "id": "719d8f98-91ca-57f9-ac39-09aa4559ba5c",
+      "document_id": "R023",
+      "patient_id": "20347b1d-2704-52ce-a37a-984c267d62bb",
+      "visit_id": "52c24548-65f9-5728-8251-e8373c841b2a",
+      "report_type": "followup",
+      "confirmed_at": "2026-11-07T11:00:00+00:00"
+    },
+    {
+      "id": "e888299b-34be-5f8d-8fed-0f3ec589fbe3",
+      "document_id": "R024",
+      "patient_id": "20347b1d-2704-52ce-a37a-984c267d62bb",
+      "visit_id": "261e824d-4286-5a6f-857e-765436b599d5",
+      "report_type": "initial",
+      "confirmed_at": "2026-11-05T12:00:00+00:00"
+    },
+    {
+      "id": "cbd1ec2f-5746-57f1-8061-0eacd49accf8",
+      "document_id": "R025",
+      "patient_id": "20347b1d-2704-52ce-a37a-984c267d62bb",
+      "visit_id": "fba54e8a-9f8a-57d4-8935-fbae67f693aa",
+      "report_type": "initial",
+      "confirmed_at": "2026-11-05T13:00:00+00:00"
+    },
+    {
+      "id": "0903e4a0-09c0-567e-be3f-b7c9034e4ef3",
+      "document_id": "R026",
+      "patient_id": "b7a09f67-b0cc-5b60-8d3f-db068f7e0dd7",
+      "visit_id": "9da3e72d-941a-5fc3-8bfa-5f1e18d1e6ff",
+      "report_type": "initial",
+      "confirmed_at": "2026-11-06T09:00:00+00:00"
+    },
+    {
+      "id": "b01860c7-5e00-5c43-9846-5ae4817c9f0a",
+      "document_id": "R027",
+      "patient_id": "b7a09f67-b0cc-5b60-8d3f-db068f7e0dd7",
+      "visit_id": "9da3e72d-941a-5fc3-8bfa-5f1e18d1e6ff",
+      "report_type": "followup",
+      "confirmed_at": "2026-11-07T10:00:00+00:00"
+    },
+    {
+      "id": "70499642-92ac-5e95-abed-457800745caa",
+      "document_id": "R028",
+      "patient_id": "b7a09f67-b0cc-5b60-8d3f-db068f7e0dd7",
+      "visit_id": "9da3e72d-941a-5fc3-8bfa-5f1e18d1e6ff",
+      "report_type": "followup",
+      "confirmed_at": "2026-11-08T11:00:00+00:00"
+    },
+    {
+      "id": "364247ef-bda8-5952-8112-033b533429c8",
+      "document_id": "R029",
+      "patient_id": "b7a09f67-b0cc-5b60-8d3f-db068f7e0dd7",
+      "visit_id": "989b0b3e-0069-5304-b955-c8cf17f6bd8c",
+      "report_type": "initial",
+      "confirmed_at": "2026-11-06T12:00:00+00:00"
+    },
+    {
+      "id": "cd1973b9-4da4-5f46-bf30-c28c07ea7c42",
+      "document_id": "R030",
+      "patient_id": "b7a09f67-b0cc-5b60-8d3f-db068f7e0dd7",
+      "visit_id": "2f8eefc9-92d6-5c05-9b88-f92e2e6003b5",
+      "report_type": "initial",
+      "confirmed_at": "2026-11-06T13:00:00+00:00"
+    },
+    {
+      "id": "24488a30-9a72-5c30-a723-636b1fa668c1",
+      "document_id": "R031",
+      "patient_id": "eb6099c6-2a58-5cd7-aa0c-dbaba062d16b",
+      "visit_id": "bb2b8f3f-9078-58c4-9d8f-78c5b9d008d7",
+      "report_type": "initial",
+      "confirmed_at": "2026-11-07T09:00:00+00:00"
+    },
+    {
+      "id": "f6551813-3905-5179-8bd4-66d64c9f7f6f",
+      "document_id": "R032",
+      "patient_id": "eb6099c6-2a58-5cd7-aa0c-dbaba062d16b",
+      "visit_id": "bb2b8f3f-9078-58c4-9d8f-78c5b9d008d7",
+      "report_type": "followup",
+      "confirmed_at": "2026-11-08T10:00:00+00:00"
+    },
+    {
+      "id": "69d5ba23-8d63-5ab5-b896-d6ca6df30d1c",
+      "document_id": "R033",
+      "patient_id": "eb6099c6-2a58-5cd7-aa0c-dbaba062d16b",
+      "visit_id": "bb2b8f3f-9078-58c4-9d8f-78c5b9d008d7",
+      "report_type": "followup",
+      "confirmed_at": "2026-11-09T11:00:00+00:00"
+    },
+    {
+      "id": "89eb63a5-e628-5132-9b70-263abe4d4aae",
+      "document_id": "R034",
+      "patient_id": "eb6099c6-2a58-5cd7-aa0c-dbaba062d16b",
+      "visit_id": "b262158f-4400-590f-9c7b-34da8becefeb",
+      "report_type": "initial",
+      "confirmed_at": "2026-11-07T12:00:00+00:00"
+    },
+    {
+      "id": "e25a0f47-7995-5301-a7b7-e17832ac7f1b",
+      "document_id": "R035",
+      "patient_id": "eb6099c6-2a58-5cd7-aa0c-dbaba062d16b",
+      "visit_id": "250070e2-a162-5a5a-ab06-e9f9cec3ad56",
+      "report_type": "initial",
+      "confirmed_at": "2026-11-07T13:00:00+00:00"
+    },
+    {
+      "id": "07743dd6-9bcc-5c9c-9508-2488d7b0a518",
+      "document_id": "R036",
+      "patient_id": "1bcfda6b-e13c-521d-b895-0e91ee2627ee",
+      "visit_id": "8e31b39f-fb75-53c7-a77a-3cc8ad0a6174",
+      "report_type": "initial",
+      "confirmed_at": "2026-11-08T09:00:00+00:00"
+    },
+    {
+      "id": "fb27c14e-6399-5a72-a9a9-ee5355fe7952",
+      "document_id": "R037",
+      "patient_id": "1bcfda6b-e13c-521d-b895-0e91ee2627ee",
+      "visit_id": "8e31b39f-fb75-53c7-a77a-3cc8ad0a6174",
+      "report_type": "followup",
+      "confirmed_at": "2026-11-09T10:00:00+00:00"
+    },
+    {
+      "id": "f72daf77-ca69-5f25-a8ec-39de01051b6b",
+      "document_id": "R038",
+      "patient_id": "1bcfda6b-e13c-521d-b895-0e91ee2627ee",
+      "visit_id": "8e31b39f-fb75-53c7-a77a-3cc8ad0a6174",
+      "report_type": "followup",
+      "confirmed_at": "2026-11-10T11:00:00+00:00"
+    },
+    {
+      "id": "eebc7c93-1476-5f62-9073-0dd6f7a839d9",
+      "document_id": "R039",
+      "patient_id": "1bcfda6b-e13c-521d-b895-0e91ee2627ee",
+      "visit_id": "5493c174-7610-58c1-87aa-eb8fa227a3d3",
+      "report_type": "initial",
+      "confirmed_at": "2026-11-08T12:00:00+00:00"
+    },
+    {
+      "id": "af8f482a-5198-5381-af1f-aa8138ffa13b",
+      "document_id": "R040",
+      "patient_id": "1bcfda6b-e13c-521d-b895-0e91ee2627ee",
+      "visit_id": "8c4128db-dad1-5b7a-98a9-b3fb34449765",
+      "report_type": "initial",
+      "confirmed_at": "2026-11-08T13:00:00+00:00"
+    },
+    {
+      "id": "368bed60-3607-5ad0-bcdf-4c277d677342",
+      "document_id": "R041",
+      "patient_id": "6a8001ef-d805-5006-9298-0cf3eeacd4ee",
+      "visit_id": "2c09b305-2703-523f-a417-fc09da878595",
+      "report_type": "initial",
+      "confirmed_at": "2026-11-09T09:00:00+00:00"
+    },
+    {
+      "id": "063e02bf-9164-5cc4-b18a-f25c41dc6d73",
+      "document_id": "R042",
+      "patient_id": "6a8001ef-d805-5006-9298-0cf3eeacd4ee",
+      "visit_id": "2c09b305-2703-523f-a417-fc09da878595",
+      "report_type": "followup",
+      "confirmed_at": "2026-11-10T10:00:00+00:00"
+    },
+    {
+      "id": "ea36e304-afa4-51b2-880b-6a412da76bb4",
+      "document_id": "R043",
+      "patient_id": "6a8001ef-d805-5006-9298-0cf3eeacd4ee",
+      "visit_id": "2c09b305-2703-523f-a417-fc09da878595",
+      "report_type": "followup",
+      "confirmed_at": "2026-11-11T11:00:00+00:00"
+    },
+    {
+      "id": "b808b3a8-8026-527a-8fcd-68a7e22da7c6",
+      "document_id": "R044",
+      "patient_id": "6a8001ef-d805-5006-9298-0cf3eeacd4ee",
+      "visit_id": "08c74fe5-698a-5fe1-921b-61e82e9e0bbd",
+      "report_type": "initial",
+      "confirmed_at": "2026-11-09T12:00:00+00:00"
+    },
+    {
+      "id": "bb152b36-ef86-5065-aca2-64618a63debd",
+      "document_id": "R045",
+      "patient_id": "6a8001ef-d805-5006-9298-0cf3eeacd4ee",
+      "visit_id": "b8a5e526-6bf0-5d8b-829e-4d2f52c15195",
+      "report_type": "initial",
+      "confirmed_at": "2026-11-09T13:00:00+00:00"
+    },
+    {
+      "id": "59cec254-94ac-59ca-8654-ced6cddb8c8c",
+      "document_id": "R046",
+      "patient_id": "6501c8ac-9a30-577b-91b4-e29efdf03b96",
+      "visit_id": "822b317d-0e43-5320-9223-28ada57d0ff1",
+      "report_type": "initial",
+      "confirmed_at": "2026-11-10T09:00:00+00:00"
+    },
+    {
+      "id": "a76c8858-f0b4-5761-a7fe-94a91a16b5c6",
+      "document_id": "R047",
+      "patient_id": "6501c8ac-9a30-577b-91b4-e29efdf03b96",
+      "visit_id": "822b317d-0e43-5320-9223-28ada57d0ff1",
+      "report_type": "followup",
+      "confirmed_at": "2026-11-11T10:00:00+00:00"
+    },
+    {
+      "id": "f0659838-71a2-5fb5-a667-d5dc78331b15",
+      "document_id": "R048",
+      "patient_id": "6501c8ac-9a30-577b-91b4-e29efdf03b96",
+      "visit_id": "822b317d-0e43-5320-9223-28ada57d0ff1",
+      "report_type": "followup",
+      "confirmed_at": "2026-11-12T11:00:00+00:00"
+    },
+    {
+      "id": "087d752a-efcf-548a-b0a9-745817b14b95",
+      "document_id": "R049",
+      "patient_id": "6501c8ac-9a30-577b-91b4-e29efdf03b96",
+      "visit_id": "33518a80-5e1c-52c7-81ee-da367e949379",
+      "report_type": "initial",
+      "confirmed_at": "2026-11-10T12:00:00+00:00"
+    },
+    {
+      "id": "e8bae9ec-3a95-5e74-aa19-2438529dfd43",
+      "document_id": "R050",
+      "patient_id": "6501c8ac-9a30-577b-91b4-e29efdf03b96",
+      "visit_id": "7d3b58a3-03d8-51e0-88e1-e0e97e9f514d",
+      "report_type": "initial",
+      "confirmed_at": "2026-11-10T13:00:00+00:00"
+    }
+  ]
+}

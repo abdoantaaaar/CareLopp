@@ -1,0 +1,13 @@
+{
+  "stage": "patient_llm",
+  "dataset_version": "careloop-eval-v1",
+  "synthetic_only": true,
+  "case_count": 30,
+  "corpus_count": null,
+  "files": {
+    "datasets/patient_llm/scenarios.json": {
+      "sha256": "036971802a3d05a71f9d2e301a06abfcb4053a4bae6879c1dd45371378efc24d"
+    }
+  },
+  "status": "PREPARED_NOT_LIVE_EVALUATED"
+}

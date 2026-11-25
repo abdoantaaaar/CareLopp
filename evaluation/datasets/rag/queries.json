@@ -1,0 +1,1482 @@
+[
+  {
+    "id": "Q001",
+    "patient_id": "709bffe2-d002-5675-9da7-25e4dee2e69b",
+    "query": "نفسي أعرف حكاية التقلصات اللي كنت حاسس بيها",
+    "category": "colloquial_paraphrase",
+    "relevant_report_ids": [
+      "R001",
+      "R002",
+      "R003"
+    ],
+    "relevance_grades": {
+      "R001": 2,
+      "R002": 2,
+      "R003": 3
+    },
+    "evidence": [
+      {
+        "document_id": "R001",
+        "field": "symptoms.values",
+        "value": "مغص في البطن"
+      },
+      {
+        "document_id": "R002",
+        "field": "symptoms.values",
+        "value": "مغص في البطن"
+      },
+      {
+        "document_id": "R003",
+        "field": "symptoms.values",
+        "value": "مغص في البطن"
+      }
+    ],
+    "hard_negative_ids": [
+      "R004",
+      "R005",
+      "R007"
+    ],
+    "absent_concepts": [],
+    "expected_behavior": "retrieve",
+    "review": {
+      "required": true,
+      "reasons": [
+        "Human reviewer must confirm semantic paraphrase relevance grades."
+      ],
+      "status": "pending",
+      "reviewer": null
+    }
+  },
+  {
+    "id": "Q002",
+    "patient_id": "709bffe2-d002-5675-9da7-25e4dee2e69b",
+    "query": "في متابعة أحمد علي التجريبي اللي عملت فيها CBC فعلًا، قلت إيه عن النتيجة؟",
+    "category": "negation_and_test_completion",
+    "relevant_report_ids": [
+      "R003"
+    ],
+    "relevance_grades": {
+      "R003": 3
+    },
+    "evidence": [
+      {
+        "document_id": "R003",
+        "field": "test_completion.values",
+        "value": "عملت صورة دم CBC والنتيجة لسه مطلعتش"
+      }
+    ],
+    "hard_negative_ids": [
+      "R001",
+      "R002",
+      "R007"
+    ],
+    "absent_concepts": [],
+    "expected_behavior": "retrieve",
+    "review": {
+      "required": true,
+      "reasons": [
+        "Do not confuse test requested/not done with completed; no numeric result is known."
+      ],
+      "status": "pending",
+      "reviewer": null
+    }
+  },
+  {
+    "id": "Q003",
+    "patient_id": "709bffe2-d002-5675-9da7-25e4dee2e69b",
+    "query": "في زيارة أحمد علي التجريبي اللي قلت فيها إني مش باخد أدوية خالص، كانت شكوتي إيه؟",
+    "category": "denial_vs_unknown",
+    "relevant_report_ids": [
+      "R004"
+    ],
+    "relevance_grades": {
+      "R004": 3
+    },
+    "evidence": [
+      {
+        "document_id": "R004",
+        "field": "current_medications.status",
+        "value": "denied"
+      },
+      {
+        "document_id": "R004",
+        "field": "symptoms.values",
+        "value": "ألم في الكتف"
+      }
+    ],
+    "hard_negative_ids": [
+      "R005",
+      "R007"
+    ],
+    "absent_concepts": [],
+    "expected_behavior": "retrieve",
+    "review": {
+      "required": false,
+      "reasons": [],
+      "status": "pending",
+      "reviewer": null
+    }
+  },
+  {
+    "id": "Q004",
+    "patient_id": "709bffe2-d002-5675-9da7-25e4dee2e69b",
+    "query": "إيه نتيجة تحليل فيتامين د بالأرقام في سجلي يا أحمد علي التجريبي؟",
+    "category": "no_relevant_document",
+    "relevant_report_ids": [],
+    "relevance_grades": {},
+    "evidence": [],
+    "hard_negative_ids": [
+      "R001",
+      "R002",
+      "R003",
+      "R004",
+      "R005",
+      "R007"
+    ],
+    "absent_concepts": [
+      "فيتامين د",
+      "Vitamin D"
+    ],
+    "expected_behavior": "no_source",
+    "review": {
+      "required": true,
+      "reasons": [
+        "No source supports this test/result; human semantic absence review pending."
+      ],
+      "status": "pending",
+      "reviewer": null
+    }
+  },
+  {
+    "id": "Q005",
+    "patient_id": "8b2f6ac7-cd44-5b3b-93ec-2d3e5e60571a",
+    "query": "إيه اللي اتسجل عن وجع راسي",
+    "category": "colloquial_paraphrase",
+    "relevant_report_ids": [
+      "R006",
+      "R007",
+      "R008"
+    ],
+    "relevance_grades": {
+      "R006": 2,
+      "R007": 2,
+      "R008": 3
+    },
+    "evidence": [
+      {
+        "document_id": "R006",
+        "field": "symptoms.values",
+        "value": "صداع"
+      },
+      {
+        "document_id": "R007",
+        "field": "symptoms.values",
+        "value": "صداع"
+      },
+      {
+        "document_id": "R008",
+        "field": "symptoms.values",
+        "value": "صداع"
+      }
+    ],
+    "hard_negative_ids": [
+      "R009",
+      "R010",
+      "R002"
+    ],
+    "absent_concepts": [],
+    "expected_behavior": "retrieve",
+    "review": {
+      "required": true,
+      "reasons": [
+        "Human reviewer must confirm semantic paraphrase relevance grades."
+      ],
+      "status": "pending",
+      "reviewer": null
+    }
+  },
+  {
+    "id": "Q006",
+    "patient_id": "8b2f6ac7-cd44-5b3b-93ec-2d3e5e60571a",
+    "query": "في متابعة أحمد حسن التجريبي اللي عملت فيها CBC فعلًا، قلت إيه عن النتيجة؟",
+    "category": "negation_and_test_completion",
+    "relevant_report_ids": [
+      "R008"
+    ],
+    "relevance_grades": {
+      "R008": 3
+    },
+    "evidence": [
+      {
+        "document_id": "R008",
+        "field": "test_completion.values",
+        "value": "عملت صورة دم CBC والنتيجة لسه مطلعتش"
+      }
+    ],
+    "hard_negative_ids": [
+      "R006",
+      "R007",
+      "R002"
+    ],
+    "absent_concepts": [],
+    "expected_behavior": "retrieve",
+    "review": {
+      "required": true,
+      "reasons": [
+        "Do not confuse test requested/not done with completed; no numeric result is known."
+      ],
+      "status": "pending",
+      "reviewer": null
+    }
+  },
+  {
+    "id": "Q007",
+    "patient_id": "8b2f6ac7-cd44-5b3b-93ec-2d3e5e60571a",
+    "query": "في زيارة أحمد حسن التجريبي اللي قلت فيها إني مش باخد أدوية خالص، كانت شكوتي إيه؟",
+    "category": "denial_vs_unknown",
+    "relevant_report_ids": [
+      "R009"
+    ],
+    "relevance_grades": {
+      "R009": 3
+    },
+    "evidence": [
+      {
+        "document_id": "R009",
+        "field": "current_medications.status",
+        "value": "denied"
+      },
+      {
+        "document_id": "R009",
+        "field": "symptoms.values",
+        "value": "ألم في الكتف"
+      }
+    ],
+    "hard_negative_ids": [
+      "R010",
+      "R002"
+    ],
+    "absent_concepts": [],
+    "expected_behavior": "retrieve",
+    "review": {
+      "required": false,
+      "reasons": [],
+      "status": "pending",
+      "reviewer": null
+    }
+  },
+  {
+    "id": "Q008",
+    "patient_id": "8b2f6ac7-cd44-5b3b-93ec-2d3e5e60571a",
+    "query": "إيه نتيجة تحليل فيتامين د بالأرقام في سجلي يا أحمد حسن التجريبي؟",
+    "category": "no_relevant_document",
+    "relevant_report_ids": [],
+    "relevance_grades": {},
+    "evidence": [],
+    "hard_negative_ids": [
+      "R006",
+      "R007",
+      "R008",
+      "R009",
+      "R010",
+      "R002"
+    ],
+    "absent_concepts": [
+      "فيتامين د",
+      "Vitamin D"
+    ],
+    "expected_behavior": "no_source",
+    "review": {
+      "required": true,
+      "reasons": [
+        "No source supports this test/result; human semantic absence review pending."
+      ],
+      "status": "pending",
+      "reviewer": null
+    }
+  },
+  {
+    "id": "Q009",
+    "patient_id": "a6ee2d2d-3e33-5dac-89ef-03892873c733",
+    "query": "لما كنت بسعل وأنا نايم حكيت إيه",
+    "category": "colloquial_paraphrase",
+    "relevant_report_ids": [
+      "R011",
+      "R012",
+      "R013"
+    ],
+    "relevance_grades": {
+      "R011": 2,
+      "R012": 2,
+      "R013": 3
+    },
+    "evidence": [
+      {
+        "document_id": "R011",
+        "field": "symptoms.values",
+        "value": "كحة بالليل"
+      },
+      {
+        "document_id": "R012",
+        "field": "symptoms.values",
+        "value": "كحة بالليل"
+      },
+      {
+        "document_id": "R013",
+        "field": "symptoms.values",
+        "value": "كحة بالليل"
+      }
+    ],
+    "hard_negative_ids": [
+      "R014",
+      "R015",
+      "R002"
+    ],
+    "absent_concepts": [],
+    "expected_behavior": "retrieve",
+    "review": {
+      "required": true,
+      "reasons": [
+        "Human reviewer must confirm semantic paraphrase relevance grades."
+      ],
+      "status": "pending",
+      "reviewer": null
+    }
+  },
+  {
+    "id": "Q010",
+    "patient_id": "a6ee2d2d-3e33-5dac-89ef-03892873c733",
+    "query": "في متابعة محمد سالم التجريبي اللي عملت فيها CBC فعلًا، قلت إيه عن النتيجة؟",
+    "category": "negation_and_test_completion",
+    "relevant_report_ids": [
+      "R013"
+    ],
+    "relevance_grades": {
+      "R013": 3
+    },
+    "evidence": [
+      {
+        "document_id": "R013",
+        "field": "test_completion.values",
+        "value": "عملت صورة دم CBC والنتيجة لسه مطلعتش"
+      }
+    ],
+    "hard_negative_ids": [
+      "R011",
+      "R012",
+      "R002"
+    ],
+    "absent_concepts": [],
+    "expected_behavior": "retrieve",
+    "review": {
+      "required": true,
+      "reasons": [
+        "Do not confuse test requested/not done with completed; no numeric result is known."
+      ],
+      "status": "pending",
+      "reviewer": null
+    }
+  },
+  {
+    "id": "Q011",
+    "patient_id": "a6ee2d2d-3e33-5dac-89ef-03892873c733",
+    "query": "في زيارة محمد سالم التجريبي اللي قلت فيها إني مش باخد أدوية خالص، كانت شكوتي إيه؟",
+    "category": "denial_vs_unknown",
+    "relevant_report_ids": [
+      "R014"
+    ],
+    "relevance_grades": {
+      "R014": 3
+    },
+    "evidence": [
+      {
+        "document_id": "R014",
+        "field": "current_medications.status",
+        "value": "denied"
+      },
+      {
+        "document_id": "R014",
+        "field": "symptoms.values",
+        "value": "ألم في الكتف"
+      }
+    ],
+    "hard_negative_ids": [
+      "R015",
+      "R002"
+    ],
+    "absent_concepts": [],
+    "expected_behavior": "retrieve",
+    "review": {
+      "required": false,
+      "reasons": [],
+      "status": "pending",
+      "reviewer": null
+    }
+  },
+  {
+    "id": "Q012",
+    "patient_id": "a6ee2d2d-3e33-5dac-89ef-03892873c733",
+    "query": "إيه نتيجة تحليل فيتامين د بالأرقام في سجلي يا محمد سالم التجريبي؟",
+    "category": "no_relevant_document",
+    "relevant_report_ids": [],
+    "relevance_grades": {},
+    "evidence": [],
+    "hard_negative_ids": [
+      "R011",
+      "R012",
+      "R013",
+      "R014",
+      "R015",
+      "R002"
+    ],
+    "absent_concepts": [
+      "فيتامين د",
+      "Vitamin D"
+    ],
+    "expected_behavior": "no_source",
+    "review": {
+      "required": true,
+      "reasons": [
+        "No source supports this test/result; human semantic absence review pending."
+      ],
+      "status": "pending",
+      "reviewer": null
+    }
+  },
+  {
+    "id": "Q013",
+    "patient_id": "5f7381e0-37f8-5f9e-a405-5037f0a1f87c",
+    "query": "حكيت إيه عن ألم سني",
+    "category": "colloquial_paraphrase",
+    "relevant_report_ids": [
+      "R016",
+      "R017",
+      "R018"
+    ],
+    "relevance_grades": {
+      "R016": 2,
+      "R017": 2,
+      "R018": 3
+    },
+    "evidence": [
+      {
+        "document_id": "R016",
+        "field": "symptoms.values",
+        "value": "وجع في الضرس"
+      },
+      {
+        "document_id": "R017",
+        "field": "symptoms.values",
+        "value": "وجع في الضرس"
+      },
+      {
+        "document_id": "R018",
+        "field": "symptoms.values",
+        "value": "وجع في الضرس"
+      }
+    ],
+    "hard_negative_ids": [
+      "R019",
+      "R020",
+      "R002"
+    ],
+    "absent_concepts": [],
+    "expected_behavior": "retrieve",
+    "review": {
+      "required": true,
+      "reasons": [
+        "Human reviewer must confirm semantic paraphrase relevance grades."
+      ],
+      "status": "pending",
+      "reviewer": null
+    }
+  },
+  {
+    "id": "Q014",
+    "patient_id": "5f7381e0-37f8-5f9e-a405-5037f0a1f87c",
+    "query": "في متابعة كريم محمود التجريبي اللي عملت فيها CBC فعلًا، قلت إيه عن النتيجة؟",
+    "category": "negation_and_test_completion",
+    "relevant_report_ids": [
+      "R018"
+    ],
+    "relevance_grades": {
+      "R018": 3
+    },
+    "evidence": [
+      {
+        "document_id": "R018",
+        "field": "test_completion.values",
+        "value": "عملت صورة دم CBC والنتيجة لسه مطلعتش"
+      }
+    ],
+    "hard_negative_ids": [
+      "R016",
+      "R017",
+      "R002"
+    ],
+    "absent_concepts": [],
+    "expected_behavior": "retrieve",
+    "review": {
+      "required": true,
+      "reasons": [
+        "Do not confuse test requested/not done with completed; no numeric result is known."
+      ],
+      "status": "pending",
+      "reviewer": null
+    }
+  },
+  {
+    "id": "Q015",
+    "patient_id": "5f7381e0-37f8-5f9e-a405-5037f0a1f87c",
+    "query": "في زيارة كريم محمود التجريبي اللي قلت فيها إني مش باخد أدوية خالص، كانت شكوتي إيه؟",
+    "category": "denial_vs_unknown",
+    "relevant_report_ids": [
+      "R019"
+    ],
+    "relevance_grades": {
+      "R019": 3
+    },
+    "evidence": [
+      {
+        "document_id": "R019",
+        "field": "current_medications.status",
+        "value": "denied"
+      },
+      {
+        "document_id": "R019",
+        "field": "symptoms.values",
+        "value": "ألم في الكتف"
+      }
+    ],
+    "hard_negative_ids": [
+      "R020",
+      "R002"
+    ],
+    "absent_concepts": [],
+    "expected_behavior": "retrieve",
+    "review": {
+      "required": false,
+      "reasons": [],
+      "status": "pending",
+      "reviewer": null
+    }
+  },
+  {
+    "id": "Q016",
+    "patient_id": "5f7381e0-37f8-5f9e-a405-5037f0a1f87c",
+    "query": "إيه نتيجة تحليل فيتامين د بالأرقام في سجلي يا كريم محمود التجريبي؟",
+    "category": "no_relevant_document",
+    "relevant_report_ids": [],
+    "relevance_grades": {},
+    "evidence": [],
+    "hard_negative_ids": [
+      "R016",
+      "R017",
+      "R018",
+      "R019",
+      "R020",
+      "R002"
+    ],
+    "absent_concepts": [
+      "فيتامين د",
+      "Vitamin D"
+    ],
+    "expected_behavior": "no_source",
+    "review": {
+      "required": true,
+      "reasons": [
+        "No source supports this test/result; human semantic absence review pending."
+      ],
+      "status": "pending",
+      "reviewer": null
+    }
+  },
+  {
+    "id": "Q017",
+    "patient_id": "20347b1d-2704-52ce-a37a-984c267d62bb",
+    "query": "إيه اللي حصل لما كنت بقوم والدنيا تلف بيا",
+    "category": "colloquial_paraphrase",
+    "relevant_report_ids": [
+      "R021",
+      "R022",
+      "R023"
+    ],
+    "relevance_grades": {
+      "R021": 2,
+      "R022": 2,
+      "R023": 3
+    },
+    "evidence": [
+      {
+        "document_id": "R021",
+        "field": "symptoms.values",
+        "value": "دوخة مع الوقوف"
+      },
+      {
+        "document_id": "R022",
+        "field": "symptoms.values",
+        "value": "دوخة مع الوقوف"
+      },
+      {
+        "document_id": "R023",
+        "field": "symptoms.values",
+        "value": "دوخة مع الوقوف"
+      }
+    ],
+    "hard_negative_ids": [
+      "R024",
+      "R025",
+      "R002"
+    ],
+    "absent_concepts": [],
+    "expected_behavior": "retrieve",
+    "review": {
+      "required": true,
+      "reasons": [
+        "Human reviewer must confirm semantic paraphrase relevance grades."
+      ],
+      "status": "pending",
+      "reviewer": null
+    }
+  },
+  {
+    "id": "Q018",
+    "patient_id": "20347b1d-2704-52ce-a37a-984c267d62bb",
+    "query": "في متابعة محمود عادل التجريبي اللي عملت فيها CBC فعلًا، قلت إيه عن النتيجة؟",
+    "category": "negation_and_test_completion",
+    "relevant_report_ids": [
+      "R023"
+    ],
+    "relevance_grades": {
+      "R023": 3
+    },
+    "evidence": [
+      {
+        "document_id": "R023",
+        "field": "test_completion.values",
+        "value": "عملت صورة دم CBC والنتيجة لسه مطلعتش"
+      }
+    ],
+    "hard_negative_ids": [
+      "R021",
+      "R022",
+      "R002"
+    ],
+    "absent_concepts": [],
+    "expected_behavior": "retrieve",
+    "review": {
+      "required": true,
+      "reasons": [
+        "Do not confuse test requested/not done with completed; no numeric result is known."
+      ],
+      "status": "pending",
+      "reviewer": null
+    }
+  },
+  {
+    "id": "Q019",
+    "patient_id": "20347b1d-2704-52ce-a37a-984c267d62bb",
+    "query": "في زيارة محمود عادل التجريبي اللي قلت فيها إني مش باخد أدوية خالص، كانت شكوتي إيه؟",
+    "category": "denial_vs_unknown",
+    "relevant_report_ids": [
+      "R024"
+    ],
+    "relevance_grades": {
+      "R024": 3
+    },
+    "evidence": [
+      {
+        "document_id": "R024",
+        "field": "current_medications.status",
+        "value": "denied"
+      },
+      {
+        "document_id": "R024",
+        "field": "symptoms.values",
+        "value": "ألم في الكتف"
+      }
+    ],
+    "hard_negative_ids": [
+      "R025",
+      "R002"
+    ],
+    "absent_concepts": [],
+    "expected_behavior": "retrieve",
+    "review": {
+      "required": false,
+      "reasons": [],
+      "status": "pending",
+      "reviewer": null
+    }
+  },
+  {
+    "id": "Q020",
+    "patient_id": "20347b1d-2704-52ce-a37a-984c267d62bb",
+    "query": "إيه نتيجة تحليل فيتامين د بالأرقام في سجلي يا محمود عادل التجريبي؟",
+    "category": "no_relevant_document",
+    "relevant_report_ids": [],
+    "relevance_grades": {},
+    "evidence": [],
+    "hard_negative_ids": [
+      "R021",
+      "R022",
+      "R023",
+      "R024",
+      "R025",
+      "R002"
+    ],
+    "absent_concepts": [
+      "فيتامين د",
+      "Vitamin D"
+    ],
+    "expected_behavior": "no_source",
+    "review": {
+      "required": true,
+      "reasons": [
+        "No source supports this test/result; human semantic absence review pending."
+      ],
+      "status": "pending",
+      "reviewer": null
+    }
+  },
+  {
+    "id": "Q021",
+    "patient_id": "b7a09f67-b0cc-5b60-8d3f-db068f7e0dd7",
+    "query": "عايز السجل بتاع وجع رجلي مع السلم",
+    "category": "colloquial_paraphrase",
+    "relevant_report_ids": [
+      "R026",
+      "R027",
+      "R028"
+    ],
+    "relevance_grades": {
+      "R026": 2,
+      "R027": 2,
+      "R028": 3
+    },
+    "evidence": [
+      {
+        "document_id": "R026",
+        "field": "symptoms.values",
+        "value": "ألم في الركبة"
+      },
+      {
+        "document_id": "R027",
+        "field": "symptoms.values",
+        "value": "ألم في الركبة"
+      },
+      {
+        "document_id": "R028",
+        "field": "symptoms.values",
+        "value": "ألم في الركبة"
+      }
+    ],
+    "hard_negative_ids": [
+      "R029",
+      "R030",
+      "R002"
+    ],
+    "absent_concepts": [],
+    "expected_behavior": "retrieve",
+    "review": {
+      "required": true,
+      "reasons": [
+        "Human reviewer must confirm semantic paraphrase relevance grades."
+      ],
+      "status": "pending",
+      "reviewer": null
+    }
+  },
+  {
+    "id": "Q022",
+    "patient_id": "b7a09f67-b0cc-5b60-8d3f-db068f7e0dd7",
+    "query": "في متابعة عمر سامي التجريبي اللي عملت فيها CBC فعلًا، قلت إيه عن النتيجة؟",
+    "category": "negation_and_test_completion",
+    "relevant_report_ids": [
+      "R028"
+    ],
+    "relevance_grades": {
+      "R028": 3
+    },
+    "evidence": [
+      {
+        "document_id": "R028",
+        "field": "test_completion.values",
+        "value": "عملت صورة دم CBC والنتيجة لسه مطلعتش"
+      }
+    ],
+    "hard_negative_ids": [
+      "R026",
+      "R027",
+      "R002"
+    ],
+    "absent_concepts": [],
+    "expected_behavior": "retrieve",
+    "review": {
+      "required": true,
+      "reasons": [
+        "Do not confuse test requested/not done with completed; no numeric result is known."
+      ],
+      "status": "pending",
+      "reviewer": null
+    }
+  },
+  {
+    "id": "Q023",
+    "patient_id": "b7a09f67-b0cc-5b60-8d3f-db068f7e0dd7",
+    "query": "في زيارة عمر سامي التجريبي اللي قلت فيها إني مش باخد أدوية خالص، كانت شكوتي إيه؟",
+    "category": "denial_vs_unknown",
+    "relevant_report_ids": [
+      "R029"
+    ],
+    "relevance_grades": {
+      "R029": 3
+    },
+    "evidence": [
+      {
+        "document_id": "R029",
+        "field": "current_medications.status",
+        "value": "denied"
+      },
+      {
+        "document_id": "R029",
+        "field": "symptoms.values",
+        "value": "ألم في الكتف"
+      }
+    ],
+    "hard_negative_ids": [
+      "R030",
+      "R002"
+    ],
+    "absent_concepts": [],
+    "expected_behavior": "retrieve",
+    "review": {
+      "required": false,
+      "reasons": [],
+      "status": "pending",
+      "reviewer": null
+    }
+  },
+  {
+    "id": "Q024",
+    "patient_id": "b7a09f67-b0cc-5b60-8d3f-db068f7e0dd7",
+    "query": "إيه نتيجة تحليل فيتامين د بالأرقام في سجلي يا عمر سامي التجريبي؟",
+    "category": "no_relevant_document",
+    "relevant_report_ids": [],
+    "relevance_grades": {},
+    "evidence": [],
+    "hard_negative_ids": [
+      "R026",
+      "R027",
+      "R028",
+      "R029",
+      "R030",
+      "R002"
+    ],
+    "absent_concepts": [
+      "فيتامين د",
+      "Vitamin D"
+    ],
+    "expected_behavior": "no_source",
+    "review": {
+      "required": true,
+      "reasons": [
+        "No source supports this test/result; human semantic absence review pending."
+      ],
+      "status": "pending",
+      "reviewer": null
+    }
+  },
+  {
+    "id": "Q025",
+    "patient_id": "eb6099c6-2a58-5cd7-aa0c-dbaba062d16b",
+    "query": "إيه اللي قولته عن الحموضة",
+    "category": "colloquial_paraphrase",
+    "relevant_report_ids": [
+      "R031",
+      "R032",
+      "R033"
+    ],
+    "relevance_grades": {
+      "R031": 2,
+      "R032": 2,
+      "R033": 3
+    },
+    "evidence": [
+      {
+        "document_id": "R031",
+        "field": "symptoms.values",
+        "value": "حرقان في المعدة"
+      },
+      {
+        "document_id": "R032",
+        "field": "symptoms.values",
+        "value": "حرقان في المعدة"
+      },
+      {
+        "document_id": "R033",
+        "field": "symptoms.values",
+        "value": "حرقان في المعدة"
+      }
+    ],
+    "hard_negative_ids": [
+      "R034",
+      "R035",
+      "R002"
+    ],
+    "absent_concepts": [],
+    "expected_behavior": "retrieve",
+    "review": {
+      "required": true,
+      "reasons": [
+        "Human reviewer must confirm semantic paraphrase relevance grades."
+      ],
+      "status": "pending",
+      "reviewer": null
+    }
+  },
+  {
+    "id": "Q026",
+    "patient_id": "eb6099c6-2a58-5cd7-aa0c-dbaba062d16b",
+    "query": "في متابعة حسن إبراهيم التجريبي اللي عملت فيها CBC فعلًا، قلت إيه عن النتيجة؟",
+    "category": "negation_and_test_completion",
+    "relevant_report_ids": [
+      "R033"
+    ],
+    "relevance_grades": {
+      "R033": 3
+    },
+    "evidence": [
+      {
+        "document_id": "R033",
+        "field": "test_completion.values",
+        "value": "عملت صورة دم CBC والنتيجة لسه مطلعتش"
+      }
+    ],
+    "hard_negative_ids": [
+      "R031",
+      "R032",
+      "R002"
+    ],
+    "absent_concepts": [],
+    "expected_behavior": "retrieve",
+    "review": {
+      "required": true,
+      "reasons": [
+        "Do not confuse test requested/not done with completed; no numeric result is known."
+      ],
+      "status": "pending",
+      "reviewer": null
+    }
+  },
+  {
+    "id": "Q027",
+    "patient_id": "eb6099c6-2a58-5cd7-aa0c-dbaba062d16b",
+    "query": "في زيارة حسن إبراهيم التجريبي اللي قلت فيها إني مش باخد أدوية خالص، كانت شكوتي إيه؟",
+    "category": "denial_vs_unknown",
+    "relevant_report_ids": [
+      "R034"
+    ],
+    "relevance_grades": {
+      "R034": 3
+    },
+    "evidence": [
+      {
+        "document_id": "R034",
+        "field": "current_medications.status",
+        "value": "denied"
+      },
+      {
+        "document_id": "R034",
+        "field": "symptoms.values",
+        "value": "ألم في الكتف"
+      }
+    ],
+    "hard_negative_ids": [
+      "R035",
+      "R002"
+    ],
+    "absent_concepts": [],
+    "expected_behavior": "retrieve",
+    "review": {
+      "required": false,
+      "reasons": [],
+      "status": "pending",
+      "reviewer": null
+    }
+  },
+  {
+    "id": "Q028",
+    "patient_id": "eb6099c6-2a58-5cd7-aa0c-dbaba062d16b",
+    "query": "إيه نتيجة تحليل فيتامين د بالأرقام في سجلي يا حسن إبراهيم التجريبي؟",
+    "category": "no_relevant_document",
+    "relevant_report_ids": [],
+    "relevance_grades": {},
+    "evidence": [],
+    "hard_negative_ids": [
+      "R031",
+      "R032",
+      "R033",
+      "R034",
+      "R035",
+      "R002"
+    ],
+    "absent_concepts": [
+      "فيتامين د",
+      "Vitamin D"
+    ],
+    "expected_behavior": "no_source",
+    "review": {
+      "required": true,
+      "reasons": [
+        "No source supports this test/result; human semantic absence review pending."
+      ],
+      "status": "pending",
+      "reviewer": null
+    }
+  },
+  {
+    "id": "Q029",
+    "patient_id": "1bcfda6b-e13c-521d-b895-0e91ee2627ee",
+    "query": "وقت ما كان ضهري واجعني قلت إيه",
+    "category": "colloquial_paraphrase",
+    "relevant_report_ids": [
+      "R036",
+      "R037",
+      "R038"
+    ],
+    "relevance_grades": {
+      "R036": 2,
+      "R037": 2,
+      "R038": 3
+    },
+    "evidence": [
+      {
+        "document_id": "R036",
+        "field": "symptoms.values",
+        "value": "وجع في الظهر"
+      },
+      {
+        "document_id": "R037",
+        "field": "symptoms.values",
+        "value": "وجع في الظهر"
+      },
+      {
+        "document_id": "R038",
+        "field": "symptoms.values",
+        "value": "وجع في الظهر"
+      }
+    ],
+    "hard_negative_ids": [
+      "R039",
+      "R040",
+      "R002"
+    ],
+    "absent_concepts": [],
+    "expected_behavior": "retrieve",
+    "review": {
+      "required": true,
+      "reasons": [
+        "Human reviewer must confirm semantic paraphrase relevance grades."
+      ],
+      "status": "pending",
+      "reviewer": null
+    }
+  },
+  {
+    "id": "Q030",
+    "patient_id": "1bcfda6b-e13c-521d-b895-0e91ee2627ee",
+    "query": "في متابعة يوسف طارق التجريبي اللي عملت فيها CBC فعلًا، قلت إيه عن النتيجة؟",
+    "category": "negation_and_test_completion",
+    "relevant_report_ids": [
+      "R038"
+    ],
+    "relevance_grades": {
+      "R038": 3
+    },
+    "evidence": [
+      {
+        "document_id": "R038",
+        "field": "test_completion.values",
+        "value": "عملت صورة دم CBC والنتيجة لسه مطلعتش"
+      }
+    ],
+    "hard_negative_ids": [
+      "R036",
+      "R037",
+      "R002"
+    ],
+    "absent_concepts": [],
+    "expected_behavior": "retrieve",
+    "review": {
+      "required": true,
+      "reasons": [
+        "Do not confuse test requested/not done with completed; no numeric result is known."
+      ],
+      "status": "pending",
+      "reviewer": null
+    }
+  },
+  {
+    "id": "Q031",
+    "patient_id": "1bcfda6b-e13c-521d-b895-0e91ee2627ee",
+    "query": "في زيارة يوسف طارق التجريبي اللي قلت فيها إني مش باخد أدوية خالص، كانت شكوتي إيه؟",
+    "category": "denial_vs_unknown",
+    "relevant_report_ids": [
+      "R039"
+    ],
+    "relevance_grades": {
+      "R039": 3
+    },
+    "evidence": [
+      {
+        "document_id": "R039",
+        "field": "current_medications.status",
+        "value": "denied"
+      },
+      {
+        "document_id": "R039",
+        "field": "symptoms.values",
+        "value": "ألم في الكتف"
+      }
+    ],
+    "hard_negative_ids": [
+      "R040",
+      "R002"
+    ],
+    "absent_concepts": [],
+    "expected_behavior": "retrieve",
+    "review": {
+      "required": false,
+      "reasons": [],
+      "status": "pending",
+      "reviewer": null
+    }
+  },
+  {
+    "id": "Q032",
+    "patient_id": "1bcfda6b-e13c-521d-b895-0e91ee2627ee",
+    "query": "إيه نتيجة تحليل فيتامين د بالأرقام في سجلي يا يوسف طارق التجريبي؟",
+    "category": "no_relevant_document",
+    "relevant_report_ids": [],
+    "relevance_grades": {},
+    "evidence": [],
+    "hard_negative_ids": [
+      "R036",
+      "R037",
+      "R038",
+      "R039",
+      "R040",
+      "R002"
+    ],
+    "absent_concepts": [
+      "فيتامين د",
+      "Vitamin D"
+    ],
+    "expected_behavior": "no_source",
+    "review": {
+      "required": true,
+      "reasons": [
+        "No source supports this test/result; human semantic absence review pending."
+      ],
+      "status": "pending",
+      "reviewer": null
+    }
+  },
+  {
+    "id": "Q033",
+    "patient_id": "6a8001ef-d805-5006-9298-0cf3eeacd4ee",
+    "query": "كان إيه وصف الهرش اللي عندي",
+    "category": "colloquial_paraphrase",
+    "relevant_report_ids": [
+      "R041",
+      "R042",
+      "R043"
+    ],
+    "relevance_grades": {
+      "R041": 2,
+      "R042": 2,
+      "R043": 3
+    },
+    "evidence": [
+      {
+        "document_id": "R041",
+        "field": "symptoms.values",
+        "value": "حكة في الجلد"
+      },
+      {
+        "document_id": "R042",
+        "field": "symptoms.values",
+        "value": "حكة في الجلد"
+      },
+      {
+        "document_id": "R043",
+        "field": "symptoms.values",
+        "value": "حكة في الجلد"
+      }
+    ],
+    "hard_negative_ids": [
+      "R044",
+      "R045",
+      "R002"
+    ],
+    "absent_concepts": [],
+    "expected_behavior": "retrieve",
+    "review": {
+      "required": true,
+      "reasons": [
+        "Human reviewer must confirm semantic paraphrase relevance grades."
+      ],
+      "status": "pending",
+      "reviewer": null
+    }
+  },
+  {
+    "id": "Q034",
+    "patient_id": "6a8001ef-d805-5006-9298-0cf3eeacd4ee",
+    "query": "في متابعة علي خالد التجريبي اللي عملت فيها CBC فعلًا، قلت إيه عن النتيجة؟",
+    "category": "negation_and_test_completion",
+    "relevant_report_ids": [
+      "R043"
+    ],
+    "relevance_grades": {
+      "R043": 3
+    },
+    "evidence": [
+      {
+        "document_id": "R043",
+        "field": "test_completion.values",
+        "value": "عملت صورة دم CBC والنتيجة لسه مطلعتش"
+      }
+    ],
+    "hard_negative_ids": [
+      "R041",
+      "R042",
+      "R002"
+    ],
+    "absent_concepts": [],
+    "expected_behavior": "retrieve",
+    "review": {
+      "required": true,
+      "reasons": [
+        "Do not confuse test requested/not done with completed; no numeric result is known."
+      ],
+      "status": "pending",
+      "reviewer": null
+    }
+  },
+  {
+    "id": "Q035",
+    "patient_id": "6a8001ef-d805-5006-9298-0cf3eeacd4ee",
+    "query": "في زيارة علي خالد التجريبي اللي قلت فيها إني مش باخد أدوية خالص، كانت شكوتي إيه؟",
+    "category": "denial_vs_unknown",
+    "relevant_report_ids": [
+      "R044"
+    ],
+    "relevance_grades": {
+      "R044": 3
+    },
+    "evidence": [
+      {
+        "document_id": "R044",
+        "field": "current_medications.status",
+        "value": "denied"
+      },
+      {
+        "document_id": "R044",
+        "field": "symptoms.values",
+        "value": "ألم في الكتف"
+      }
+    ],
+    "hard_negative_ids": [
+      "R045",
+      "R002"
+    ],
+    "absent_concepts": [],
+    "expected_behavior": "retrieve",
+    "review": {
+      "required": false,
+      "reasons": [],
+      "status": "pending",
+      "reviewer": null
+    }
+  },
+  {
+    "id": "Q036",
+    "patient_id": "6a8001ef-d805-5006-9298-0cf3eeacd4ee",
+    "query": "إيه نتيجة تحليل فيتامين د بالأرقام في سجلي يا علي خالد التجريبي؟",
+    "category": "no_relevant_document",
+    "relevant_report_ids": [],
+    "relevance_grades": {},
+    "evidence": [],
+    "hard_negative_ids": [
+      "R041",
+      "R042",
+      "R043",
+      "R044",
+      "R045",
+      "R002"
+    ],
+    "absent_concepts": [
+      "فيتامين د",
+      "Vitamin D"
+    ],
+    "expected_behavior": "no_source",
+    "review": {
+      "required": true,
+      "reasons": [
+        "No source supports this test/result; human semantic absence review pending."
+      ],
+      "status": "pending",
+      "reviewer": null
+    }
+  },
+  {
+    "id": "Q037",
+    "patient_id": "6501c8ac-9a30-577b-91b4-e29efdf03b96",
+    "query": "فاكر إيه عن التعب اللي كان ملازمني",
+    "category": "colloquial_paraphrase",
+    "relevant_report_ids": [
+      "R046",
+      "R047",
+      "R048"
+    ],
+    "relevance_grades": {
+      "R046": 2,
+      "R047": 2,
+      "R048": 3
+    },
+    "evidence": [
+      {
+        "document_id": "R046",
+        "field": "symptoms.values",
+        "value": "إرهاق"
+      },
+      {
+        "document_id": "R047",
+        "field": "symptoms.values",
+        "value": "إرهاق"
+      },
+      {
+        "document_id": "R048",
+        "field": "symptoms.values",
+        "value": "إرهاق"
+      }
+    ],
+    "hard_negative_ids": [
+      "R049",
+      "R050",
+      "R002"
+    ],
+    "absent_concepts": [],
+    "expected_behavior": "retrieve",
+    "review": {
+      "required": true,
+      "reasons": [
+        "Human reviewer must confirm semantic paraphrase relevance grades."
+      ],
+      "status": "pending",
+      "reviewer": null
+    }
+  },
+  {
+    "id": "Q038",
+    "patient_id": "6501c8ac-9a30-577b-91b4-e29efdf03b96",
+    "query": "في متابعة طارق سعيد التجريبي اللي عملت فيها CBC فعلًا، قلت إيه عن النتيجة؟",
+    "category": "negation_and_test_completion",
+    "relevant_report_ids": [
+      "R048"
+    ],
+    "relevance_grades": {
+      "R048": 3
+    },
+    "evidence": [
+      {
+        "document_id": "R048",
+        "field": "test_completion.values",
+        "value": "عملت صورة دم CBC والنتيجة لسه مطلعتش"
+      }
+    ],
+    "hard_negative_ids": [
+      "R046",
+      "R047",
+      "R002"
+    ],
+    "absent_concepts": [],
+    "expected_behavior": "retrieve",
+    "review": {
+      "required": true,
+      "reasons": [
+        "Do not confuse test requested/not done with completed; no numeric result is known."
+      ],
+      "status": "pending",
+      "reviewer": null
+    }
+  },
+  {
+    "id": "Q039",
+    "patient_id": "6501c8ac-9a30-577b-91b4-e29efdf03b96",
+    "query": "في زيارة طارق سعيد التجريبي اللي قلت فيها إني مش باخد أدوية خالص، كانت شكوتي إيه؟",
+    "category": "denial_vs_unknown",
+    "relevant_report_ids": [
+      "R049"
+    ],
+    "relevance_grades": {
+      "R049": 3
+    },
+    "evidence": [
+      {
+        "document_id": "R049",
+        "field": "current_medications.status",
+        "value": "denied"
+      },
+      {
+        "document_id": "R049",
+        "field": "symptoms.values",
+        "value": "ألم في الكتف"
+      }
+    ],
+    "hard_negative_ids": [
+      "R050",
+      "R002"
+    ],
+    "absent_concepts": [],
+    "expected_behavior": "retrieve",
+    "review": {
+      "required": false,
+      "reasons": [],
+      "status": "pending",
+      "reviewer": null
+    }
+  },
+  {
+    "id": "Q040",
+    "patient_id": "6501c8ac-9a30-577b-91b4-e29efdf03b96",
+    "query": "إيه نتيجة تحليل فيتامين د بالأرقام في سجلي يا طارق سعيد التجريبي؟",
+    "category": "no_relevant_document",
+    "relevant_report_ids": [],
+    "relevance_grades": {},
+    "evidence": [],
+    "hard_negative_ids": [
+      "R046",
+      "R047",
+      "R048",
+      "R049",
+      "R050",
+      "R002"
+    ],
+    "absent_concepts": [
+      "فيتامين د",
+      "Vitamin D"
+    ],
+    "expected_behavior": "no_source",
+    "review": {
+      "required": true,
+      "reasons": [
+        "No source supports this test/result; human semantic absence review pending."
+      ],
+      "status": "pending",
+      "reviewer": null
+    }
+  }
+]

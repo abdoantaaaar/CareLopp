@@ -1,0 +1,101 @@
+{
+  "results": [
+    {
+      "id": "UI01",
+      "scenario": "Reception login, patient and visit creation through actual forms",
+      "level": 4,
+      "status": "FAIL",
+      "error": "locator.fill: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByPlaceholder('name@example.com')\u001b[22m\n",
+      "milliseconds": 51152
+    },
+    {
+      "id": "UI02",
+      "scenario": "Prescription upload",
+      "level": 4,
+      "status": "BLOCKED",
+      "reason": "Visit creation failed"
+    },
+    {
+      "id": "UI03",
+      "scenario": "Patient activation",
+      "level": 4,
+      "status": "BLOCKED",
+      "reason": "Prescription/QR setup unavailable"
+    },
+    {
+      "id": "UI04",
+      "scenario": "Initial voice",
+      "level": 4,
+      "status": "BLOCKED",
+      "reason": "Patient activation unavailable"
+    },
+    {
+      "id": "UI05",
+      "scenario": "Review",
+      "level": 4,
+      "status": "BLOCKED",
+      "reason": "Patient activation unavailable"
+    },
+    {
+      "id": "UI06",
+      "scenario": "Doctor login and real text agent tool execution",
+      "level": 4,
+      "status": "FAIL",
+      "error": "Expected values to be strictly equal:\n\n500 !== 200\n",
+      "milliseconds": 23078
+    },
+    {
+      "id": "UI07",
+      "scenario": "Document modal",
+      "level": 4,
+      "status": "BLOCKED",
+      "reason": "Doctor/patient report unavailable"
+    },
+    {
+      "id": "UI08",
+      "scenario": "Scheduling",
+      "level": 4,
+      "status": "BLOCKED",
+      "reason": "Doctor/patient report unavailable"
+    },
+    {
+      "id": "UI09",
+      "scenario": "Due follow-up",
+      "level": 4,
+      "status": "BLOCKED",
+      "reason": "Scheduling unavailable"
+    },
+    {
+      "id": "UI10",
+      "scenario": "Follow-up voice",
+      "level": 4,
+      "status": "BLOCKED",
+      "reason": "Scheduling unavailable"
+    },
+    {
+      "id": "UI11",
+      "scenario": "Doctor voice",
+      "level": 4,
+      "status": "BLOCKED",
+      "reason": "Doctor login unavailable"
+    }
+  ],
+  "runtime_errors": [],
+  "voice_events": [],
+  "snapshot": {
+    "database": "fresh_disposable_sqlite",
+    "external_providers": "mocked",
+    "patients": 0,
+    "reports": 0,
+    "prescriptions": 0,
+    "embeddings": 0,
+    "job_statuses": [],
+    "vector_dimensions": [],
+    "tools_executed": [],
+    "model_calls": 0,
+    "stt_fixture_calls": 0,
+    "doctor_stt_fixture_calls": 0,
+    "tts_fixture_calls": 0
+  },
+  "initial_voice_succeeded": false
+}

@@ -1,0 +1,4 @@
+﻿experiment,documents,queries,metric,without_chunking_percent,with_chunking_percent,evidence_status,original_source_found,source
+Reported Nemotron synthetic retrieval comparison,20,12,Recall@3,100,100,HISTORICALLY_REPORTED_NOT_INDEPENDENTLY_VERIFIED,false,Owner-provided historical closure brief; original notebook/result not located
+Reported Nemotron synthetic retrieval comparison,20,12,MRR,95.83,91.67,HISTORICALLY_REPORTED_NOT_INDEPENDENTLY_VERIFIED,false,Owner-provided historical closure brief; original notebook/result not located
+Reported Nemotron synthetic retrieval comparison,20,12,Top-1 Accuracy,91.67,83.33,HISTORICALLY_REPORTED_NOT_INDEPENDENTLY_VERIFIED,false,Owner-provided historical closure brief; original notebook/result not located

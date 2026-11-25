@@ -1,0 +1,137 @@
+{
+  "whisper": {
+    "provider": "Groq",
+    "audited_model": "whisper-large-v3",
+    "integration_points": [
+      {
+        "symbol": "app.services.speech_to_text:SpeechToTextService.transcribe",
+        "file": "backend/app/services/speech_to_text.py",
+        "line": 74,
+        "signature": "(self, *, filename: 'str', content_type: 'str', data: 'bytes') -> 'TranscriptionResult'",
+        "source_sha256": "b993afbfbee8dcb33ae551ac51dad056a87376f3888b69f04129385d2436d83b"
+      },
+      {
+        "symbol": "app.services.audio_validation:validate_audio",
+        "file": "backend/app/services/audio_validation.py",
+        "line": 44,
+        "signature": "(data: 'bytes', filename: 'str | None', content_type: 'str | None') -> 'tuple[str, str]'",
+        "source_sha256": "de70759af8313e37d5db1ce5768a512cceccf124938baf63a5117f939bb2a1ac"
+      }
+    ]
+  },
+  "patient_llm": {
+    "provider": "Groq",
+    "audited_model": "openai/gpt-oss-120b",
+    "integration_points": [
+      {
+        "symbol": "app.services.rag_answer_provider:GroqRagAnswerProvider.generate_text",
+        "file": "backend/app/services/rag_answer_provider.py",
+        "line": 141,
+        "signature": "(self, prompt: 'str', *, system_prompt: 'str' = 'Respond naturally in Egyptian Arabic.', response_schema: 'dict | None' = None, max_completion_tokens: 'int | None' = None, reasoning_effort: \"Literal['low', 'medium', 'high'] | None\" = None) -> 'str'",
+        "source_sha256": "1bf5934f60bc8f17e0d95bd1930ee9529504381469a4f64298b634d8d8d99bf6"
+      },
+      {
+        "symbol": "app.services.patient_story_service:PatientStoryExtractionService.extract_patient_story",
+        "file": "backend/app/services/patient_story_service.py",
+        "line": 171,
+        "signature": "(self, story_input: 'PatientStoryInput') -> 'StoryExtractionResult'",
+        "source_sha256": "a988ea4960367d91f90edee79444b00b0d3e69323ce9963644c624126fc4321f"
+      },
+      {
+        "symbol": "app.services.patient_story_service:PatientStoryProcessingService.process_patient_story",
+        "file": "backend/app/services/patient_story_service.py",
+        "line": 336,
+        "signature": "(self, story_input: 'PatientStoryInput') -> 'StoryProcessingResult'",
+        "source_sha256": "a988ea4960367d91f90edee79444b00b0d3e69323ce9963644c624126fc4321f"
+      },
+      {
+        "symbol": "app.services.patient_story_policy:PatientStoryQuestionPolicy",
+        "file": "backend/app/services/patient_story_policy.py",
+        "line": 42,
+        "signature": "(max_followup_questions: 'int' = 4)",
+        "source_sha256": "d85c236abb54ebddc92a19b2424a36c6013a8128366d0758584b37e05ee10ec8"
+      },
+      {
+        "symbol": "app.services.onboarding_manager:PatientOnboardingConversationManager.confirm",
+        "file": "backend/app/services/onboarding_manager.py",
+        "line": 580,
+        "signature": "(self, db: 'Session', patient: 'PatientRecord', payload: 'OnboardingConfirmIn') -> 'OnboardingConfirmationOut'",
+        "source_sha256": "cebac949964248f2b9eeb449a22d4ffeee91d734a7bb09f62e697c237ccbd719"
+      }
+    ]
+  },
+  "doctor_agent": {
+    "provider": "Groq",
+    "audited_model": "openai/gpt-oss-120b",
+    "integration_points": [
+      {
+        "symbol": "app.services.doctor_agent_service:DoctorAgentService.handle_doctor_agent_request",
+        "file": "backend/app/services/doctor_agent_service.py",
+        "line": 728,
+        "signature": "(self, db: 'Session', doctor_id: 'UUID', payload: 'DoctorAssistantIn') -> 'RagAnswerOut'",
+        "source_sha256": "d906de4b7906ff016e8aeb56363ecc31c1fab0af6da1f20dec73c39f26fe8c70"
+      },
+      {
+        "symbol": "app.services.doctor_agent_service:DoctorAgentToolExecutor.execute",
+        "file": "backend/app/services/doctor_agent_service.py",
+        "line": 284,
+        "signature": "(self, name: 'str', raw_arguments: 'Any') -> 'dict[str, Any]'",
+        "source_sha256": "d906de4b7906ff016e8aeb56363ecc31c1fab0af6da1f20dec73c39f26fe8c70"
+      }
+    ]
+  },
+  "rag": {
+    "provider": "OpenRouter",
+    "audited_model": "nvidia/nemotron-3.5-embed-1b:free",
+    "integration_points": [
+      {
+        "symbol": "app.services.embedding_service:OpenRouterEmbeddingService.generate_document_embedding",
+        "file": "backend/app/services/embedding_service.py",
+        "line": 63,
+        "signature": "(self, text: 'str') -> 'list[float]'",
+        "source_sha256": "50ac90b7e49b86b6c4767bcf7846c9ea519187978d3fb683f2cb5d95d80f0e4a"
+      },
+      {
+        "symbol": "app.services.embedding_service:OpenRouterEmbeddingService.generate_query_embedding",
+        "file": "backend/app/services/embedding_service.py",
+        "line": 66,
+        "signature": "(self, text: 'str') -> 'list[float]'",
+        "source_sha256": "50ac90b7e49b86b6c4767bcf7846c9ea519187978d3fb683f2cb5d95d80f0e4a"
+      },
+      {
+        "symbol": "app.services.patient_report_document_service:build_patient_report_document",
+        "file": "backend/app/services/patient_report_document_service.py",
+        "line": 37,
+        "signature": "(db: 'Session', report_id: 'UUID') -> 'PatientReportDocument'",
+        "source_sha256": "49cf787b2a865cfc532c5991b2cc9c20cf5c54a9856c8bc5acb109ab5d664005"
+      },
+      {
+        "symbol": "app.services.rag_service:RagRetrievalService.search_patient_history",
+        "file": "backend/app/services/rag_service.py",
+        "line": 29,
+        "signature": "(self, db: 'Session', patient_id: 'UUID', question: 'str', top_k: 'int' = 3) -> 'list[dict]'",
+        "source_sha256": "db51a8765376ac6f6f17e748cbcf211afed5bfa3072faa516d2bd10ce42644d0"
+      }
+    ]
+  },
+  "tts": {
+    "provider": "ElevenLabs",
+    "audited_model": "eleven_multilingual_v2",
+    "integration_points": [
+      {
+        "symbol": "app.services.text_to_speech:ElevenLabsTextToSpeechService.synthesize_speech",
+        "file": "backend/app/services/text_to_speech.py",
+        "line": 75,
+        "signature": "(self, text: 'str', voice_id: 'str | None' = None, *, cacheable: 'bool' = False) -> 'SynthesizedSpeech'",
+        "source_sha256": "b09c4b51db642d6b018d12b4011be009d6a96d80363a0f879a884e20cb68d88b"
+      },
+      {
+        "symbol": "app.services.text_to_speech:ElevenLabsTextToSpeechService.stream_speech",
+        "file": "backend/app/services/text_to_speech.py",
+        "line": 137,
+        "signature": "(self, text: 'str', voice_id: 'str | None' = None) -> 'AsyncIterator[bytes]'",
+        "source_sha256": "b09c4b51db642d6b018d12b4011be009d6a96d80363a0f879a884e20cb68d88b"
+      }
+    ]
+  }
+}

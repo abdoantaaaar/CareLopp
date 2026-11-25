@@ -1,0 +1,19 @@
+{
+  "audited_at": "2026-11-18",
+  "source": "Code and allowlisted public configuration; not a provider health check",
+  "configured_public_values": {
+    "groq_stt_model": "whisper-large-v3",
+    "rag_answer_provider": "groq",
+    "rag_answer_model": "openai/gpt-oss-120b",
+    "patient_story_dynamic_followup_enabled": false,
+    "patient_story_provider_fallback_enabled": true,
+    "elevenlabs_model_id": "eleven_multilingual_v2",
+    "elevenlabs_output_format": "mp3_44100_128",
+    "elevenlabs_voice_id_configured": true
+  },
+  "code_defaults_used_where_no_local_override": {
+    "openrouter_embedding_model": "nvidia/nemotron-3.5-embed-1b:free",
+    "embedding_dimensions": 2048
+  },
+  "scope": "No secret, voice identifier, connection string, JWT, patient record, or live availability claim is stored in this snapshot"
+}

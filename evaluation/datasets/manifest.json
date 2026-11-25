@@ -1,0 +1,63 @@
+{
+  "dataset_version": "careloop-eval-v1",
+  "authorship": "Hand-authored synthetic references; no provider-generated ground truth",
+  "ids": "UUID5 under careloop-eval-v1 namespace; ordered W/P/D/R/Q/T identifiers",
+  "created_for": "2026-11-18 offline preparation",
+  "synthetic_only": true,
+  "cases": {
+    "whisper": 25,
+    "patient_llm": 30,
+    "doctor_agent": 50,
+    "rag": 40,
+    "tts": 20
+  },
+  "rag_corpus_documents": 50,
+  "files": {
+    "datasets/whisper/manifest.json": {
+      "sha256": "bde78856ecfdd6dc33730cc133a0e9a0071612505992d6a07f8074e37a4c7d7c",
+      "records": 25
+    },
+    "datasets/patient_llm/scenarios.json": {
+      "sha256": "036971802a3d05a71f9d2e301a06abfcb4053a4bae6879c1dd45371378efc24d",
+      "records": 30
+    },
+    "datasets/doctor_agent/scenarios.json": {
+      "sha256": "a822ee2cf37490363bfb740553d00e7069b439c0518c2a736a72a081443d4ce4",
+      "records": 50
+    },
+    "datasets/doctor_agent/fixtures.json": {
+      "sha256": "4257cb4d711a648321e5fdf6c65d44f5a4ccf6ea365ce3c2746a8776678bbea3",
+      "records": null
+    },
+    "datasets/rag/documents.json": {
+      "sha256": "ca9d10f10c2a0a7484f9d603d3f35508794cdf917e61b2ca9100b0f59139e6f0",
+      "records": 50
+    },
+    "datasets/rag/queries.json": {
+      "sha256": "0b6fe3751d8388762a3cf0011c3a3915bd409468ee903a494ddb0466291b0c3f",
+      "records": 40
+    },
+    "datasets/tts/sentences.json": {
+      "sha256": "42021ac17304dadb20682387fea471c2ff6d03e518825de41ec6e00ff42f7890",
+      "records": 20
+    },
+    "datasets/patient_llm/manifest.json": {
+      "sha256": "ca6c5a3c5b6afa603ad806fe734e329b3792ce4e9251debc8c9f0612271de315",
+      "records": null
+    },
+    "datasets/doctor_agent/manifest.json": {
+      "sha256": "8c7a4f90aeaca96c2480b4a781105e49b722c25b1ef05a4c6f5feb208ecd9d0a",
+      "records": null
+    },
+    "datasets/rag/manifest.json": {
+      "sha256": "ce25f28da3fe51c3a75ea6675d10d81548a980199af37a9cfbb4231ec1cf610d",
+      "records": null
+    },
+    "datasets/tts/manifest.json": {
+      "sha256": "1fd3f3bb3d71ef27d185bf5f70eb07c16103ba23b1413d955b8c7ea96e923561",
+      "records": null
+    }
+  },
+  "audio_ground_truth": "Unrecorded prompts are NOT verified transcripts",
+  "provider_requests": 0
+}

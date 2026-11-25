@@ -1,0 +1,16 @@
+{
+  "management_connector_found": false,
+  "neon_cli_found": false,
+  "management_api_key_configured": false,
+  "project_id_configured": false,
+  "testing_branch_url_configured": false,
+  "branch_created": false,
+  "management_identity_verified": false,
+  "configured_rag_enabled": true,
+  "configured_authorized_development_rag": true,
+  "existing_data_verified_all_synthetic": false,
+  "existing_data_cloned": false,
+  "primary_writes": 0,
+  "worker_started_on_primary": false,
+  "external_ai_calls": 0
+}

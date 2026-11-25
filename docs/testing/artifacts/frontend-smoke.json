@@ -1,0 +1,74 @@
+[
+  {
+    "command": "scripts\\check-chatbot-ui.mjs",
+    "status": "PASS",
+    "exit_code": 0,
+    "output": "CHATBOT_UI_STATIC_CHECK=PASS\n"
+  },
+  {
+    "command": "scripts\\check-doctor-voice-loop.mjs",
+    "status": "PASS",
+    "exit_code": 0,
+    "output": "DOCTOR_TWO_TURNS_CONSTANT_SILENCE_AND_TRANSIENT_PLAYBACK_END=PASS\n"
+  },
+  {
+    "command": "scripts\\check-doctor-voice-socket.mjs",
+    "status": "PASS",
+    "exit_code": 0,
+    "output": "DOCTOR_SOCKET_PLAYBACK_RECOVERY_AND_CLOSED_SESSION_ISOLATION=PASS\n"
+  },
+  {
+    "command": "scripts\\check-hands-free-call.mjs",
+    "status": "PASS",
+    "exit_code": 0,
+    "output": "PASS state machine connect\nPASS state machine listen\nPASS state machine end\nPASS two-turn loop returns to listening\nPASS natural pause window is at least three seconds\nPASS patient gets at least thirty seconds to begin\nPASS VAD ignores quiet lead-in\nPASS VAD requires consecutive speech\nPASS VAD detects speech start\nPASS VAD tolerates short pause\nPASS VAD ends after configured silence\nPASS VAD prevents duplicate terminal submission\nPASS VAD detects patient silence without upload\nPASS one-tap Start Call\nPASS automatic metering\nPASS automatic listening\nPASS automatic end of turn\nPASS automatic Whisper\nPASS automatic message submission\nPASS authenticated WebSocket ticket\nPASS binary audio transport\nPASS automatic assistant playback\nPASS automatic return to listening\nPASS playback/recording separation\nPASS duplicate audio guard\nPASS duplicate message guard\nPASS mute control\nPASS end call cleanup\nPASS background pause\nPASS text fallback\nPASS review transition\nPASS latency measurement\nPASS spoken transcript hidden\nPASS bounded same-request retry\nPASS voice failure recovery\n"
+  },
+  {
+    "command": "scripts\\check-onboarding-review.mjs",
+    "status": "PASS",
+    "exit_code": 0,
+    "output": "ONBOARDING_REVIEW_BEHAVIOR=PASS\nASSISTANT_HISTORY_BOUNDS=PASS\n"
+  },
+  {
+    "command": "scripts\\check-onboarding-voice.mjs",
+    "status": "PASS",
+    "exit_code": 0,
+    "output": "PASS state machine connect\nPASS state machine listen\nPASS state machine end\nPASS two-turn loop returns to listening\nPASS natural pause window is at least three seconds\nPASS patient gets at least thirty seconds to begin\nPASS VAD ignores quiet lead-in\nPASS VAD requires consecutive speech\nPASS VAD detects speech start\nPASS VAD tolerates short pause\nPASS VAD ends after configured silence\nPASS VAD prevents duplicate terminal submission\nPASS VAD detects patient silence without upload\nPASS one-tap Start Call\nPASS automatic metering\nPASS automatic listening\nPASS automatic end of turn\nPASS automatic Whisper\nPASS automatic message submission\nPASS authenticated WebSocket ticket\nPASS binary audio transport\nPASS automatic assistant playback\nPASS automatic return to listening\nPASS playback/recording separation\nPASS duplicate audio guard\nPASS duplicate message guard\nPASS mute control\nPASS end call cleanup\nPASS background pause\nPASS text fallback\nPASS review transition\nPASS latency measurement\nPASS spoken transcript hidden\nPASS bounded same-request retry\nPASS voice failure recovery\n"
+  },
+  {
+    "command": "scripts\\check-patient-dashboard.mjs",
+    "status": "PASS",
+    "exit_code": 0,
+    "output": "PATIENT_DASHBOARD_STATES=PASS\nPATIENT_GENERAL_ASSISTANT_HIDDEN=PASS\nPATIENT_CLINICAL_VOICE_AND_FOLLOWUP_WIRED=PASS\nFOLLOWUP_TEST_MODE_SERVER_GATED=PASS\n"
+  },
+  {
+    "command": "scripts\\check-sketchfab-orb.mjs",
+    "status": "PASS",
+    "exit_code": 0,
+    "output": "LEGACY_SKETCHFAB_CONTROLLER_AND_LOADER=PASS (not used by active UI)\nLOCAL_ORB_IMMEDIATE_RENDER_GEOMETRY_VOICE_STATES_NO_NETWORK_OR_BRANDING=PASS\n"
+  },
+  {
+    "command": "scripts\\check-token-storage.mjs",
+    "status": "PASS",
+    "exit_code": 0,
+    "output": "token-storage smoke check passed\n"
+  },
+  {
+    "command": "scripts\\check-voice-orb.mjs",
+    "status": "PASS",
+    "exit_code": 0,
+    "output": "LOCAL_ORB_IMMEDIATE_RENDER_GEOMETRY_VOICE_STATES_NO_NETWORK_OR_BRANDING=PASS\n"
+  },
+  {
+    "command": "scripts\\check-voice-reliability.mjs",
+    "status": "PASS",
+    "exit_code": 0,
+    "output": "DOCTOR_FAST_TURN_AND_PATIENT_PAUSES=PASS\nWEB_RECORDING_MIME_TYPES=PASS\n"
+  },
+  {
+    "command": "--test scripts/metro-cache-store.test.cjs",
+    "status": "PASS",
+    "exit_code": 0,
+    "output": "TAP version 13\n# Subtest: limits simultaneous reads and writes across all stores without losing results\nok 1 - limits simultaneous reads and writes across all stores without losing results\n  ---\n  duration_ms: 298.5911\n  type: 'test'\n  ...\n# Subtest: retries transient file-limit failures with a bounded delay\nok 2 - retries transient file-limit failures with a bounded delay\n  ---\n  duration_ms: 3.26\n  type: 'test'\n  ...\n# Subtest: persistent EMFILE is surfaced after three attempts and the queue recovers\nok 3 - persistent EMFILE is surfaced after three attempts and the queue recovers\n  ---\n  duration_ms: 1.8247\n  type: 'test'\n  ...\n# Subtest: other cache failures are not hidden or retried\nok 4 - other cache failures are not hidden or retried\n  ---\n  duration_ms: 4.7049\n  type: 'test'\n  ...\n# Subtest: preserves cache misses, values, method receiver and synchronous clear\nok 5 - preserves cache misses, values, method receiver and synchronous clear\n  ---\n  duration_ms: 1.8109\n  type: 'test'\n  ...\n# Subtest: rejects invalid queue limits\nok 6 - rejects invalid queue limits\n  ---\n  duration_ms: 1.6144\n  type: 'test'\n  ...\n1..6\n# tests 6\n# suites 0\n# pass 6\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 796.9053\n"
+  }
+]

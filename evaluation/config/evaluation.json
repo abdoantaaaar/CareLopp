@@ -1,0 +1,10 @@
+{
+  "dataset_version": "careloop-eval-v1",
+  "live_authorized_stages": [],
+  "max_requests": 5,
+  "max_retries": 0,
+  "pilot_cases": 5,
+  "production_configuration_changes": false,
+  "database_access": false,
+  "note": "Phase 0/1 only. Do not enable calls until a separate explicit live-evaluation authorization. No credentials belong here."
+}

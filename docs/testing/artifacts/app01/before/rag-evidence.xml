@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="2" time="14.260" timestamp="2026-11-18T20:05:07.630993+02:00" hostname="XtremeLite-PC"><testcase classname="backend.tests.test_system_e2e" name="test_system_automatic_indexing_preserves_unchanged_report_job" time="3.410"><failure message="AssertionError: Unchanged confirmed report indexing status=superseded; reason=A newer confirmed report exists&#10;assert 'superseded' == 'ready'&#10;  &#10;  - ready&#10;  + superseded">..\..\backend\tests\test_system_e2e.py:243: in test_system_automatic_indexing_preserves_unchanged_report_job
+    assert job.status == 'ready', f'Unchanged confirmed report indexing status={job.status}; reason={job.error_message}'
+E   AssertionError: Unchanged confirmed report indexing status=superseded; reason=A newer confirmed report exists
+E   assert 'superseded' == 'ready'
+E     
+E     - ready
+E     + superseded</failure></testcase><testcase classname="backend.tests.test_system_e2e" name="test_system_committed_reports_index_and_retrieve_sqlite_fixture_vectors" time="4.718" /></testsuite></testsuites>

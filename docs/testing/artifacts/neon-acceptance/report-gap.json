@@ -1,0 +1,58 @@
+{
+  "access": "READ ONLY",
+  "external_ai_calls": 0,
+  "writes": 0,
+  "checks": [
+    {
+      "id": "GAP01_targeted_report_metadata",
+      "status": "PASS",
+      "snapshot_counts": {
+        "confirmed_reports": 8,
+        "indexing_jobs": 7,
+        "report_embeddings": 7,
+        "reports_with_no_job_any_model": 1
+      },
+      "findings": [
+        {
+          "report_reference_sha256_prefix": "15b3d96ed1a5a342",
+          "category": "NO_INDEXING_JOB",
+          "report_type": "initial",
+          "source_version": 1,
+          "report_source": "patient_reported",
+          "clinical_verification": "unverified",
+          "session_status": "completed",
+          "session_stage": "completed",
+          "session_conversation_type": "initial",
+          "job_count_all_models_versions": 0,
+          "current_model_job_count": 0,
+          "current_version_job_count": 0,
+          "embedding_count": 0,
+          "patient_record_exists": true,
+          "portal_account_exists": true,
+          "portal_account_active": true,
+          "active_doctor_link_exists": true,
+          "eligible_under_current_configuration": true,
+          "confirmed_before_first_retained_report_job": true,
+          "related_audit_events": 0,
+          "historical_configuration_snapshot_available": false,
+          "historical_omission_cause": "NOT_DETERMINABLE_FROM_INSPECTED_METADATA"
+        }
+      ],
+      "findings_limit": 100,
+      "current_rag_enabled": true,
+      "clinical_json_selected": false,
+      "patient_identity_selected_for_output": false,
+      "historical_jobs_modified": false,
+      "automatic_recovery_performed": false,
+      "audit_log_table_exists": true,
+      "audit_log_row_count": 0
+    }
+  ],
+  "data_clone_authorized_by_evidence": false,
+  "read_only_verified_at_end": true,
+  "summary": {
+    "pass": 1,
+    "fail": 0,
+    "blocked": 0
+  }
+}

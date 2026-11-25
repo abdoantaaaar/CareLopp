@@ -1,0 +1,65 @@
+{
+  "status": "BLOCKED",
+  "readiness": "NOT READY",
+  "environment": "authorized_neon_testing_branch",
+  "tests": [
+    {
+      "id": "PG01_migration_head_and_vector_schema",
+      "status": "BLOCKED"
+    },
+    {
+      "id": "PG02_initial_confirmation_enqueues",
+      "status": "BLOCKED"
+    },
+    {
+      "id": "PG03_missing_embedding_is_empty",
+      "status": "BLOCKED"
+    },
+    {
+      "id": "PG04_initial_worker_vector",
+      "status": "BLOCKED"
+    },
+    {
+      "id": "PG05_followup_confirmation_and_worker",
+      "status": "BLOCKED"
+    },
+    {
+      "id": "PG06_idempotency_and_utc_hash",
+      "status": "BLOCKED"
+    },
+    {
+      "id": "PG07_actual_cosine_ranking",
+      "status": "BLOCKED"
+    },
+    {
+      "id": "PG08_patient_isolation_and_empty_results",
+      "status": "BLOCKED"
+    },
+    {
+      "id": "PG09_doctor_semantic_tool_authorization",
+      "status": "BLOCKED"
+    },
+    {
+      "id": "PG10_model_tool_loop_grounding",
+      "status": "BLOCKED"
+    },
+    {
+      "id": "PG11_stale_hash_and_version_protection",
+      "status": "BLOCKED"
+    },
+    {
+      "id": "PG12_historical_superseded_unchanged",
+      "status": "BLOCKED"
+    }
+  ],
+  "parent_writes": 0,
+  "external_ai_calls": 0,
+  "fresh_migration_replay": "NOT TESTED",
+  "ai_evaluation_started": false,
+  "reason": "Missing NEON_ACCEPTANCE_DATABASE_URL, NEON_PROJECT_ID, NEON_TEST_BRANCH_ID or NEON_API_KEY",
+  "counts": {
+    "pass": 0,
+    "fail": 0,
+    "blocked": 12
+  }
+}

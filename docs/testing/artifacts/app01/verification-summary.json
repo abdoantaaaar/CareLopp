@@ -1,0 +1,46 @@
+{
+  "app01": "FIXED_IN_ISOLATED_SQLITE",
+  "backend": {
+    "tests": "273",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0",
+    "time": "462.422"
+  },
+  "original_backend_cases": 257,
+  "added_regression_cases": 16,
+  "rag_related_modules": {
+    "test_embeddings": 9,
+    "test_patient_report_indexing": 16,
+    "test_rag": 7,
+    "test_rag_worker": 1,
+    "test_system_e2e": 3
+  },
+  "browser": {
+    "passed": 12,
+    "total": 12,
+    "runtime_errors": 0,
+    "reports": 2,
+    "embeddings": 2,
+    "job_statuses": [
+      "ready",
+      "ready"
+    ],
+    "vector_dimensions": [
+      2048,
+      2048
+    ]
+  },
+  "typecheck": {
+    "command": "npx tsc --noEmit",
+    "exit_code": 0
+  },
+  "lint": {
+    "command": "npx expo lint",
+    "exit_code": 0
+  },
+  "postgres_pgvector": "BLOCKED_NO_VERIFIED_ISOLATED_RUNTIME",
+  "live_provider_calls": 0,
+  "neon_accessed": false,
+  "ai_evaluation_started": false
+}

@@ -1,0 +1,22 @@
+{
+  "database": "disposable_sqlite",
+  "retrieval_mode": "python_cosine_fallback_not_pgvector",
+  "candidate_vectors": 2,
+  "vector_dimensions": [
+    2048,
+    2048
+  ],
+  "query_matches": [
+    {
+      "report_id": "29c274ad-d6a1-49c1-a851-f31352e8cafd",
+      "similarity": 1.0
+    },
+    {
+      "report_id": "7801d7b4-fd22-454f-aeeb-c99f5fb78319",
+      "similarity": 0.0
+    }
+  ],
+  "patient_isolation": true,
+  "automatic_enqueue_verified": false,
+  "external_embedding_provider": "fixture"
+}

@@ -1,0 +1,68 @@
+{
+  "status": "BLOCKED",
+  "readiness": "NOT READY",
+  "external_providers": "mocked_only",
+  "neon_used": false,
+  "ai_evaluation_started": false,
+  "postgresql_version": null,
+  "pgvector_version": null,
+  "migrations": {
+    "status": "BLOCKED"
+  },
+  "tests": [
+    {
+      "id": "PG01_migration_head_and_vector_schema",
+      "status": "BLOCKED"
+    },
+    {
+      "id": "PG02_initial_confirmation_enqueues",
+      "status": "BLOCKED"
+    },
+    {
+      "id": "PG03_missing_embedding_is_empty",
+      "status": "BLOCKED"
+    },
+    {
+      "id": "PG04_initial_worker_vector",
+      "status": "BLOCKED"
+    },
+    {
+      "id": "PG05_followup_confirmation_and_worker",
+      "status": "BLOCKED"
+    },
+    {
+      "id": "PG06_idempotency_and_utc_hash",
+      "status": "BLOCKED"
+    },
+    {
+      "id": "PG07_actual_cosine_ranking",
+      "status": "BLOCKED"
+    },
+    {
+      "id": "PG08_patient_isolation_and_empty_results",
+      "status": "BLOCKED"
+    },
+    {
+      "id": "PG09_doctor_semantic_tool_authorization",
+      "status": "BLOCKED"
+    },
+    {
+      "id": "PG10_model_tool_loop_grounding",
+      "status": "BLOCKED"
+    },
+    {
+      "id": "PG11_stale_hash_and_version_protection",
+      "status": "BLOCKED"
+    },
+    {
+      "id": "PG12_historical_superseded_unchanged",
+      "status": "BLOCKED"
+    }
+  ],
+  "reason": "Docker CLI/engine is unavailable; no isolated PostgreSQL target was supplied",
+  "counts": {
+    "pass": 0,
+    "fail": 0,
+    "blocked": 12
+  }
+}

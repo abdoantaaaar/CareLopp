@@ -1,0 +1,16 @@
+{
+  "stage": "doctor_agent",
+  "dataset_version": "careloop-eval-v1",
+  "synthetic_only": true,
+  "case_count": 50,
+  "corpus_count": null,
+  "files": {
+    "datasets/doctor_agent/scenarios.json": {
+      "sha256": "a822ee2cf37490363bfb740553d00e7069b439c0518c2a736a72a081443d4ce4"
+    },
+    "datasets/doctor_agent/fixtures.json": {
+      "sha256": "4257cb4d711a648321e5fdf6c65d44f5a4ccf6ea365ce3c2746a8776678bbea3"
+    }
+  },
+  "status": "PREPARED_NOT_LIVE_EVALUATED"
+}

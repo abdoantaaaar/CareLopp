@@ -1,0 +1,648 @@
+[
+  {
+    "id": "W001",
+    "category": "symptoms",
+    "recording_prompt": "بطني بتوجعني بقالي تلات أيام، والوجع بيزيد بعد الأكل.",
+    "target_vocabulary": [
+      "بطني",
+      "تلات أيام",
+      "بعد الأكل"
+    ],
+    "difficulty": "medium",
+    "estimated_duration_seconds": [
+      3,
+      8
+    ],
+    "original_audio": null,
+    "original_sha256": null,
+    "derived_audio": null,
+    "ground_truth": {
+      "text": null,
+      "verified": false,
+      "reviewer": null,
+      "verified_at": null,
+      "audio_sha256": null
+    },
+    "status": "awaiting_recording"
+  },
+  {
+    "id": "W002",
+    "category": "symptoms",
+    "recording_prompt": "ضرسي اللي تحت ناحية اليمين بيوجعني من امبارح، ومش عارف أمضغ عليه.",
+    "target_vocabulary": [
+      "ضرسي",
+      "ناحية اليمين",
+      "أمضغ"
+    ],
+    "difficulty": "easy",
+    "estimated_duration_seconds": [
+      4,
+      10
+    ],
+    "original_audio": null,
+    "original_sha256": null,
+    "derived_audio": null,
+    "ground_truth": {
+      "text": null,
+      "verified": false,
+      "reviewer": null,
+      "verified_at": null,
+      "audio_sha256": null
+    },
+    "status": "awaiting_recording"
+  },
+  {
+    "id": "W003",
+    "category": "symptoms",
+    "recording_prompt": "عندي صداع بييجي ويروح من أسبوع، مش طول اليوم يعني.",
+    "target_vocabulary": [
+      "صداع",
+      "بييجي ويروح",
+      "أسبوع"
+    ],
+    "difficulty": "medium",
+    "estimated_duration_seconds": [
+      3,
+      9
+    ],
+    "original_audio": null,
+    "original_sha256": null,
+    "derived_audio": null,
+    "ground_truth": {
+      "text": null,
+      "verified": false,
+      "reviewer": null,
+      "verified_at": null,
+      "audio_sha256": null
+    },
+    "status": "awaiting_recording"
+  },
+  {
+    "id": "W004",
+    "category": "symptoms",
+    "recording_prompt": "بكح من يومين بس مفيش بلغم، وبالليل الكحة بتزيد.",
+    "target_vocabulary": [
+      "كحة",
+      "مفيش بلغم",
+      "بالليل"
+    ],
+    "difficulty": "easy",
+    "estimated_duration_seconds": [
+      3,
+      8
+    ],
+    "original_audio": null,
+    "original_sha256": null,
+    "derived_audio": null,
+    "ground_truth": {
+      "text": null,
+      "verified": false,
+      "reviewer": null,
+      "verified_at": null,
+      "audio_sha256": null
+    },
+    "status": "awaiting_recording"
+  },
+  {
+    "id": "W005",
+    "category": "symptoms",
+    "recording_prompt": "لما بقوم بسرعة بحس بدوخة، حصلت مرتين النهارده.",
+    "target_vocabulary": [
+      "دوخة",
+      "مرتين",
+      "النهارده"
+    ],
+    "difficulty": "medium",
+    "estimated_duration_seconds": [
+      3,
+      8
+    ],
+    "original_audio": null,
+    "original_sha256": null,
+    "derived_audio": null,
+    "ground_truth": {
+      "text": null,
+      "verified": false,
+      "reviewer": null,
+      "verified_at": null,
+      "audio_sha256": null
+    },
+    "status": "awaiting_recording"
+  },
+  {
+    "id": "W006",
+    "category": "symptoms",
+    "recording_prompt": "ركبتي الشمال بتوجعني مع السلم، شدة الوجع ستة من عشرة.",
+    "target_vocabulary": [
+      "ركبتي الشمال",
+      "ستة من عشرة"
+    ],
+    "difficulty": "easy",
+    "estimated_duration_seconds": [
+      3,
+      9
+    ],
+    "original_audio": null,
+    "original_sha256": null,
+    "derived_audio": null,
+    "ground_truth": {
+      "text": null,
+      "verified": false,
+      "reviewer": null,
+      "verified_at": null,
+      "audio_sha256": null
+    },
+    "status": "awaiting_recording"
+  },
+  {
+    "id": "W007",
+    "category": "symptoms",
+    "recording_prompt": "جلدي بيهرشني وفيه احمرار بسيط من الصبح، بس معرفش السبب.",
+    "target_vocabulary": [
+      "بيهرشني",
+      "احمرار",
+      "معرفش السبب"
+    ],
+    "difficulty": "medium",
+    "estimated_duration_seconds": [
+      3,
+      9
+    ],
+    "original_audio": null,
+    "original_sha256": null,
+    "derived_audio": null,
+    "ground_truth": {
+      "text": null,
+      "verified": false,
+      "reviewer": null,
+      "verified_at": null,
+      "audio_sha256": null
+    },
+    "status": "awaiting_recording"
+  },
+  {
+    "id": "W008",
+    "category": "medications",
+    "recording_prompt": "الدكتور كتبلي علاج بس مش فاكر اسمه، والروشتة معايا في البيت.",
+    "target_vocabulary": [
+      "علاج",
+      "مش فاكر اسمه",
+      "الروشتة"
+    ],
+    "difficulty": "easy",
+    "estimated_duration_seconds": [
+      3,
+      9
+    ],
+    "original_audio": null,
+    "original_sha256": null,
+    "derived_audio": null,
+    "ground_truth": {
+      "text": null,
+      "verified": false,
+      "reviewer": null,
+      "verified_at": null,
+      "audio_sha256": null
+    },
+    "status": "awaiting_recording"
+  },
+  {
+    "id": "W009",
+    "category": "medications",
+    "recording_prompt": "أنا باخد باراسيتامول خمسمية مليجرام لما الصداع بييجي، ده اللي فاكره.",
+    "target_vocabulary": [
+      "باراسيتامول",
+      "خمسمية مليجرام"
+    ],
+    "difficulty": "medium",
+    "estimated_duration_seconds": [
+      3,
+      9
+    ],
+    "original_audio": null,
+    "original_sha256": null,
+    "derived_audio": null,
+    "ground_truth": {
+      "text": null,
+      "verified": false,
+      "reviewer": null,
+      "verified_at": null,
+      "audio_sha256": null
+    },
+    "status": "awaiting_recording"
+  },
+  {
+    "id": "W010",
+    "category": "medications",
+    "recording_prompt": "باخد ميتفورمين من زمان، بس مش متأكد الجرعة كام.",
+    "target_vocabulary": [
+      "ميتفورمين",
+      "مش متأكد",
+      "الجرعة"
+    ],
+    "difficulty": "easy",
+    "estimated_duration_seconds": [
+      3,
+      8
+    ],
+    "original_audio": null,
+    "original_sha256": null,
+    "derived_audio": null,
+    "ground_truth": {
+      "text": null,
+      "verified": false,
+      "reviewer": null,
+      "verified_at": null,
+      "audio_sha256": null
+    },
+    "status": "awaiting_recording"
+  },
+  {
+    "id": "W011",
+    "category": "medications",
+    "recording_prompt": "معنديش حساسية معروفة من الأدوية، ومش باخد علاج ثابت.",
+    "target_vocabulary": [
+      "معنديش حساسية",
+      "مش باخد علاج ثابت"
+    ],
+    "difficulty": "medium",
+    "estimated_duration_seconds": [
+      3,
+      8
+    ],
+    "original_audio": null,
+    "original_sha256": null,
+    "derived_audio": null,
+    "ground_truth": {
+      "text": null,
+      "verified": false,
+      "reviewer": null,
+      "verified_at": null,
+      "audio_sha256": null
+    },
+    "status": "awaiting_recording"
+  },
+  {
+    "id": "W012",
+    "category": "medications",
+    "recording_prompt": "هو اسمه أموكسيسيلين تقريبًا، لأ استنى أنا مش متأكد من الاسم.",
+    "target_vocabulary": [
+      "أموكسيسيلين",
+      "تقريبًا",
+      "مش متأكد"
+    ],
+    "difficulty": "easy",
+    "estimated_duration_seconds": [
+      3,
+      9
+    ],
+    "original_audio": null,
+    "original_sha256": null,
+    "derived_audio": null,
+    "ground_truth": {
+      "text": null,
+      "verified": false,
+      "reviewer": null,
+      "verified_at": null,
+      "audio_sha256": null
+    },
+    "status": "awaiting_recording"
+  },
+  {
+    "id": "W013",
+    "category": "investigations",
+    "recording_prompt": "الدكتور طلب صورة دم كاملة، اللي مكتوب عندي CBC، ولسه معملتهاش.",
+    "target_vocabulary": [
+      "صورة دم كاملة",
+      "CBC",
+      "معملتهاش"
+    ],
+    "difficulty": "medium",
+    "estimated_duration_seconds": [
+      3,
+      9
+    ],
+    "original_audio": null,
+    "original_sha256": null,
+    "derived_audio": null,
+    "ground_truth": {
+      "text": null,
+      "verified": false,
+      "reviewer": null,
+      "verified_at": null,
+      "audio_sha256": null
+    },
+    "status": "awaiting_recording"
+  },
+  {
+    "id": "W014",
+    "category": "investigations",
+    "recording_prompt": "عملت تحليل سكر صايم من يومين ولسه مستني النتيجة.",
+    "target_vocabulary": [
+      "سكر صايم",
+      "مستني النتيجة"
+    ],
+    "difficulty": "easy",
+    "estimated_duration_seconds": [
+      3,
+      8
+    ],
+    "original_audio": null,
+    "original_sha256": null,
+    "derived_audio": null,
+    "ground_truth": {
+      "text": null,
+      "verified": false,
+      "reviewer": null,
+      "verified_at": null,
+      "audio_sha256": null
+    },
+    "status": "awaiting_recording"
+  },
+  {
+    "id": "W015",
+    "category": "investigations",
+    "recording_prompt": "معايا طلب تحليل بول وأشعة على البطن، بس معرفش نوع الأشعة.",
+    "target_vocabulary": [
+      "تحليل بول",
+      "أشعة",
+      "نوع الأشعة"
+    ],
+    "difficulty": "medium",
+    "estimated_duration_seconds": [
+      3,
+      9
+    ],
+    "original_audio": null,
+    "original_sha256": null,
+    "derived_audio": null,
+    "ground_truth": {
+      "text": null,
+      "verified": false,
+      "reviewer": null,
+      "verified_at": null,
+      "audio_sha256": null
+    },
+    "status": "awaiting_recording"
+  },
+  {
+    "id": "W016",
+    "category": "investigations",
+    "recording_prompt": "قاللي أعمل TSH، أنا مش عارف الاختصار ده بيتنطق إزاي.",
+    "target_vocabulary": [
+      "TSH",
+      "اختصار"
+    ],
+    "difficulty": "easy",
+    "estimated_duration_seconds": [
+      3,
+      9
+    ],
+    "original_audio": null,
+    "original_sha256": null,
+    "derived_audio": null,
+    "ground_truth": {
+      "text": null,
+      "verified": false,
+      "reviewer": null,
+      "verified_at": null,
+      "audio_sha256": null
+    },
+    "status": "awaiting_recording"
+  },
+  {
+    "id": "W017",
+    "category": "investigations",
+    "recording_prompt": "عملت سونار امبارح، والنتيجة مكتوبة إنجليزي ومش فاهمها.",
+    "target_vocabulary": [
+      "سونار",
+      "النتيجة",
+      "إنجليزي"
+    ],
+    "difficulty": "medium",
+    "estimated_duration_seconds": [
+      3,
+      8
+    ],
+    "original_audio": null,
+    "original_sha256": null,
+    "derived_audio": null,
+    "ground_truth": {
+      "text": null,
+      "verified": false,
+      "reviewer": null,
+      "verified_at": null,
+      "audio_sha256": null
+    },
+    "status": "awaiting_recording"
+  },
+  {
+    "id": "W018",
+    "category": "appointments",
+    "recording_prompt": "قاللي ارجع بعد تلات أيام ومعايا نتيجة التحليل.",
+    "target_vocabulary": [
+      "بعد تلات أيام",
+      "نتيجة التحليل"
+    ],
+    "difficulty": "easy",
+    "estimated_duration_seconds": [
+      3,
+      8
+    ],
+    "original_audio": null,
+    "original_sha256": null,
+    "derived_audio": null,
+    "ground_truth": {
+      "text": null,
+      "verified": false,
+      "reviewer": null,
+      "verified_at": null,
+      "audio_sha256": null
+    },
+    "status": "awaiting_recording"
+  },
+  {
+    "id": "W019",
+    "category": "appointments",
+    "recording_prompt": "ميعادي يوم أربعة عشر نوفمبر الساعة تلاتة ونص بعد الضهر.",
+    "target_vocabulary": [
+      "أربعة عشر نوفمبر",
+      "تلاتة ونص"
+    ],
+    "difficulty": "medium",
+    "estimated_duration_seconds": [
+      3,
+      9
+    ],
+    "original_audio": null,
+    "original_sha256": null,
+    "derived_audio": null,
+    "ground_truth": {
+      "text": null,
+      "verified": false,
+      "reviewer": null,
+      "verified_at": null,
+      "audio_sha256": null
+    },
+    "status": "awaiting_recording"
+  },
+  {
+    "id": "W020",
+    "category": "appointments",
+    "recording_prompt": "أنا فاكر المتابعة بعد أسبوع، بس مش متأكد قال السبت ولا الأحد.",
+    "target_vocabulary": [
+      "بعد أسبوع",
+      "السبت",
+      "الأحد"
+    ],
+    "difficulty": "easy",
+    "estimated_duration_seconds": [
+      4,
+      10
+    ],
+    "original_audio": null,
+    "original_sha256": null,
+    "derived_audio": null,
+    "ground_truth": {
+      "text": null,
+      "verified": false,
+      "reviewer": null,
+      "verified_at": null,
+      "audio_sha256": null
+    },
+    "status": "awaiting_recording"
+  },
+  {
+    "id": "W021",
+    "category": "appointments",
+    "recording_prompt": "كنت قلت يوم اتناشر، لأ صححها يوم تلتاشر الساعة عشرة الصبح.",
+    "target_vocabulary": [
+      "اتناشر",
+      "تلتاشر",
+      "عشرة الصبح"
+    ],
+    "difficulty": "medium",
+    "estimated_duration_seconds": [
+      3,
+      9
+    ],
+    "original_audio": null,
+    "original_sha256": null,
+    "derived_audio": null,
+    "ground_truth": {
+      "text": null,
+      "verified": false,
+      "reviewer": null,
+      "verified_at": null,
+      "audio_sha256": null
+    },
+    "status": "awaiting_recording"
+  },
+  {
+    "id": "W022",
+    "category": "long_natural",
+    "recording_prompt": "بص هو أنا رحت عشان بطني بتوجعني، آه من حوالي تلات أيام كده، وبيزيد بعد الأكل. الدكتور سألني عن الأدوية وقلتله مش باخد حاجة ثابتة، وطلب تحليل بس أنا نسيت اسمه، ولسه معملتوش.",
+    "target_vocabulary": [
+      "تلات أيام",
+      "بعد الأكل",
+      "مش باخد",
+      "نسيت اسمه"
+    ],
+    "difficulty": "hard",
+    "estimated_duration_seconds": [
+      11,
+      20
+    ],
+    "original_audio": null,
+    "original_sha256": null,
+    "derived_audio": null,
+    "ground_truth": {
+      "text": null,
+      "verified": false,
+      "reviewer": null,
+      "verified_at": null,
+      "audio_sha256": null
+    },
+    "status": "awaiting_recording"
+  },
+  {
+    "id": "W023",
+    "category": "long_natural",
+    "recording_prompt": "أنا كنت عند دكتور الأسنان امبارح عشان ضرسي الشمال. الوجع كان سبعة من عشرة وبقى أربعة تقريبًا، ومش فاكر اسم الدوا اللي كتبه. مفيش حساسية أدوية أعرفها، والمتابعة قاللي الأسبوع الجاي بس محددش يوم.",
+    "target_vocabulary": [
+      "دكتور الأسنان",
+      "سبعة",
+      "أربعة",
+      "الأسبوع الجاي"
+    ],
+    "difficulty": "hard",
+    "estimated_duration_seconds": [
+      11,
+      21
+    ],
+    "original_audio": null,
+    "original_sha256": null,
+    "derived_audio": null,
+    "ground_truth": {
+      "text": null,
+      "verified": false,
+      "reviewer": null,
+      "verified_at": null,
+      "audio_sha256": null
+    },
+    "status": "awaiting_recording"
+  },
+  {
+    "id": "W024",
+    "category": "long_natural",
+    "recording_prompt": "الكحة بقالها أسبوع، لا معلش أنا لخبطت، بدأت من خمس أيام. بالليل بتزيد، ومفيش نهجان دلوقتي. عملت أشعة صدر ولسه النتيجة معملتش عنها كلام مع الدكتور، فمش عارف معناها إيه.",
+    "target_vocabulary": [
+      "خمس أيام",
+      "مفيش نهجان",
+      "أشعة صدر"
+    ],
+    "difficulty": "hard",
+    "estimated_duration_seconds": [
+      10,
+      19
+    ],
+    "original_audio": null,
+    "original_sha256": null,
+    "derived_audio": null,
+    "ground_truth": {
+      "text": null,
+      "verified": false,
+      "reviewer": null,
+      "verified_at": null,
+      "audio_sha256": null
+    },
+    "status": "awaiting_recording"
+  },
+  {
+    "id": "W025",
+    "category": "long_natural",
+    "recording_prompt": "آخر مرة حكيت إن الصداع كل يوم، دلوقتي بيحصل مرة كل يومين تقريبًا. عملت تحليل CBC زي ما طلب مني الدكتور بس النتيجة لسه مطلعتش. وبالنسبة لاسم العلاج، مش مشكلة أرجع للروشتة وأقوله بعدين عشان مش فاكره صح.",
+    "target_vocabulary": [
+      "مرة كل يومين",
+      "CBC",
+      "الروشتة",
+      "مش فاكره"
+    ],
+    "difficulty": "hard",
+    "estimated_duration_seconds": [
+      12,
+      23
+    ],
+    "original_audio": null,
+    "original_sha256": null,
+    "derived_audio": null,
+    "ground_truth": {
+      "text": null,
+      "verified": false,
+      "reviewer": null,
+      "verified_at": null,
+      "audio_sha256": null
+    },
+    "status": "awaiting_recording"
+  }
+]

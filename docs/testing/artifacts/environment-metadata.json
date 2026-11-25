@@ -1,0 +1,8 @@
+{
+  "persistent_database_is_postgresql": true,
+  "persistent_database_is_neon": true,
+  "persistent_database_used_for_tests": false,
+  "GROQ_STT_MODEL": "whisper-large-v3",
+  "RAG_ANSWER_PROVIDER": "groq",
+  "RAG_ANSWER_MODEL": "openai/gpt-oss-120b"
+}

@@ -1,0 +1,51 @@
+﻿{
+    "captured_on":  "2026-11-18",
+    "commands":  [
+                     {
+                         "Name":  "docker",
+                         "Available":  false
+                     },
+                     {
+                         "Name":  "podman",
+                         "Available":  false
+                     },
+                     {
+                         "Name":  "postgres",
+                         "Available":  false
+                     },
+                     {
+                         "Name":  "pg_ctl",
+                         "Available":  false
+                     },
+                     {
+                         "Name":  "psql",
+                         "Available":  false
+                     }
+                 ],
+    "paths":  [
+                  {
+                      "Path":  "C:\\Users\\Administrator\\AppData\\Local\\Programs\\DockerDesktop",
+                      "Exists":  false
+                  },
+                  {
+                      "Path":  "C:\\Users\\Administrator\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe",
+                      "Exists":  false
+                  },
+                  {
+                      "Path":  "C:\\Program Files\\Docker\\Docker\\resources\\bin\\docker.exe",
+                      "Exists":  false
+                  },
+                  {
+                      "Path":  "C:\\Program Files\\PostgreSQL",
+                      "Exists":  false
+                  },
+                  {
+                      "Path":  "C:\\Users\\Administrator\\miniconda3\\envs\\careloop-ai\\Library\\bin\\postgres.exe",
+                      "Exists":  false
+                  }
+              ],
+    "wsl":  "Not installed (wsl --list --quiet)",
+    "external_url_supplied":  false,
+    "external_manifest_supplied":  false,
+    "persistent_database_connected":  false
+}

@@ -1,0 +1,644 @@
+{
+  "document_date": "2026-11-19",
+  "timezone": "Africa/Cairo",
+  "purpose": "Existing-evidence documentation closure; no new AI evaluation",
+  "activities": {
+    "new_ai_provider_requests": 0,
+    "new_database_connections": 0,
+    "new_database_writes": 0,
+    "new_model_benchmarks": 0,
+    "new_audio_generated_or_recorded": 0,
+    "backend_browser_suites_rerun": false,
+    "existing_audio_metadata_inspected": 2
+  },
+  "current_allowlisted_public_configuration": {
+    "GROQ_STT_MODEL": "whisper-large-v3",
+    "RAG_ANSWER_PROVIDER": "groq",
+    "RAG_ANSWER_MODEL": "openai/gpt-oss-120b",
+    "PATIENT_STORY_PROVIDER_FALLBACK_ENABLED": "true",
+    "PATIENT_STORY_DYNAMIC_FOLLOWUP_ENABLED": "false",
+    "ELEVENLABS_MODEL_ID": "eleven_multilingual_v2",
+    "ELEVENLABS_OUTPUT_FORMAT": "mp3_44100_128"
+  },
+  "embedding_defaults_without_local_override": {
+    "model": "nvidia/nemotron-3.5-embed-1b:free",
+    "dimensions": 2048,
+    "source": "backend/app/core/config.py"
+  },
+  "historical_backend": {
+    "source": "docs/testing/artifacts/app01/backend-full.xml",
+    "tests": 273,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "recorded_suite_metadata": [
+      {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "273",
+        "time": "462.422",
+        "timestamp": "2026-11-18T20:54:15.980192+02:00"
+      }
+    ],
+    "module_counts": {
+      "backend.tests.test_ai_services": 15,
+      "backend.tests.test_api": 5,
+      "backend.tests.test_cors": 2,
+      "backend.tests.test_dev_server": 3,
+      "backend.tests.test_doctor_agent_tool_calling": 43,
+      "backend.tests.test_doctor_assistant": 9,
+      "backend.tests.test_embeddings": 9,
+      "backend.tests.test_medical_summarization": 14,
+      "backend.tests.test_migrations": 1,
+      "backend.tests.test_onboarding_confirmation": 4,
+      "backend.tests.test_onboarding_conversation": 17,
+      "backend.tests.test_patient_onboarding": 3,
+      "backend.tests.test_patient_report_indexing": 16,
+      "backend.tests.test_patient_story": 49,
+      "backend.tests.test_prescription_workflow": 8,
+      "backend.tests.test_rag": 7,
+      "backend.tests.test_rag_answers": 19,
+      "backend.tests.test_rag_worker": 1,
+      "backend.tests.test_speech": 8,
+      "backend.tests.test_step1_visit_workflow": 6,
+      "backend.tests.test_step3_longitudinal": 16,
+      "backend.tests.test_system_e2e": 3,
+      "backend.tests.test_task10_safety": 15
+    },
+    "verification": "PARSED_EXISTING_ARTIFACT_NOT_RERUN"
+  },
+  "historical_before_fix": {
+    "source": "docs/testing/artifacts/backend-final.xml",
+    "tests": 257,
+    "failures": 1,
+    "errors": 0,
+    "skipped": 0,
+    "recorded_suite_metadata": [
+      {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "1",
+        "skipped": "0",
+        "tests": "257",
+        "time": "452.403",
+        "timestamp": "2026-11-18T19:54:04.233384+02:00"
+      }
+    ],
+    "module_counts": {
+      "backend.tests.test_ai_services": 15,
+      "backend.tests.test_api": 5,
+      "backend.tests.test_cors": 2,
+      "backend.tests.test_dev_server": 3,
+      "backend.tests.test_doctor_agent_tool_calling": 43,
+      "backend.tests.test_doctor_assistant": 9,
+      "backend.tests.test_embeddings": 9,
+      "backend.tests.test_medical_summarization": 14,
+      "backend.tests.test_migrations": 1,
+      "backend.tests.test_onboarding_confirmation": 4,
+      "backend.tests.test_onboarding_conversation": 17,
+      "backend.tests.test_patient_onboarding": 3,
+      "backend.tests.test_patient_story": 49,
+      "backend.tests.test_prescription_workflow": 8,
+      "backend.tests.test_rag": 7,
+      "backend.tests.test_rag_answers": 19,
+      "backend.tests.test_rag_worker": 1,
+      "backend.tests.test_speech": 8,
+      "backend.tests.test_step1_visit_workflow": 6,
+      "backend.tests.test_step3_longitudinal": 16,
+      "backend.tests.test_system_e2e": 3,
+      "backend.tests.test_task10_safety": 15
+    },
+    "verification": "PARSED_EXISTING_ARTIFACT_NOT_RERUN"
+  },
+  "historical_targeted": {
+    "source": "docs/testing/artifacts/app01/targeted.xml",
+    "tests": 17,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "recorded_suite_metadata": [
+      {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "17",
+        "time": "34.457",
+        "timestamp": "2026-11-18T20:53:11.758694+02:00"
+      }
+    ],
+    "module_counts": {
+      "backend.tests.test_patient_report_indexing": 16,
+      "backend.tests.test_system_e2e": 1
+    },
+    "verification": "PARSED_EXISTING_ARTIFACT_NOT_RERUN"
+  },
+  "historical_neon_related_regressions": {
+    "source": "docs/testing/artifacts/neon-acceptance/regressions.xml",
+    "tests": 53,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "recorded_suite_metadata": [
+      {
+        "name": "pytest",
+        "errors": "0",
+        "failures": "0",
+        "skipped": "0",
+        "tests": "53",
+        "time": "69.113",
+        "timestamp": "2026-11-18T21:45:26.299642+02:00"
+      }
+    ],
+    "module_counts": {
+      "backend.tests.test_embeddings": 9,
+      "backend.tests.test_patient_report_indexing": 16,
+      "backend.tests.test_rag": 7,
+      "backend.tests.test_rag_answers": 19,
+      "backend.tests.test_rag_worker": 1,
+      "backend.tests.test_system_e2e": 1
+    },
+    "verification": "PARSED_EXISTING_ARTIFACT_NOT_RERUN"
+  },
+  "historical_browser": {
+    "source": "docs/testing/artifacts/app01/browser-e2e.json",
+    "passed": 12,
+    "total": 12,
+    "runtime_errors": 0,
+    "scenarios": [
+      {
+        "id": "UI01",
+        "scenario": "Reception login, patient and visit creation through actual forms",
+        "status": "PASS"
+      },
+      {
+        "id": "UI02",
+        "scenario": "Synthetic image upload, stored prescription and QR invitation display",
+        "status": "PASS"
+      },
+      {
+        "id": "UI03",
+        "scenario": "QR activation and automatic initial-call entry",
+        "status": "PASS"
+      },
+      {
+        "id": "UI04",
+        "scenario": "Patient initial hands-free call with Chromium fake microphone and real voice WebSocket",
+        "status": "PASS"
+      },
+      {
+        "id": "UI05",
+        "scenario": "Patient review and confirmation persist a report through the real API",
+        "status": "PASS"
+      },
+      {
+        "id": "UI06",
+        "scenario": "Doctor login and real text agent tool execution",
+        "status": "PASS"
+      },
+      {
+        "id": "UI07",
+        "scenario": "Patient choice and protected prescription action open a document modal",
+        "status": "PASS"
+      },
+      {
+        "id": "UI08",
+        "scenario": "Doctor follow-up proposal requires explicit scheduling confirmation",
+        "status": "PASS"
+      },
+      {
+        "id": "UI09",
+        "scenario": "In-app notification, injected due clock and patient follow-up call entry",
+        "status": "PASS"
+      },
+      {
+        "id": "UI10",
+        "scenario": "Follow-up voice, distinct review and confirmation",
+        "status": "PASS"
+      },
+      {
+        "id": "UI11",
+        "scenario": "Doctor voice: three agent turns, prescription modal and continuation",
+        "status": "PASS"
+      },
+      {
+        "id": "UI12",
+        "scenario": "Temporary backend disconnect displays an error and login recovers",
+        "status": "PASS"
+      }
+    ],
+    "external_providers": "mocked",
+    "reports": 2,
+    "embeddings": 2,
+    "job_statuses": [
+      "ready",
+      "ready"
+    ],
+    "vector_dimensions": [
+      2048,
+      2048
+    ],
+    "observed_unique_domain_tools": [
+      "compare_patient_progress",
+      "get_patient_documents",
+      "get_patient_reports",
+      "list_doctor_patients",
+      "propose_patient_followup"
+    ],
+    "fixture_call_counts": {
+      "model_calls": 7,
+      "stt_fixture_calls": 7,
+      "doctor_stt_fixture_calls": 3,
+      "tts_fixture_calls": 13
+    },
+    "verification": "PARSED_EXISTING_ARTIFACT_NOT_RERUN"
+  },
+  "historical_neon_read_only": {
+    "source": "docs/testing/artifacts/neon-acceptance/read-only.json",
+    "summary": {
+      "pass": 12,
+      "fail": 0,
+      "blocked": 0
+    },
+    "checks": [
+      {
+        "id": "RO01_postgresql_identity",
+        "status": "PASS"
+      },
+      {
+        "id": "RO02_pgvector_extension",
+        "status": "PASS"
+      },
+      {
+        "id": "RO03_migration_head",
+        "status": "PASS"
+      },
+      {
+        "id": "RO04_schema_and_vector_types",
+        "status": "PASS"
+      },
+      {
+        "id": "RO05_existing_record_and_job_counts",
+        "status": "PASS"
+      },
+      {
+        "id": "RO06_existing_vector_dimensions",
+        "status": "PASS"
+      },
+      {
+        "id": "RO07_real_cosine_controlled_select",
+        "status": "PASS"
+      },
+      {
+        "id": "RO08_stored_vector_readonly_self_distance",
+        "status": "PASS"
+      },
+      {
+        "id": "RO09_dataset_clone_safety",
+        "status": "PASS"
+      },
+      {
+        "id": "RO10_application_retrieval_empty_authorized_scope",
+        "status": "PASS"
+      },
+      {
+        "id": "RO11_doctor_semantic_tool_empty_scope",
+        "status": "PASS"
+      },
+      {
+        "id": "RO12_ready_job_vector_metadata_linkage",
+        "status": "PASS"
+      }
+    ],
+    "external_ai_calls": 0,
+    "writes": 0,
+    "verification": "EXISTING_REAL_DATABASE_ARTIFACT_NOT_NEW_DATABASE_QUERY",
+    "semantic_provider": "injected deterministic query vector"
+  },
+  "historical_neon_write_acceptance": {
+    "source": "docs/testing/artifacts/neon-acceptance/branch-result.json",
+    "status": "BLOCKED",
+    "counts": {
+      "pass": 0,
+      "fail": 0,
+      "blocked": 12
+    }
+  },
+  "historical_report_gap": {
+    "source": "docs/testing/artifacts/neon-acceptance/report-gap.json",
+    "confirmed_reports": 8,
+    "jobs": 7,
+    "reports_without_job": 1,
+    "historical_cause": "NOT_DETERMINABLE_FROM_INSPECTED_METADATA",
+    "repair_performed": false
+  },
+  "reported_nemotron_benchmark": {
+    "documents": 20,
+    "queries": 12,
+    "without_chunking": {
+      "recall_at_3_percent": 100,
+      "mrr_percent": 95.83,
+      "top1_percent": 91.67
+    },
+    "with_chunking": {
+      "recall_at_3_percent": 100,
+      "mrr_percent": 91.67,
+      "top1_percent": 83.33
+    },
+    "source": "Owner-provided historical closure brief",
+    "original_notebook_or_execution_artifact_found": false,
+    "verification": "HISTORICALLY_REPORTED_NOT_INDEPENDENTLY_VERIFIED",
+    "no_current_model_accuracy_claim": true
+  },
+  "legacy_whisper_artifact": {
+    "source": "groq_turbo_verbose.json",
+    "reported_duration_seconds": 63.631187968,
+    "language": "Arabic",
+    "segments": 8,
+    "text_present": true,
+    "response_model_field": null,
+    "associated_script_model": "whisper-large-v3-turbo",
+    "verified_reference_found": false,
+    "independent_wer_cer": null
+  },
+  "existing_audio_artifacts": [
+    {
+      "path": ".expo/orb-visual-test/doctor-tts-once.mp3",
+      "byte_size": 38496,
+      "codec": "mp3",
+      "sample_rate": 44100,
+      "channels": 1,
+      "duration_seconds": 2.40325,
+      "verification": "LOCAL_METADATA_REINSPECTION_OF_EXISTING_FILE",
+      "reported_http_status": 200,
+      "reported_generation_latency_ms": 1297,
+      "request_status_and_latency_source": "CARELOOP_SKETCHFAB_VOICE_ORB_REPORT.md; not independently reconstructed from network trace"
+    },
+    {
+      "path": "backend/careloop-elevenlabs-live-test.mp3",
+      "byte_size": 86560,
+      "codec": "mp3",
+      "sample_rate": 44100,
+      "channels": 1,
+      "duration_seconds": 5.34059,
+      "verification": "LOCAL_METADATA_REINSPECTION_OF_EXISTING_FILE",
+      "request_http_status": null,
+      "request_latency_ms": null
+    }
+  ],
+  "notebook_search": {
+    "ipynb_found": 0,
+    "scope": "Repository source/docs/results; dependency, build, VCS and private-backup contents excluded",
+    "prior_supporting_document": "CARELOOP_PROJECT_HANDOFF.md notes absent Colab notebook"
+  },
+  "sources": [
+    {
+      "path": "docs/testing/CARELOOP_AUTOMATED_E2E_REPORT.md",
+      "exists": true,
+      "bytes": 27030,
+      "sha256": "0f4da1fb612283c8020c879a2f11c008af57cbffa389a4955914ad932d4e7573"
+    },
+    {
+      "path": "docs/testing/CARELOOP_APP01_FIX_REPORT.md",
+      "exists": true,
+      "bytes": 10839,
+      "sha256": "f06099f5c0f533fd53d36e29209fbdf57cce7742fcae4ae20fe3a5bb86073e1e"
+    },
+    {
+      "path": "docs/testing/CARELOOP_NEON_RAG_ACCEPTANCE.md",
+      "exists": true,
+      "bytes": 26850,
+      "sha256": "005d748f37d4ecbeeb15745ae1698723575c94123b771d6596cfec3784fc3653"
+    },
+    {
+      "path": "docs/testing/artifacts/app01/backend-full.xml",
+      "exists": true,
+      "bytes": 43322,
+      "sha256": "6dde64b8d02a9d933980fd8f1f46ecb88f051446be06537b0520a46eeb9c87b1"
+    },
+    {
+      "path": "docs/testing/artifacts/app01/targeted.xml",
+      "exists": true,
+      "bytes": 2913,
+      "sha256": "c6745a1294190af8080266e20fae26d3c3925cf64fa84c0a1d144fa0233538d0"
+    },
+    {
+      "path": "docs/testing/artifacts/app01/regression.xml",
+      "exists": true,
+      "bytes": 365,
+      "sha256": "663e19002f0197e3368d48e82e7bd3b5c62617f77135962a4687c8f0f461948e"
+    },
+    {
+      "path": "docs/testing/artifacts/app01/browser-e2e.json",
+      "exists": true,
+      "bytes": 17439,
+      "sha256": "073d275b9f4811e78d40676d7da990c4b519cf8236f0648cbdcde80d1161917f"
+    },
+    {
+      "path": "docs/testing/artifacts/app01/verification-summary.json",
+      "exists": true,
+      "bytes": 969,
+      "sha256": "d830954f1141a9785d85ab0a92bbe03eb4afa63b0b3a8d19f04dc0b66a7178fa"
+    },
+    {
+      "path": "docs/testing/artifacts/app01/automatic-indexing.json",
+      "exists": true,
+      "bytes": 362,
+      "sha256": "c6ee25a1f707c77149b5c80dafc553975ec0494863cf63e388b5cbb83f8a4dbb"
+    },
+    {
+      "path": "docs/testing/artifacts/app01/rag-sqlite-evidence.json",
+      "exists": true,
+      "bytes": 521,
+      "sha256": "0e408da2c99daf5154d39d905a5579fbd0f5d90051209597079dbf05aeb0dcd7"
+    },
+    {
+      "path": "docs/testing/artifacts/backend-final.xml",
+      "exists": true,
+      "bytes": 41433,
+      "sha256": "4ecfafd4ed581933b8daa525d3b32cd91709b118dd1cef294f1c329981921512"
+    },
+    {
+      "path": "docs/testing/artifacts/neon-acceptance/read-only.json",
+      "exists": true,
+      "bytes": 5500,
+      "sha256": "a270c8e3d1674a1475822ca572e4c29dc5a52a3c460305b94068d550950244ea"
+    },
+    {
+      "path": "docs/testing/artifacts/neon-acceptance/regressions.xml",
+      "exists": true,
+      "bytes": 7910,
+      "sha256": "cbe690d2a79bd5aa03b5f2a0348d42182c1df6d855f03cb0345177d22298c6f3"
+    },
+    {
+      "path": "docs/testing/artifacts/neon-acceptance/branch-result.json",
+      "exists": true,
+      "bytes": 1545,
+      "sha256": "e8c2b3fa6d98c2d6daacec7dbd666bbb1154a8debd87c9f0a91133a2e24d9e66"
+    },
+    {
+      "path": "docs/testing/artifacts/neon-acceptance/report-gap.json",
+      "exists": true,
+      "bytes": 1935,
+      "sha256": "24696ac2130a7fe9b154b12d166729a7590a90491088c647b140f2ea2a09aebb"
+    },
+    {
+      "path": "CARELOOP_PROJECT_HANDOFF.md",
+      "exists": true,
+      "bytes": 74130,
+      "sha256": "a442e362e6f74beedf14b6d04e2d6b573137a44acd0f9696fe564bf021c8b73d"
+    },
+    {
+      "path": "CARELOOP_TASK11_IMPLEMENTATION_REPORT.md",
+      "exists": true,
+      "bytes": 15258,
+      "sha256": "366513777479b36cccb9ede1a215d7e2716a0af4d3cdb591a1d04b56d3acaf79"
+    },
+    {
+      "path": "CARELOOP_VOICE_LATENCY_FIX_REPORT.md",
+      "exists": true,
+      "bytes": 10532,
+      "sha256": "497065b0259570a7f097862b1495e5b6fd0b0605ff4526c33fe651caf323b025"
+    },
+    {
+      "path": "CARELOOP_ASSISTANT_INTEGRATION_FIX_REPORT.md",
+      "exists": true,
+      "bytes": 9447,
+      "sha256": "6ca7de5cfdc874afae1270e70443fc933acb1fcb84b6e5c978846838c94164f1"
+    },
+    {
+      "path": "CARELOOP_SKETCHFAB_VOICE_ORB_REPORT.md",
+      "exists": true,
+      "bytes": 16574,
+      "sha256": "c1114b99d16bcba204e7e43266f9c36e0bcd556ccc34b05ef3a89229e98a35c7"
+    },
+    {
+      "path": "CARELOOP_STEP2_TASK21_IMPLEMENTATION_REPORT.md",
+      "exists": true,
+      "bytes": 7447,
+      "sha256": "85fab7cca34b707120bd6b2129ad2fbc6eec39ac870dce9f65a83d6ab1d84e42"
+    },
+    {
+      "path": "CARELOOP_STEP2_TASK22_IMPLEMENTATION_REPORT.md",
+      "exists": true,
+      "bytes": 8849,
+      "sha256": "931e9d368c1a55830411ed4c720e1b76b9991e205e2d3c0c134dca0039e2b15c"
+    },
+    {
+      "path": "test_groq_whisper_turbo.py",
+      "exists": true,
+      "bytes": 4081,
+      "sha256": "4942aede7ebdd41c5ec1577891983955beb9021649d814c66aa46802a1951986"
+    },
+    {
+      "path": "test_local_stt.py",
+      "exists": true,
+      "bytes": 8164,
+      "sha256": "1f7be60912edce28d78d8b56a755884312709ab1e7ca700c9928d11ee2e25dee"
+    },
+    {
+      "path": "careloop_two_voices_test.py",
+      "exists": true,
+      "bytes": 8572,
+      "sha256": "da9ca34025fc5bab34accbf1f1289645779f6c87016460d64a8894224a1c8b0c"
+    },
+    {
+      "path": "groq_turbo_verbose.json",
+      "exists": true,
+      "bytes": 7795,
+      "sha256": "1a588512b07fcbae3338a3ee49090ffd7be20fa7840a423b3ee6bd53ed792f39"
+    },
+    {
+      "path": "groq_turbo_transcript.txt",
+      "exists": true,
+      "bytes": 752,
+      "sha256": "db34680ed213d2f951d9a0a119e8e9dcefa6e30992b7f36df5febbaefdb4937e"
+    },
+    {
+      "path": "backend/scripts/task11_live_verify.py",
+      "exists": true,
+      "bytes": 6647,
+      "sha256": "1b324550f208b86777de7fcddf44f7c2edda2626bda82b3c6fee4474928ef716"
+    },
+    {
+      "path": "backend/scripts/benchmark_voice_agent.py",
+      "exists": true,
+      "bytes": 4277,
+      "sha256": "cb1616b08677eec63393db67ddbd572fafcc6f4f39e009206bf4627b7ca5f151"
+    },
+    {
+      "path": "backend/scripts/task22_live_story_evaluation.py",
+      "exists": true,
+      "bytes": 6249,
+      "sha256": "caf46eb00231c2c59c84e5088f6435035d379a045ec616c53adfcec82e96d13d"
+    },
+    {
+      "path": "backend/app/services/speech_to_text.py",
+      "exists": true,
+      "bytes": 5230,
+      "sha256": "b993afbfbee8dcb33ae551ac51dad056a87376f3888b69f04129385d2436d83b"
+    },
+    {
+      "path": "backend/app/services/patient_story_service.py",
+      "exists": true,
+      "bytes": 21767,
+      "sha256": "a988ea4960367d91f90edee79444b00b0d3e69323ce9963644c624126fc4321f"
+    },
+    {
+      "path": "backend/app/services/patient_story_policy.py",
+      "exists": true,
+      "bytes": 4562,
+      "sha256": "d85c236abb54ebddc92a19b2424a36c6013a8128366d0758584b37e05ee10ec8"
+    },
+    {
+      "path": "backend/app/services/patient_story_prompts.py",
+      "exists": true,
+      "bytes": 8680,
+      "sha256": "454b9cc91856c57340116fe9b4b612730f33b9d1a1ad06eff8f9ac2a9baafe0c"
+    },
+    {
+      "path": "backend/app/services/doctor_agent_service.py",
+      "exists": true,
+      "bytes": 79062,
+      "sha256": "d906de4b7906ff016e8aeb56363ecc31c1fab0af6da1f20dec73c39f26fe8c70"
+    },
+    {
+      "path": "backend/app/services/embedding_service.py",
+      "exists": true,
+      "bytes": 6299,
+      "sha256": "50ac90b7e49b86b6c4767bcf7846c9ea519187978d3fb683f2cb5d95d80f0e4a"
+    },
+    {
+      "path": "backend/app/services/rag_service.py",
+      "exists": true,
+      "bytes": 8074,
+      "sha256": "db51a8765376ac6f6f17e748cbcf211afed5bfa3072faa516d2bd10ce42644d0"
+    },
+    {
+      "path": "backend/app/services/text_to_speech.py",
+      "exists": true,
+      "bytes": 9027,
+      "sha256": "b09c4b51db642d6b018d12b4011be009d6a96d80363a0f879a884e20cb68d88b"
+    },
+    {
+      "path": "backend/app/core/config.py",
+      "exists": true,
+      "bytes": 5380,
+      "sha256": "879c4c9d93f4fb9aa85ae01cf835e3814f8bbdefc521f35619b45cf430d8ef9f"
+    },
+    {
+      "path": ".expo/orb-visual-test/doctor-tts-once.mp3",
+      "exists": true,
+      "bytes": 38496,
+      "sha256": "9352a37a7b5b83beb226cc2134bc16fdf63caba9365a8b05fd1f302df7ddc3ff"
+    },
+    {
+      "path": "backend/careloop-elevenlabs-live-test.mp3",
+      "exists": true,
+      "bytes": 86560,
+      "sha256": "2d3d11977c5df48efbabd9eebd4a8bff3eef69d368be478126d13e8f9be16cd2"
+    }
+  ]
+}

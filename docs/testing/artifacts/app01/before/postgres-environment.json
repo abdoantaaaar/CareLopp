@@ -1,0 +1,7 @@
+{
+  "level": 3,
+  "status": "BLOCKED",
+  "postgresql": "not executed",
+  "pgvector": "not executed",
+  "reason": "Docker CLI/Desktop, local PostgreSQL executables and WSL are unavailable on this host."
+}

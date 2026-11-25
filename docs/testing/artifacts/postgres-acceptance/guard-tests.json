@@ -1,0 +1,8 @@
+{
+  "type": "offline_harness_guards_no_database",
+  "executed": 16,
+  "passed": 16,
+  "failed": 0,
+  "errors": 0,
+  "postgresql_queries_executed": 0
+}

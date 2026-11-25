@@ -1,0 +1,717 @@
+{
+  "results": [
+    {
+      "id": "UI01",
+      "scenario": "Reception login, patient and visit creation through actual forms",
+      "level": 4,
+      "status": "PASS",
+      "milliseconds": 110444
+    },
+    {
+      "id": "UI02",
+      "scenario": "Synthetic image upload, stored prescription and QR invitation display",
+      "level": 4,
+      "status": "PASS",
+      "milliseconds": 4150
+    },
+    {
+      "id": "UI03",
+      "scenario": "QR activation and automatic initial-call entry",
+      "level": 4,
+      "status": "PASS",
+      "milliseconds": 15801
+    },
+    {
+      "id": "UI04",
+      "scenario": "Patient initial hands-free call with Chromium fake microphone and real voice WebSocket",
+      "level": 4,
+      "status": "PASS",
+      "milliseconds": 24803
+    },
+    {
+      "id": "UI05",
+      "scenario": "Patient review and confirmation persist a report through the real API",
+      "level": 4,
+      "status": "PASS",
+      "milliseconds": 984
+    },
+    {
+      "id": "UI06",
+      "scenario": "Doctor login and real text agent tool execution",
+      "level": 4,
+      "status": "PASS",
+      "milliseconds": 14328
+    },
+    {
+      "id": "UI07",
+      "scenario": "Patient choice and protected prescription action open a document modal",
+      "level": 4,
+      "status": "PASS",
+      "milliseconds": 1015
+    },
+    {
+      "id": "UI08",
+      "scenario": "Doctor follow-up proposal requires explicit scheduling confirmation",
+      "level": 4,
+      "status": "PASS",
+      "milliseconds": 625
+    },
+    {
+      "id": "UI09",
+      "scenario": "In-app notification, injected due clock and patient follow-up call entry",
+      "level": 4,
+      "status": "PASS",
+      "milliseconds": 3058
+    },
+    {
+      "id": "UI10",
+      "scenario": "Follow-up voice, distinct review and confirmation",
+      "level": 4,
+      "status": "PASS",
+      "milliseconds": 18124
+    },
+    {
+      "id": "UI11",
+      "scenario": "Doctor voice: three agent turns, prescription modal and continuation",
+      "level": 4,
+      "status": "PASS",
+      "milliseconds": 11609
+    },
+    {
+      "id": "UI12",
+      "scenario": "Temporary backend disconnect displays an error and login recovers",
+      "level": 4,
+      "status": "PASS",
+      "milliseconds": 10894
+    }
+  ],
+  "runtime_errors": [],
+  "voice_events": [
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "session_ready",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "assistant_response",
+      "attachments": 0,
+      "ready": false,
+      "opening": true
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "assistant_audio_start",
+      "attachments": 0,
+      "opening": true
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "assistant_audio_chunk",
+      "attachments": 0,
+      "opening": true
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "assistant_audio_end",
+      "attachments": 0,
+      "opening": true
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "turn_accepted",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "transcribing",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "transcription_complete",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "processing",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "assistant_response",
+      "attachments": 0,
+      "ready": false,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "assistant_audio_start",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "assistant_audio_chunk",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "assistant_audio_end",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "turn_accepted",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "transcribing",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "transcription_complete",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "processing",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "assistant_response",
+      "attachments": 0,
+      "ready": false,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "assistant_audio_start",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "assistant_audio_chunk",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "assistant_audio_end",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "turn_accepted",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "transcribing",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "transcription_complete",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "processing",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "assistant_response",
+      "attachments": 0,
+      "ready": false,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "assistant_audio_start",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "assistant_audio_chunk",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "assistant_audio_end",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "pong",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "turn_accepted",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "transcribing",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "transcription_complete",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "processing",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "assistant_response",
+      "attachments": 0,
+      "ready": true,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "assistant_audio_start",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "assistant_audio_chunk",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "assistant_audio_end",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "ready_for_review",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "session_ready",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "assistant_response",
+      "attachments": 0,
+      "ready": false,
+      "opening": true
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "assistant_audio_start",
+      "attachments": 0,
+      "opening": true
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "assistant_audio_chunk",
+      "attachments": 0,
+      "opening": true
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "assistant_audio_end",
+      "attachments": 0,
+      "opening": true
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "turn_accepted",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "transcribing",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "transcription_complete",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "processing",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "assistant_response",
+      "attachments": 0,
+      "ready": false,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "assistant_audio_start",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "assistant_audio_chunk",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "assistant_audio_end",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "turn_accepted",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "transcribing",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "transcription_complete",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "processing",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "assistant_response",
+      "attachments": 0,
+      "ready": false,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "assistant_audio_start",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "assistant_audio_chunk",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "assistant_audio_end",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "turn_accepted",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "transcribing",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "transcription_complete",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "processing",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "assistant_response",
+      "attachments": 0,
+      "ready": true,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "assistant_audio_start",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "assistant_audio_chunk",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "assistant_audio_end",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/patient/onboarding/voice",
+      "type": "ready_for_review",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/doctor/assistant/voice",
+      "type": "session_ready",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/doctor/assistant/voice",
+      "type": "assistant_response",
+      "attachments": 0,
+      "opening": true
+    },
+    {
+      "route": "/api/v1/doctor/assistant/voice",
+      "type": "assistant_audio_start",
+      "attachments": 0,
+      "opening": true
+    },
+    {
+      "route": "/api/v1/doctor/assistant/voice",
+      "type": "assistant_audio_chunk",
+      "attachments": 0,
+      "opening": true
+    },
+    {
+      "route": "/api/v1/doctor/assistant/voice",
+      "type": "assistant_audio_end",
+      "attachments": 0,
+      "opening": true
+    },
+    {
+      "route": "/api/v1/doctor/assistant/voice",
+      "type": "turn_accepted",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/doctor/assistant/voice",
+      "type": "transcribing",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/doctor/assistant/voice",
+      "type": "transcription_complete",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/doctor/assistant/voice",
+      "type": "processing",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/doctor/assistant/voice",
+      "type": "assistant_response",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/doctor/assistant/voice",
+      "type": "assistant_audio_start",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/doctor/assistant/voice",
+      "type": "assistant_audio_chunk",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/doctor/assistant/voice",
+      "type": "assistant_audio_end",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/doctor/assistant/voice",
+      "type": "turn_accepted",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/doctor/assistant/voice",
+      "type": "transcribing",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/doctor/assistant/voice",
+      "type": "transcription_complete",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/doctor/assistant/voice",
+      "type": "processing",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/doctor/assistant/voice",
+      "type": "assistant_response",
+      "attachments": 1,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/doctor/assistant/voice",
+      "type": "assistant_audio_start",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/doctor/assistant/voice",
+      "type": "assistant_audio_chunk",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/doctor/assistant/voice",
+      "type": "assistant_audio_end",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/doctor/assistant/voice",
+      "type": "turn_accepted",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/doctor/assistant/voice",
+      "type": "transcribing",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/doctor/assistant/voice",
+      "type": "transcription_complete",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/doctor/assistant/voice",
+      "type": "processing",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/doctor/assistant/voice",
+      "type": "assistant_response",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/doctor/assistant/voice",
+      "type": "assistant_audio_start",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/doctor/assistant/voice",
+      "type": "assistant_audio_chunk",
+      "attachments": 0,
+      "opening": false
+    },
+    {
+      "route": "/api/v1/doctor/assistant/voice",
+      "type": "assistant_audio_end",
+      "attachments": 0,
+      "opening": false
+    }
+  ],
+  "snapshot": {
+    "database": "fresh_disposable_sqlite",
+    "external_providers": "mocked",
+    "patients": 1,
+    "reports": 2,
+    "prescriptions": 1,
+    "embeddings": 2,
+    "job_statuses": [
+      "ready",
+      "ready"
+    ],
+    "vector_dimensions": [
+      2048,
+      2048
+    ],
+    "tools_executed": [
+      "list_doctor_patients",
+      "get_patient_documents",
+      "propose_patient_followup",
+      "get_patient_reports",
+      "get_patient_documents",
+      "compare_patient_progress"
+    ],
+    "model_calls": 7,
+    "stt_fixture_calls": 7,
+    "doctor_stt_fixture_calls": 3,
+    "tts_fixture_calls": 13
+  },
+  "initial_voice_succeeded": true
+}

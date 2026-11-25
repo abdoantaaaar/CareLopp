@@ -1,0 +1,13 @@
+{
+  "database": "disposable_sqlite",
+  "report_id": "c65c67cb-1113-40df-b572-503f4ff64117",
+  "status": "ready",
+  "source_version_changed": false,
+  "document_hash_changed_after_commit": false,
+  "reloaded_report_timestamp_has_timezone": false,
+  "vector_count": 1,
+  "vector_dimensions": [
+    2048
+  ],
+  "external_embedding_provider": "fixture"
+}

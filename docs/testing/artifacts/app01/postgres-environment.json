@@ -1,0 +1,14 @@
+﻿{
+    "status":  "BLOCKED",
+    "database_used":  "none",
+    "neon_accessed":  false,
+    "docker_cli_available":  false,
+    "postgres_on_path":  false,
+    "pg_ctl_on_path":  false,
+    "conda_postgres_binary":  false,
+    "local_program_files_postgresql":  false,
+    "docker_desktop_installed":  false,
+    "wsl_result":  "Windows Subsystem for Linux is not installed",
+    "reason":  "No verified isolated PostgreSQL/pgvector runtime is available",
+    "executed":  "read-only local command, path and WSL inventory"
+}

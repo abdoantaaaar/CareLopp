@@ -1,0 +1,8 @@
+__pycache__/
+.tmp/
+datasets/whisper/audio/original/*
+datasets/whisper/audio/derived/*
+!datasets/whisper/audio/original/.gitkeep
+!datasets/whisper/audio/derived/.gitkeep
+reports/*-live/
+reports/*-plan/

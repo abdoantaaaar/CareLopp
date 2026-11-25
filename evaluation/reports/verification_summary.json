@@ -1,0 +1,74 @@
+{
+  "phase": "Phase 0 + Phase 1 preparation",
+  "verification_date": "2026-11-19",
+  "application_changes": "NONE; all task files are under evaluation/",
+  "checks": [
+    {
+      "command": "python -m evaluation.verify --write-report",
+      "exit_code": 0,
+      "result": "All five datasets validated; 29 evaluation Python modules parsed and imported; production interfaces imported with connections blocked"
+    },
+    {
+      "command": "& 'C:\\Users\\Administrator\\miniconda3\\envs\\careloop-ai\\python.exe' -m unittest evaluation.tests.test_evaluation -q",
+      "exit_code": 0,
+      "result": "----------------------------------------------------------------------\r\nRan 37 tests in 5.099s\r\n\r\nOK"
+    },
+    {
+      "command": "& 'C:\\Users\\Administrator\\miniconda3\\envs\\careloop-ai\\python.exe' -m compileall -q evaluation",
+      "exit_code": 0,
+      "result": ""
+    },
+    {
+      "command": "& 'C:\\Users\\Administrator\\miniconda3\\envs\\careloop-ai\\python.exe' -m evaluation.build_datasets --check",
+      "exit_code": 0,
+      "result": "Deterministic artifacts matched: 37; provider/database calls: 0"
+    },
+    {
+      "command": "& 'C:\\Users\\Administrator\\miniconda3\\envs\\careloop-ai\\python.exe' -m evaluation.run_evaluation --stage all --mode plan --output reports/phase01-final-full-plan",
+      "exit_code": 0,
+      "result": "{\r\n  \"mode\": \"plan\",\r\n  \"result_count\": 165,\r\n  \"statuses\": {\r\n    \"NOT_EXECUTED\": 165\r\n  },\r\n  \"provider_requests\": 0,\r\n  \"output\": \"reports\\\\phase01-final-full-plan\",\r\n  \"adapter_requirements\": {\r\n    \"patient_llm\": \"Use production extraction + processing; evaluate last-turn verified-history and model-carried multi-turn runs separately; record degraded_mode, prompt/config version; no ConversationManager DB calls.\",\r\n    \"doctor_agent\": \"Run real DoctorAgentService + real GPT-OSS native tool loop against a future isolated fixture store. Current executor needs SQLAlchemy Session; no live adapter is installed. Do not substitute scripted tool choices. Never call follow-up confirmation.\",\r\n    \"rag\": \"Use real OpenRouterEmbeddingService for all corpus/query vectors, then patient-filtered InMemoryCosineIndex; supply budget-counting transport because service internally retries 3 times. No Neon, no prescription images. This is not pgvector acceptance.\",\r\n    \"tts\": \"Reuse ElevenLabsTextToSpeechService, save synthetic audio only, measure first HTTP audio byte separately from device playback and full generation. No human quality scores until listening; no adapter installed yet.\"\r\n  }\r\n}"
+    },
+    {
+      "command": "npx tsc --noEmit",
+      "exit_code": 0,
+      "result": "Passed"
+    },
+    {
+      "command": "npx expo lint",
+      "exit_code": 0,
+      "result": "Passed"
+    }
+  ],
+  "counts": {
+    "whisper": 25,
+    "patient_llm": 30,
+    "doctor_agent": 50,
+    "rag_queries": 40,
+    "tts": 20,
+    "rag_documents": 50,
+    "evaluation_cases": 165
+  },
+  "offline_unit_tests": {
+    "passed": 37,
+    "failed": 0
+  },
+  "human_review_required": 52,
+  "provider_requests": 0,
+  "database_connections": 0,
+  "database_writes": 0,
+  "live_model_evaluation": "NOT STARTED",
+  "measured_model_accuracy": null,
+  "measured_model_latency": null,
+  "generated_audio_files": 0,
+  "generated_embedding_vectors": 0,
+  "unexecuted_full_plan": "reports/phase01-accepted-full-plan",
+  "not_executed": [
+    "Full backend pytest suite/database fixtures",
+    "Live providers",
+    "Neon/pgvector acceptance",
+    "FFmpeg conversion",
+    "Real-device microphones/playback",
+    "Human listening"
+  ],
+  "next_step": "Separately authorized Whisper pilot with W001-W005 original recordings and manually verified hash-bound references"
+}

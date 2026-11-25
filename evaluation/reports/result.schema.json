@@ -1,0 +1,120 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "test_id": {
+      "title": "Test Id",
+      "type": "string"
+    },
+    "stage": {
+      "enum": [
+        "whisper",
+        "patient_llm",
+        "doctor_agent",
+        "rag",
+        "tts"
+      ],
+      "title": "Stage",
+      "type": "string"
+    },
+    "run_id": {
+      "title": "Run Id",
+      "type": "string"
+    },
+    "timestamp": {
+      "format": "date-time",
+      "title": "Timestamp",
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "NOT_EXECUTED",
+        "BLOCKED",
+        "SUCCEEDED",
+        "FAILED"
+      ],
+      "title": "Status",
+      "type": "string"
+    },
+    "provider": {
+      "title": "Provider",
+      "type": "string"
+    },
+    "model": {
+      "title": "Model",
+      "type": "string"
+    },
+    "expected": {
+      "title": "Expected"
+    },
+    "actual": {
+      "default": null,
+      "title": "Actual"
+    },
+    "metrics": {
+      "anyOf": [
+        {
+          "additionalProperties": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "type": "object"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Metrics"
+    },
+    "latency_ms": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Latency Ms"
+    },
+    "error_category": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Error Category"
+    },
+    "request_attempts": {
+      "default": 0,
+      "title": "Request Attempts",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "test_id",
+    "stage",
+    "run_id",
+    "timestamp",
+    "status",
+    "provider",
+    "model",
+    "expected"
+  ],
+  "title": "EvaluationResult",
+  "type": "object"
+}

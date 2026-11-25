@@ -1,0 +1,208 @@
+{
+  "access": "READ ONLY",
+  "external_ai_calls": 0,
+  "writes": 0,
+  "checks": [
+    {
+      "id": "RO01_postgresql_identity",
+      "status": "PASS",
+      "database_name": "neondb",
+      "version": "PostgreSQL 18.7 (a21afb5) on aarch64-unknown-linux-gnu, compiled by gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, 64-bit",
+      "server_version": "18.7 (a21afb5)",
+      "driver": "psycopg",
+      "dialect": "postgresql",
+      "transaction_read_only": true
+    },
+    {
+      "id": "RO02_pgvector_extension",
+      "status": "PASS",
+      "pgvector_version": "0.8.6"
+    },
+    {
+      "id": "RO03_migration_head",
+      "status": "PASS",
+      "revisions": [
+        "0010_patient_followup_rag"
+      ],
+      "source_head": "0010_patient_followup_rag"
+    },
+    {
+      "id": "RO04_schema_and_vector_types",
+      "status": "PASS",
+      "embedding_columns": [
+        [
+          "patient_report_embeddings",
+          "embedding",
+          "vector(2048)"
+        ],
+        [
+          "visit_embeddings",
+          "embedding",
+          "vector(2048)"
+        ]
+      ],
+      "required_tables_exist": true
+    },
+    {
+      "id": "RO05_existing_record_and_job_counts",
+      "status": "PASS",
+      "counts": {
+        "users": 11,
+        "patient_records": 10,
+        "visits": 15,
+        "patient_reported_visit_reports": 8,
+        "visit_embeddings": 1,
+        "patient_report_embeddings": 7,
+        "rag_indexing_jobs": 3,
+        "patient_report_indexing_jobs": 7,
+        "documents": 0
+      },
+      "approved_clinical_visits": 2,
+      "report_types": {
+        "initial": 4,
+        "followup": 4
+      },
+      "job_statuses": {
+        "rag_indexing_jobs": {
+          "superseded": 2,
+          "ready": 1
+        },
+        "patient_report_indexing_jobs": {
+          "ready": 7
+        }
+      }
+    },
+    {
+      "id": "RO06_existing_vector_dimensions",
+      "status": "PASS",
+      "stored_dimension_counts": {
+        "visit_embeddings": [
+          {
+            "dimensions": 2048,
+            "count": 1
+          }
+        ],
+        "patient_report_embeddings": [
+          {
+            "dimensions": 2048,
+            "count": 7
+          }
+        ]
+      },
+      "stored_vectors_observed": true
+    },
+    {
+      "id": "RO07_real_cosine_controlled_select",
+      "status": "PASS",
+      "operator": "<=>",
+      "path": "actual_postgresql_select_only",
+      "persisted": false,
+      "ranking": [
+        {
+          "synthetic_label": "initial",
+          "dimensions": 2048,
+          "similarity": 1.0
+        },
+        {
+          "synthetic_label": "followup",
+          "dimensions": 2048,
+          "similarity": 0.6000000238418579
+        },
+        {
+          "synthetic_label": "unrelated",
+          "dimensions": 2048,
+          "similarity": 0.0
+        }
+      ]
+    },
+    {
+      "id": "RO08_stored_vector_readonly_self_distance",
+      "status": "PASS",
+      "values": {
+        "visit_embeddings": {
+          "nonzero_active_vectors": 1,
+          "minimum_self_distance": 0.0,
+          "maximum_self_distance": 0.0
+        },
+        "patient_report_embeddings": {
+          "nonzero_active_vectors": 7,
+          "minimum_self_distance": 0.0,
+          "maximum_self_distance": 0.0
+        }
+      },
+      "comparison_available": true
+    },
+    {
+      "id": "RO09_dataset_clone_safety",
+      "status": "PASS",
+      "classification": "not_independently_verified_as_all_synthetic",
+      "patient_record_count": 10,
+      "synthetic_visit_flags": 0,
+      "visit_count": 15,
+      "patients_without_example_domain_evidence": 10,
+      "clone_existing_patient_data": false,
+      "reason": "Flags and user-created records alone do not prove absence of real patient information"
+    },
+    {
+      "id": "RO10_application_retrieval_empty_authorized_scope",
+      "status": "PASS",
+      "results": 0,
+      "actual_pgvector_selects": 2,
+      "no_clinical_source_loaded": true
+    },
+    {
+      "id": "RO11_doctor_semantic_tool_empty_scope",
+      "status": "PASS",
+      "tool": "search_patient_reports",
+      "search_mode": "semantic",
+      "results": 0,
+      "unauthorized_scope_denied": true
+    },
+    {
+      "id": "RO12_ready_job_vector_metadata_linkage",
+      "status": "PASS",
+      "linkage": {
+        "rag_indexing_jobs": {
+          "ready": 1,
+          "missing_vectors": 0,
+          "patient_link_mismatches": 0,
+          "hash_or_version_mismatches": 0
+        },
+        "patient_report_indexing_jobs": {
+          "ready": 7,
+          "missing_vectors": 0,
+          "patient_link_mismatches": 0,
+          "hash_or_version_mismatches": 0
+        }
+      },
+      "clinical_content_read": false
+    }
+  ],
+  "data_clone_authorized_by_evidence": false,
+  "counts": {
+    "users": 11,
+    "patient_records": 10,
+    "visits": 15,
+    "patient_reported_visit_reports": 8,
+    "visit_embeddings": 1,
+    "patient_report_embeddings": 7,
+    "rag_indexing_jobs": 3,
+    "patient_report_indexing_jobs": 7,
+    "documents": 0
+  },
+  "job_statuses": {
+    "rag_indexing_jobs": {
+      "superseded": 2,
+      "ready": 1
+    },
+    "patient_report_indexing_jobs": {
+      "ready": 7
+    }
+  },
+  "read_only_verified_at_end": true,
+  "summary": {
+    "pass": 12,
+    "fail": 0,
+    "blocked": 0
+  }
+}

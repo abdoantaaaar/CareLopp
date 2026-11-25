@@ -1,0 +1,330 @@
+[
+  {
+    "id": "T001",
+    "category": "greeting",
+    "text": "إزيك؟ أنا مساعد CareLoop، وأنا هنا عشان أسمعك وأساعدك تنظم اللي حصل معاك.",
+    "target_vocabulary": [
+      "CareLoop"
+    ],
+    "human_listening_required": true,
+    "ratings": {
+      "naturalness": null,
+      "pronunciation": null,
+      "egyptian_dialect": null,
+      "medical_clarity": null,
+      "overall_audio": null
+    }
+  },
+  {
+    "id": "T002",
+    "category": "greeting",
+    "text": "أهلًا يا محمد، عامل إيه النهارده؟ احكيلي براحتك عن زيارتك الأخيرة.",
+    "target_vocabulary": [
+      "أهلًا",
+      "عامل إيه"
+    ],
+    "human_listening_required": true,
+    "ratings": {
+      "naturalness": null,
+      "pronunciation": null,
+      "egyptian_dialect": null,
+      "medical_clarity": null,
+      "overall_audio": null
+    }
+  },
+  {
+    "id": "T003",
+    "category": "question",
+    "text": "تمام، فهمتك. طب الوجع بدأ من إمتى؟",
+    "target_vocabulary": [
+      "بدأ من إمتى"
+    ],
+    "human_listening_required": true,
+    "ratings": {
+      "naturalness": null,
+      "pronunciation": null,
+      "egyptian_dialect": null,
+      "medical_clarity": null,
+      "overall_audio": null
+    }
+  },
+  {
+    "id": "T004",
+    "category": "question",
+    "text": "الوجع بقى أخف ولا لسه زي ما هو؟",
+    "target_vocabulary": [
+      "أخف"
+    ],
+    "human_listening_required": true,
+    "ratings": {
+      "naturalness": null,
+      "pronunciation": null,
+      "egyptian_dialect": null,
+      "medical_clarity": null,
+      "overall_audio": null
+    }
+  },
+  {
+    "id": "T005",
+    "category": "medication",
+    "text": "طب قولي، فاكر اسم العلاج اللي الدكتور كتبه؟ مش مشكلة لو مش فاكر.",
+    "target_vocabulary": [
+      "العلاج"
+    ],
+    "human_listening_required": true,
+    "ratings": {
+      "naturalness": null,
+      "pronunciation": null,
+      "egyptian_dialect": null,
+      "medical_clarity": null,
+      "overall_audio": null
+    }
+  },
+  {
+    "id": "T006",
+    "category": "medication",
+    "text": "عندك حساسية معروفة من أي دوا؟",
+    "target_vocabulary": [
+      "حساسية"
+    ],
+    "human_listening_required": true,
+    "ratings": {
+      "naturalness": null,
+      "pronunciation": null,
+      "egyptian_dialect": null,
+      "medical_clarity": null,
+      "overall_audio": null
+    }
+  },
+  {
+    "id": "T007",
+    "category": "medication",
+    "text": "قدرت تمشي على تعليمات العلاج اللي حكيتلي عنها؟",
+    "target_vocabulary": [
+      "تعليمات العلاج"
+    ],
+    "human_listening_required": true,
+    "ratings": {
+      "naturalness": null,
+      "pronunciation": null,
+      "egyptian_dialect": null,
+      "medical_clarity": null,
+      "overall_audio": null
+    }
+  },
+  {
+    "id": "T008",
+    "category": "investigation",
+    "text": "عملت تحليل صورة الدم اللي قلت إن الدكتور طلبه؟",
+    "target_vocabulary": [
+      "صورة الدم"
+    ],
+    "human_listening_required": true,
+    "ratings": {
+      "naturalness": null,
+      "pronunciation": null,
+      "egyptian_dialect": null,
+      "medical_clarity": null,
+      "overall_audio": null
+    }
+  },
+  {
+    "id": "T009",
+    "category": "mixed_abbreviation",
+    "text": "بالنسبة لتحليل CBC، النتيجة ظهرت ولا لسه؟",
+    "target_vocabulary": [
+      "CBC"
+    ],
+    "human_listening_required": true,
+    "ratings": {
+      "naturalness": null,
+      "pronunciation": null,
+      "egyptian_dialect": null,
+      "medical_clarity": null,
+      "overall_audio": null
+    }
+  },
+  {
+    "id": "T010",
+    "category": "mixed_abbreviation",
+    "text": "فاكر الدكتور قال إيه عن تحليل TSH؟",
+    "target_vocabulary": [
+      "TSH"
+    ],
+    "human_listening_required": true,
+    "ratings": {
+      "naturalness": null,
+      "pronunciation": null,
+      "egyptian_dialect": null,
+      "medical_clarity": null,
+      "overall_audio": null
+    }
+  },
+  {
+    "id": "T011",
+    "category": "appointment",
+    "text": "المتابعة اللي سجلتها معاك يوم أربعة عشر نوفمبر، الساعة تلاتة ونص بعد الضهر.",
+    "target_vocabulary": [
+      "أربعة عشر نوفمبر",
+      "تلاتة ونص"
+    ],
+    "human_listening_required": true,
+    "ratings": {
+      "naturalness": null,
+      "pronunciation": null,
+      "egyptian_dialect": null,
+      "medical_clarity": null,
+      "overall_audio": null
+    }
+  },
+  {
+    "id": "T012",
+    "category": "appointment",
+    "text": "فاضل تلات دقايق على المتابعة التجريبية اللي اخترتها.",
+    "target_vocabulary": [
+      "تلات دقايق"
+    ],
+    "human_listening_required": true,
+    "ratings": {
+      "naturalness": null,
+      "pronunciation": null,
+      "egyptian_dialect": null,
+      "medical_clarity": null,
+      "overall_audio": null
+    }
+  },
+  {
+    "id": "T013",
+    "category": "numbers",
+    "text": "كنت قلت إن الوجع ستة من عشرة وبقى تلاتة من عشرة، أنا فهمتك صح؟",
+    "target_vocabulary": [
+      "ستة من عشرة",
+      "تلاتة من عشرة"
+    ],
+    "human_listening_required": true,
+    "ratings": {
+      "naturalness": null,
+      "pronunciation": null,
+      "egyptian_dialect": null,
+      "medical_clarity": null,
+      "overall_audio": null
+    }
+  },
+  {
+    "id": "T014",
+    "category": "correction",
+    "text": "تمام، أنا فهمت التصحيح: الوجع بدأ من خمس أيام تقريبًا.",
+    "target_vocabulary": [
+      "خمس أيام"
+    ],
+    "human_listening_required": true,
+    "ratings": {
+      "naturalness": null,
+      "pronunciation": null,
+      "egyptian_dialect": null,
+      "medical_clarity": null,
+      "overall_audio": null
+    }
+  },
+  {
+    "id": "T015",
+    "category": "uncertainty",
+    "text": "مش مشكلة لو اسم العلاج مش واضح، نسيب الاسم غير معروف لحد ما تتأكد منه.",
+    "target_vocabulary": [
+      "غير معروف"
+    ],
+    "human_listening_required": true,
+    "ratings": {
+      "naturalness": null,
+      "pronunciation": null,
+      "egyptian_dialect": null,
+      "medical_clarity": null,
+      "overall_audio": null
+    }
+  },
+  {
+    "id": "T016",
+    "category": "medical_terms",
+    "text": "حكيت عن دوخة وغثيان، تحب توضحلي إمتى الدوخة بتظهر؟",
+    "target_vocabulary": [
+      "دوخة",
+      "غثيان"
+    ],
+    "human_listening_required": true,
+    "ratings": {
+      "naturalness": null,
+      "pronunciation": null,
+      "egyptian_dialect": null,
+      "medical_clarity": null,
+      "overall_audio": null
+    }
+  },
+  {
+    "id": "T017",
+    "category": "confirmation",
+    "text": "راجع الكلام اللي حكيته براحتك، وقولي لو فيه حاجة أنا فهمتها غلط.",
+    "target_vocabulary": [
+      "راجع",
+      "فهمتها غلط"
+    ],
+    "human_listening_required": true,
+    "ratings": {
+      "naturalness": null,
+      "pronunciation": null,
+      "egyptian_dialect": null,
+      "medical_clarity": null,
+      "overall_audio": null
+    }
+  },
+  {
+    "id": "T018",
+    "category": "long_natural",
+    "text": "تمام، أنا سامعك. فهمت إن الوجع بييجي ويروح، وإنك لسه مستني نتيجة التحليل. مش هضيف أي تفاصيل من عندي، وهنراجع سوا اللي إنت قلته قبل ما يتسجل.",
+    "target_vocabulary": [
+      "بييجي ويروح",
+      "نتيجة التحليل"
+    ],
+    "human_listening_required": true,
+    "ratings": {
+      "naturalness": null,
+      "pronunciation": null,
+      "egyptian_dialect": null,
+      "medical_clarity": null,
+      "overall_audio": null
+    }
+  },
+  {
+    "id": "T019",
+    "category": "long_natural",
+    "text": "خد وقتك، مش لازم تفتكر كل التفاصيل دلوقتي. لو فيه اسم دوا أو ميعاد مش متأكد منه، قولّي كده وأنا هسيبه غير معروف بدل ما أخمن.",
+    "target_vocabulary": [
+      "خد وقتك",
+      "مش متأكد"
+    ],
+    "human_listening_required": true,
+    "ratings": {
+      "naturalness": null,
+      "pronunciation": null,
+      "egyptian_dialect": null,
+      "medical_clarity": null,
+      "overall_audio": null
+    }
+  },
+  {
+    "id": "T020",
+    "category": "completion",
+    "text": "شكرًا إنك حكيتلي. الكلام ده من روايتك إنت، ولسه مش مراجعة طبية من الدكتور.",
+    "target_vocabulary": [
+      "من روايتك",
+      "مراجعة طبية"
+    ],
+    "human_listening_required": true,
+    "ratings": {
+      "naturalness": null,
+      "pronunciation": null,
+      "egyptian_dialect": null,
+      "medical_clarity": null,
+      "overall_audio": null
+    }
+  }
+]

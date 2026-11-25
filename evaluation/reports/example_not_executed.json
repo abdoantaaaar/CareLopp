@@ -1,0 +1,21 @@
+{
+  "test_id": "W001",
+  "stage": "whisper",
+  "run_id": "EXAMPLE-NOT-EXECUTED",
+  "timestamp": "2026-11-19T00:00:00Z",
+  "status": "NOT_EXECUTED",
+  "provider": "Groq",
+  "model": "whisper-large-v3",
+  "expected": {
+    "text": null,
+    "verified": false,
+    "reviewer": null,
+    "verified_at": null,
+    "audio_sha256": null
+  },
+  "actual": null,
+  "metrics": null,
+  "latency_ms": null,
+  "error_category": null,
+  "request_attempts": 0
+}

@@ -1,0 +1,13 @@
+{
+  "stage": "tts",
+  "dataset_version": "careloop-eval-v1",
+  "synthetic_only": true,
+  "case_count": 20,
+  "corpus_count": null,
+  "files": {
+    "datasets/tts/sentences.json": {
+      "sha256": "42021ac17304dadb20682387fea471c2ff6d03e518825de41ec6e00ff42f7890"
+    }
+  },
+  "status": "PREPARED_NOT_LIVE_EVALUATED"
+}

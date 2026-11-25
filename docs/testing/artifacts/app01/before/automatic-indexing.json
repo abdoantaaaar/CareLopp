@@ -1,0 +1,8 @@
+{
+  "database": "disposable_sqlite",
+  "report_id": "1df0dd1d-24b9-4c82-a7ae-635ec5734364",
+  "status": "superseded",
+  "source_version_changed": false,
+  "document_hash_changed_after_commit": true,
+  "reloaded_report_timestamp_has_timezone": false
+}

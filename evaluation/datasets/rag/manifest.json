@@ -1,0 +1,16 @@
+{
+  "stage": "rag",
+  "dataset_version": "careloop-eval-v1",
+  "synthetic_only": true,
+  "case_count": 40,
+  "corpus_count": 50,
+  "files": {
+    "datasets/rag/documents.json": {
+      "sha256": "ca9d10f10c2a0a7484f9d603d3f35508794cdf917e61b2ca9100b0f59139e6f0"
+    },
+    "datasets/rag/queries.json": {
+      "sha256": "0b6fe3751d8388762a3cf0011c3a3915bd409468ee903a494ddb0466291b0c3f"
+    }
+  },
+  "status": "PREPARED_NOT_LIVE_EVALUATED"
+}
