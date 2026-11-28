@@ -7,9 +7,11 @@
   <sub>React Native · Expo · FastAPI · GPT-OSS · Neon PostgreSQL · pgvector</sub>
 </p>
 
-<p align="center">
-  <a href="docs/assets/videos/careloop-reel.mp4"><strong>▶ Watch the Project Reel</strong></a>
-</p>
+
+
+https://github.com/user-attachments/assets/e619b5a7-0e26-4e3b-b0f1-f6c58447840e
+
+
 
 ---
 
