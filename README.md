@@ -9,8 +9,14 @@
 
 
 
-https://github.com/user-attachments/assets/e619b5a7-0e26-4e3b-b0f1-f6c58447840e
-
+<div align="center">
+  <video
+    src="[PUT_VIDEO_URL_HERE](https://github.com/user-attachments/assets/e619b5a7-0e26-4e3b-b0f1-f6c58447840e
+)"
+    width="300"
+    controls>
+  </video>
+</div>
 
 
 ---
