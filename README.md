@@ -12,7 +12,8 @@
   <video
     src="https://github.com/user-attachments/assets/e619b5a7-0e26-4e3b-b0f1-f6c58447840e"
     width="300"
-    controls>
+    controls
+    autoplay>
   </video>
 </div>
 
@@ -39,8 +40,13 @@ Reception staff register or link a patient and issue a one-time QR invitation to
 
 
 
-https://github.com/user-attachments/assets/48de142e-5445-457d-ac4b-54770ac10b7f
-
+<div align="center">
+  <video
+    src="https://github.com/user-attachments/assets/48de142e-5445-457d-ac4b-54770ac10b7f"
+    width="300"
+    controls>
+  </video>
+</div>
 
 ## 🩺 Doctor AI Agent — Chat & Voice
 
@@ -51,8 +57,19 @@ Doctors can ask about linked patients, visits, reports and follow-ups, or reques
 
 
 
-https://github.com/user-attachments/assets/3c5caaf0-8145-498f-b165-9331b4cced21
-
+<div align="center">
+  <video
+    src="PUT_VIDEO_URL_HERE"
+    width="300"
+    controls>
+  </video>
+</div><div align="center">
+  <video
+    src="https://github.com/user-attachments/assets/3c5caaf0-8145-498f-b165-9331b4cced21"
+    width="300"
+    controls>
+  </video>
+</div>
 
 ## 🔎 Medical RAG
 
