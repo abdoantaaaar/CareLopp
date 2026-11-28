@@ -34,7 +34,10 @@ Reception staff register or link a patient and issue a one-time QR invitation to
 **Flow:** `Voice → Whisper STT → GPT-OSS → Pydantic + Question Policy → Patient confirmation`  
 **Voice response:** ElevenLabs TTS · **Status:** Patient-reported, *not clinically verified*
 
-**[▶ Watch Patient AI Demo](docs/assets/videos/patient-demo.mp4)**
+
+
+https://github.com/user-attachments/assets/48de142e-5445-457d-ac4b-54770ac10b7f
+
 
 ## 🩺 Doctor AI Agent — Chat & Voice
 
@@ -43,7 +46,10 @@ Doctors can ask about linked patients, visits, reports and follow-ups, or reques
 **Flow:** `Doctor request → GPT-OSS tool call → Authorized tool → Records / documents → Answer`  
 **Core:** GPT-OSS (Groq) · FastAPI tool executor · Whisper STT · ElevenLabs TTS
 
-**[▶ Watch Doctor AI Agent Demo](docs/assets/videos/doctor-demo.mp4)**
+
+
+https://github.com/user-attachments/assets/3c5caaf0-8145-498f-b165-9331b4cced21
+
 
 ## 🔎 Medical RAG
 
